@@ -24,20 +24,7 @@
 
 **OscamManager** controls OSCam from the TV with the remote: what is connected, how the card answers, users, readers, log and configuration. The panel stays on one side, so the channel remains visible.
 
-## 📸 Screens (sample data)
-
-| **Main menu** | **Connected clients** | **Client, last ECM times** |
-|:---:|:---:|:---:|
-| <img src="screen/home.jpg" width="260"> | <img src="screen/clients.jpg" width="260"> | <img src="screen/client.jpg" width="260"> |
 | **Readers and cards** | **Reader** | **Card entitlements** |
-| <img src="screen/readers.jpg" width="260"> | <img src="screen/reader.jpg" width="260"> | <img src="screen/rights.jpg" width="260"> |
-| **Configuration** | **HELP on an option** | **Guide** |
-| <img src="screen/config.jpg" width="260"> | <img src="screen/option.jpg" width="260"> | <img src="screen/guide.jpg" width="260"> |
-
-**Live log**
-
-<img src="screen/log.jpg" width="800">
-
 ## ✨ Features
 
 - **Clients**: channel, ECM time, chart of the last ECMs, disconnect
@@ -62,6 +49,120 @@ A Python 3 image is needed. OSCam must already be installed, with its web interf
 
 Folder, port and password are read from the OSCam of the receiver: usually there is nothing to set. If it is not found: MENU, Plugin settings, OSCam folder.
 To change something, `httpreadonly` in oscam.conf must be 0.
+
+## 📸 Screen by screen
+
+The pictures use sample data.
+
+<table>
+<tr>
+<td width="280"><a href="screen/home.jpg"><img src="screen/home.jpg" width="260" alt="Main menu"></a></td>
+<td valign="top">
+<h3>Main menu</h3>
+<p>At the top: ECMs answered, average time, clients and uptime. Below, everything OSCam can do, with the current numbers on the right.</p>
+<ul>
+<li><b>OK</b> opens the selected line</li>
+<li><b>Red</b> restarts OSCam, <b>green</b> opens the log, <b>yellow</b> the readers, <b>blue</b> the servers</li>
+<li><b>MENU</b>: plugin settings and about</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/clients.jpg"><img src="screen/clients.jpg" width="260" alt="Connected clients"></a></td>
+<td valign="top">
+<h3>Connected clients</h3>
+<p>Who is connected, the channel and how fast the card answers. Green is watching, yellow is idle.</p>
+<ul>
+<li><b>OK</b> opens the details of the client</li>
+<li><b>Red</b> disconnects it</li>
+<li><b>Green</b> opens its user, <b>yellow</b> the reader that answers, <b>blue</b> the log</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/client.jpg"><img src="screen/client.jpg" width="260" alt="Client details"></a></td>
+<td valign="top">
+<h3>Client details</h3>
+<p>The chart shows the last 20 ECMs: a slow answer stands out at once. Below, channel, provider, CAID, who answered and in how long.</p>
+<ul>
+<li>Useful when a channel freezes: compare <b>Answered by</b> and <b>ECM time</b></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/readers.jpg"><img src="screen/readers.jpg" width="260" alt="Readers and cards"></a></td>
+<td valign="top">
+<h3>Readers and cards</h3>
+<p>All the readers with their state: green is ready, red has a problem, grey is disabled.</p>
+<ul>
+<li><b>Red</b> enables or disables the reader</li>
+<li><b>Green</b> shows the entitlements, <b>yellow</b> restarts the reader</li>
+<li><b>Blue</b> creates a new one, also from a template</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/reader.jpg"><img src="screen/reader.jpg" width="260" alt="Reader details"></a></td>
+<td valign="top">
+<h3>Reader details</h3>
+<p>ECMs answered and failed, timeouts, and the EMMs written, skipped or blocked.</p>
+<ul>
+<li><b>Blue</b> edits the reader</li>
+<li><b>MENU</b>: save as template, import keys from a file and other commands</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/rights.jpg"><img src="screen/rights.jpg" width="260" alt="Card entitlements"></a></td>
+<td valign="top">
+<h3>Card entitlements</h3>
+<p>The packages of the card with their expiry date. Yellow is about to expire.</p>
+<ul>
+<li><b>Green</b> reads the card again</li>
+<li><b>Yellow</b> also shows the expired ones</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/config.jpg"><img src="screen/config.jpg" width="260" alt="OSCam configuration"></a></td>
+<td valign="top">
+<h3>OSCam configuration</h3>
+<p>Every section of the OSCam files as a form. Comments and unknown options stay in the file.</p>
+<ul>
+<li><b>Left / right</b> change the value, <b>green</b> saves, <b>red</b> cancels, <b>blue</b> puts the default back</li>
+<li><b>Files</b> opens them line by line; a backup is made before every save (the last 5)</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/option.jpg"><img src="screen/option.jpg" width="260" alt="HELP on an option"></a></td>
+<td valign="top">
+<h3>HELP on an option</h3>
+<p>Press <b>HELP</b> on any option: a short explanation, then the text of the OSCam manual.</p>
+<ul>
+<li>No need to look for the manual on the PC</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/guide.jpg"><img src="screen/guide.jpg" width="260" alt="Guide"></a></td>
+<td valign="top">
+<h3>Guide</h3>
+<p>The guide is inside the plugin, one page for each subject.</p>
+<ul>
+<li><b>HELP</b> opens the right page from every screen</li>
+</ul>
+</td>
+</tr>
+</table>
+
+### Live log
+
+A band at the bottom, so the channel stays visible, or the full screen. Green lines were answered, red ones were not.
+
+<a href="screen/log.jpg"><img src="screen/log.jpg" width="800" alt="Live log"></a>
+
+**Red** clears, **green** pauses, **yellow** sets the debug level, **blue** goes full screen. **OK** shows the whole line, **MENU** filters by text.
 
 ## 📄 Templates
 
