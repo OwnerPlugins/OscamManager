@@ -24,7 +24,6 @@
 
 **OscamManager** controls OSCam from the TV with the remote: what is connected, how the card answers, users, readers, log and configuration. The panel stays on one side, so the channel remains visible.
 
-| **Readers and cards** | **Reader** | **Card entitlements** |
 ## ✨ Features
 
 - **Clients**: channel, ECM time, chart of the last ECMs, disconnect
