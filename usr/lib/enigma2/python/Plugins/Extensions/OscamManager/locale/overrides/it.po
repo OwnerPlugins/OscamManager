@@ -1,0 +1,1252 @@
+#
+msgid ""
+msgstr ""
+"Language: it\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Main settings"
+msgstr "Impostazioni principali"
+
+msgid "Keys and pairing"
+msgstr "Chiavi e abbinamento"
+
+msgid "Card reader"
+msgstr "Lettore di card"
+
+msgid "Card system"
+msgstr "Sistema della card"
+
+msgid "Network"
+msgstr "Rete"
+
+msgid "Limits"
+msgstr "Limiti"
+
+msgid "Advanced"
+msgstr "Avanzate"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "Service group"
+msgstr "Gruppo di servizi"
+
+msgid "Internal card slot 1"
+msgstr "Slot card interno 1"
+
+msgid "Internal card slot 2"
+msgstr "Slot card interno 2"
+
+msgid "Smargo USB reader"
+msgstr "Lettore USB Smargo"
+
+msgid "Mouse USB reader"
+msgstr "Lettore USB Mouse"
+
+msgid "This receiver (DVB-API)"
+msgstr "Questo decoder (DVB-API)"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "Lettore del decoder, primo slot"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "Lettore del decoder, secondo slot"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "Lettore USB seriale, cambia il device se serve"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "Lettore Phoenix / mouse su adattatore USB seriale"
+
+msgid "dvbapi section and its local user"
+msgstr "Sezione dvbapi e il suo utente locale"
+
+msgid "Tivusat card"
+msgstr "Card Tivùsat"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "La tua card nello slot 1. Chiavi non incluse"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"Salvato. Le modifiche saranno attive al riavvio di OSCam.\n"
+"Riavviarlo ora?"
+
+msgid "Reading %s..."
+msgstr "Lettura di %s..."
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Save"
+msgstr "Salva"
+
+msgid "Section"
+msgstr "Sezione"
+
+msgid "Default"
+msgstr "Predefinito"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: modifica   sinistra / destra: cambia   HELP: spiega"
+
+msgid "Enter a name first"
+msgstr "Inserisci prima un nome"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: lunghezza non accettata da OSCam (%d cifre)"
+
+msgid "Saving..."
+msgstr "Salvataggio..."
+
+msgid "New reader"
+msgstr "Nuovo lettore"
+
+msgid "New user"
+msgstr "Nuovo utente"
+
+msgid "OSCam configuration"
+msgstr "Configurazione OSCam"
+
+msgid "Templates"
+msgstr "Template"
+
+msgid "Service groups"
+msgstr "Gruppi di servizi"
+
+msgid "Files"
+msgstr "File"
+
+msgid "%d options"
+msgstr "%d opzioni"
+
+msgid "Restart"
+msgstr "Riavvia"
+
+msgid "services"
+msgstr "servizi"
+
+msgid "No service group"
+msgstr "Nessun gruppo di servizi"
+
+msgid "Delete"
+msgstr "Elimina"
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "New"
+msgstr "Nuovo"
+
+msgid "Name of the group"
+msgstr "Nome del gruppo"
+
+msgid "Delete the group %s?"
+msgstr "Eliminare il gruppo %s?"
+
+msgid "%s deleted"
+msgstr "%s eliminato"
+
+msgid "read only"
+msgstr "sola lettura"
+
+msgid "%s does not exist yet"
+msgstr "%s non esiste ancora"
+
+msgid "%d lines"
+msgstr "%d righe"
+
+msgid "   part %d of %d"
+msgstr "   parte %d di %d"
+
+msgid "Delete line"
+msgstr "Elimina riga"
+
+msgid "Add line"
+msgstr "Aggiungi riga"
+
+msgid "Import"
+msgstr "Importa"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: modifica riga   MENU: cerca, backup"
+
+msgid "MENU: find"
+msgstr "MENU: cerca"
+
+msgid "Line %d"
+msgstr "Riga %d"
+
+msgid "New line"
+msgstr "Nuova riga"
+
+msgid "Find"
+msgstr "Cerca"
+
+msgid "Find next \"%s\""
+msgstr "Cerca ancora \"%s\""
+
+msgid "Next part"
+msgstr "Parte successiva"
+
+msgid "Previous part"
+msgstr "Parte precedente"
+
+msgid "Restore backup of %s"
+msgstr "Ripristina il backup del %s"
+
+msgid "Not found"
+msgstr "Non trovato"
+
+msgid "This is not a text file that can be read"
+msgstr "Non è un file di testo leggibile"
+
+msgid "Loaded. Press blue to save it."
+msgstr "Caricato. Premi blu per salvarlo."
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"Sostituire il contenuto di %s con\n"
+"%s?"
+
+msgid "Close without saving the changes?"
+msgstr "Chiudere senza salvare le modifiche?"
+
+msgid "Nothing to save"
+msgstr "Niente da salvare"
+
+msgid "Saved"
+msgstr "Salvato"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"Salvare %s?\n"
+"La versione precedente resta come backup."
+
+msgid "Choose a file"
+msgstr "Scegli un file"
+
+msgid "Folders of the receiver"
+msgstr "Cartelle del decoder"
+
+msgid "This folder is empty"
+msgstr "La cartella è vuota"
+
+msgid "reader"
+msgstr "lettore"
+
+msgid "user"
+msgstr "utente"
+
+msgid "yours"
+msgstr "tuo"
+
+msgid "Put your own .template files in the folder above"
+msgstr "Metti i tuoi file .template nella cartella qui sopra"
+
+msgid "No template"
+msgstr "Nessun template"
+
+msgid "There is no template in this file"
+msgstr "In questo file non c'è un template"
+
+msgid "Delete the template %s?"
+msgstr "Eliminare il template %s?"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"Applicare il template %s?\n"
+"Modifica: %s"
+
+msgid "Template applied"
+msgstr "Template applicato"
+
+msgid "Imported: %s"
+msgstr "Importate: %s"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: %d byte, OK"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: lunghezza non accettata (%d cifre), saltata"
+
+msgid "Copy them into the reader %s?"
+msgstr "Copiarle nel lettore %s?"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "Trovati %d byte. Che chiave è?"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "Il file ha %d cifre esadecimali: OSCam non ha chiavi di questa lunghezza."
+
+msgid "No key found in this file"
+msgstr "Nessuna chiave trovata nel file"
+
+msgid "Servers"
+msgstr "Server"
+
+msgid "OK selects the server in use"
+msgstr "OK sceglie il server in uso"
+
+msgid "This receiver (automatic)"
+msgstr "Questo decoder (automatico)"
+
+msgid "in use"
+msgstr "in uso"
+
+msgid "Test"
+msgstr "Prova"
+
+msgid "The server in use cannot be deleted"
+msgstr "Il server in uso non si può eliminare"
+
+msgid "Delete this server?"
+msgstr "Eliminare questo server?"
+
+msgid "Connection OK: OSCam %s"
+msgstr "Connessione riuscita: OSCam %s"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Address"
+msgstr "Indirizzo"
+
+msgid "Port"
+msgstr "Porta"
+
+msgid "User (httpuser)"
+msgstr "Utente (httpuser)"
+
+msgid "Password (httppwd)"
+msgstr "Password (httppwd)"
+
+msgid "Server profile"
+msgstr "Profilo server"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "Indirizzo, utente e password non possono contenere spazi."
+
+msgid "Plugin settings"
+msgstr "Impostazioni plugin"
+
+msgid "Show in the extensions menu"
+msgstr "Mostra nel menu estensioni"
+
+msgid "Side of the panel"
+msgstr "Lato del pannello"
+
+msgid "Distance from the edge"
+msgstr "Distanza dal bordo"
+
+msgid "Refresh"
+msgstr "Aggiorna"
+
+msgid "Ask before commands"
+msgstr "Conferma prima dei comandi"
+
+msgid "Show picons"
+msgstr "Mostra picon"
+
+msgid "First steps"
+msgstr "Primi passi"
+
+msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
+msgstr "Il plugin parla con OSCam attraverso la sua webif. Su questo decoder indirizzo, porta e password vengono letti da oscam.conf: non c'è niente da impostare."
+
+msgid "If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."
+msgstr "Se leggi \"offline\": controlla che OSCam sia acceso e che in oscam.conf la sezione [webif] abbia httpport e 127.0.0.1 in httpallowed."
+
+msgid "To change something the web interface must not be read only: httpreadonly = 0."
+msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpreadonly = 0."
+
+msgid "OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."
+msgstr "OSCam su un altro decoder: menu Server, tasto verde, inserisci indirizzo, porta, utente e password della sua webif, poi OK per usarlo."
+
+msgid "Remote control"
+msgstr "Telecomando"
+
+msgid "The colour keys act on the selected row. What they do is written at the bottom."
+msgstr "I tasti colorati agiscono sulla riga selezionata. In basso è scritto cosa fanno."
+
+msgid "OK opens the details. MENU shows the other commands of the screen."
+msgstr "OK apre i dettagli. MENU mostra gli altri comandi della schermata."
+
+msgid "HELP explains the screen. In a form it explains the selected option."
+msgstr "HELP spiega la schermata. In un modulo spiega l'opzione selezionata."
+
+msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
+msgstr "In un modulo: sinistra e destra cambiano il valore, OK apre la tastiera o l'elenco dei valori, verde salva, rosso annulla, blu rimette il valore predefinito."
+
+msgid "Users"
+msgstr "Utenti"
+
+msgid "A user is who asks OSCam for a channel: this receiver (dvbapi) or another one of the house."
+msgstr "Un utente è chi chiede un canale a OSCam: questo decoder (dvbapi) o un altro di casa."
+
+msgid "New user: Users, blue key. Enter User and Password, then a Group: the user sees only the readers that have at least one group in common."
+msgstr "Nuovo utente: Utenti, tasto blu. Inserisci utente e password, poi un gruppo: l'utente vede solo i lettori con almeno un gruppo in comune."
+
+msgid "Red disables the user without deleting it. MENU deletes it."
+msgstr "Rosso disattiva l'utente senza eliminarlo. MENU lo elimina."
+
+msgid "For this receiver the user must be the same written in the DVB-API section, option user."
+msgstr "Per questo decoder l'utente deve essere lo stesso scritto nella sezione DVB-API, opzione user."
+
+msgid "Readers and cards"
+msgstr "Lettori e card"
+
+msgid "A reader is a card slot, or an USB card reader."
+msgstr "Un lettore è uno slot per card, oppure un lettore di card USB."
+
+msgid "New reader: Readers and cards, blue key, From a template. The template already has protocol, device and speed: usually it is enough to save."
+msgstr "Nuovo lettore: Lettori e card, tasto blu, Da un template. Il template ha già protocollo, device e velocità: di solito basta salvare."
+
+msgid "Internal slots: protocol internal, device /dev/sci0 for the first and /dev/sci1 for the second."
+msgstr "Slot interni: protocollo internal, device /dev/sci0 per il primo e /dev/sci1 per il secondo."
+
+msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
+msgstr "Barra verde e Card OK: la card funziona. Da inizializzare: la card non viene letta. Controlla che sia inserita nel verso giusto, poi device, detect e mhz."
+
+msgid "Only one active reader for each slot."
+msgstr "Un solo lettore attivo per ogni slot."
+
+msgid "A template is a text file with values already filled in. Yours go in /etc/enigma2/oscammanager/templates and end with .template."
+msgstr "Un template è un file di testo con i valori già compilati. I tuoi vanno in /etc/enigma2/oscammanager/templates e finiscono con .template."
+
+msgid "Example:"
+msgstr "Esempio:"
+
+msgid "It may contain [reader], [account] or the sections of oscam.conf. An empty value changes nothing."
+msgstr "Può contenere [reader], [account] o le sezioni di oscam.conf. Un valore vuoto non cambia niente."
+
+msgid "From a reader, MENU, Save as template: makes one from a reader that works, without keys and passwords."
+msgstr "Da un lettore, MENU, Salva come template: ne crea uno da un lettore che funziona, senza chiavi e password."
+
+msgid "Import keys from a file"
+msgstr "Importa chiavi da file"
+
+msgid "Long keys do not have to be typed. Write them in a text file, for example:"
+msgstr "Le chiavi lunghe non vanno scritte a mano. Mettile in un file di testo, per esempio:"
+
+msgid "Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB stick."
+msgstr "Copia il file in /etc/enigma2/oscammanager/import, in /tmp o su una chiavetta USB."
+
+msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
+msgstr "Apri il lettore, MENU, Importa chiavi da file. La lunghezza viene controllata prima di salvare: OSCam scarta senza avvisare le chiavi di lunghezza sbagliata."
+
+msgid "The plugin contains no keys."
+msgstr "Il plugin non contiene chiavi."
+
+msgid "Every section of oscam.conf has its own form. HELP explains the selected option."
+msgstr "Ogni sezione di oscam.conf ha il suo modulo. HELP spiega l'opzione selezionata."
+
+msgid "OSCam reads oscam.conf only when it starts: after saving, the plugin asks if it has to restart it."
+msgstr "OSCam legge oscam.conf solo quando parte: dopo il salvataggio il plugin chiede se deve riavviarlo."
+
+msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
+msgstr "Minimo per questo decoder: sezione DVB-API con enabled = sì, boxtype e user. Il template Questo decoder (DVB-API) li compila."
+
+msgid "Comments and options that the plugin does not know stay in the file."
+msgstr "I commenti e le opzioni che il plugin non conosce restano nel file."
+
+msgid "Files and backups"
+msgstr "File e backup"
+
+msgid "Files shows them line by line. OK changes the line, red deletes it, green adds one, yellow loads a whole file, blue saves."
+msgstr "File li mostra riga per riga. OK modifica la riga, rosso la elimina, verde ne aggiunge una, giallo carica un file intero, blu salva."
+
+msgid "Before every save the old version goes to /etc/enigma2/oscammanager/backup. The last 5 are kept."
+msgstr "Prima di ogni salvataggio la versione vecchia va in /etc/enigma2/oscammanager/backup. Restano le ultime 5."
+
+msgid "To go back: open the file, MENU, Restore backup, then blue to save."
+msgstr "Per tornare indietro: apri il file, MENU, Ripristina il backup, poi blu per salvare."
+
+msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
+msgstr "OSCam riscrive oscam.server e oscam.user quando attivi o disattivi lettori e utenti: le opzioni che non conosce si perdono."
+
+msgid "Live log"
+msgstr "Log in diretta"
+
+msgid "Green: answered. Red: not found or timeout. OK shows the whole line, MENU filters by text."
+msgstr "Verde: risposta arrivata. Rosso: non trovato o timeout. OK mostra la riga intera, MENU filtra per testo."
+
+msgid "Clear empties the screen and the log file, if there is one. The lines that come later appear again."
+msgstr "Svuota pulisce la schermata e il file di log, se c'è. Le righe che arrivano dopo ricompaiono."
+
+msgid "Debug: leave it at 0. Raise it only to look for a problem, then put it back to 0."
+msgstr "Debug: lascialo a 0. Alzalo solo per cercare un problema, poi rimettilo a 0."
+
+msgid "If a channel does not open"
+msgstr "Se un canale non si apre"
+
+msgid "1. Readers and cards: the reader must be green, with Card OK."
+msgstr "1. Lettori e card: il lettore deve essere verde, con Card OK."
+
+msgid "2. Card entitlements: the package must be valid."
+msgstr "2. Diritti della card: il pacchetto deve essere valido."
+
+msgid "3. Connected clients: with the channel on, dvbapi must be there. If it is missing, check the DVB-API section."
+msgstr "3. Client collegati: con il canale acceso deve esserci dvbapi. Se manca, controlla la sezione DVB-API."
+
+msgid "4. Users and readers must have a group in common."
+msgstr "4. Utenti e lettori devono avere un gruppo in comune."
+
+msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
+msgstr "5. Log in diretta: not found vuol dire che nessun lettore ha quel canale, timeout che il lettore non ha risposto in tempo."
+
+msgid "Name of the reader. It must be unique."
+msgstr "Nome del lettore. Deve essere unico."
+
+msgid "yes: the reader is used. no: it stays in the file but is off."
+msgstr "sì: il lettore viene usato. no: resta nel file ma è spento."
+
+msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
+msgstr "Tipo di lettore. internal: slot del decoder. smargo, smartreader, mouse: lettori USB."
+
+msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
+msgstr "Dove si trova il lettore: /dev/sci0 e /dev/sci1 per gli slot interni, /dev/ttyUSB0 per molti lettori USB."
+
+msgid "Numbers from 1 to 64. Users with the same group can use this reader."
+msgstr "Numeri da 1 a 64. Gli utenti con lo stesso gruppo possono usare questo lettore."
+
+msgid "Encryption systems the reader answers for. Empty: OSCam reads it from the card."
+msgstr "Sistemi di codifica a cui il lettore risponde. Vuoto: OSCam li legge dalla card."
+
+msgid "Providers the reader answers for, written as CAID:provider."
+msgstr "Provider a cui il lettore risponde, scritti come CAID:provider."
+
+msgid "Service groups allowed on this reader. With ! in front: forbidden."
+msgstr "Gruppi di servizi ammessi su questo lettore. Con ! davanti: vietati."
+
+msgid "Signal that tells if the card is inserted. For internal slots: cd."
+msgstr "Segnale che dice se la card è inserita. Per gli slot interni: cd."
+
+msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
+msgstr "Velocità del lettore. 357 è il valore normale. Troppo alta: la card risponde male."
+
+msgid "Normal speed of the card. Almost always 357."
+msgstr "Velocità normale della card. Quasi sempre 357."
+
+msgid "How the updates of the card are written. Common value: 1,3,2,0."
+msgstr "Come vengono scritti gli aggiornamenti della card. Valore comune: 1,3,2,0."
+
+msgid "yes: the card is never updated by this reader."
+msgstr "sì: questo lettore non aggiorna mai la card."
+
+msgid "Key for some cards: 128 or 240 digits. Use Import keys from a file in the menu of the reader."
+msgstr "Chiave per alcune card: 128 o 240 cifre. Usa Importa chiavi da file nel menu del lettore."
+
+msgid "Key that ties the card to its receiver. Use Import keys from a file in the menu of the reader."
+msgstr "Chiave che lega la card al suo decoder. Usa Importa chiavi da file nel menu del lettore."
+
+msgid "Name of the user. It must be unique."
+msgstr "Nome dell'utente. Deve essere unico."
+
+msgid "Password of the user."
+msgstr "Password dell'utente."
+
+msgid "yes: the user cannot connect."
+msgstr "sì: l'utente non può collegarsi."
+
+msgid "Numbers from 1 to 64. The user can use the readers with the same group."
+msgstr "Numeri da 1 a 64. L'utente può usare i lettori con lo stesso gruppo."
+
+msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
+msgstr "Permette di aggiornare la card tramite questo utente. 1: automatico. Oppure il nome di un lettore."
+
+msgid "Limits the same user connected more than once. 0: no limit. 1: one connection only."
+msgstr "Limita lo stesso utente collegato più volte. 0: nessun limite. 1: una sola connessione."
+
+msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
+msgstr "Ultimo giorno in cui l'utente è valido, come AAAA-MM-GG. Vuoto: nessuna scadenza."
+
+msgid "What the user can see with a monitor program. 0: nothing."
+msgstr "Cosa può vedere l'utente con un programma monitor. 0: niente."
+
+msgid "Service groups allowed to this user. With ! in front: forbidden."
+msgstr "Gruppi di servizi ammessi per questo utente. Con ! davanti: vietati."
+
+msgid "Highest number of connections of this user."
+msgstr "Numero massimo di connessioni di questo utente."
+
+msgid "yes: OSCam opens the channels of this receiver. Without it the TV stays dark."
+msgstr "sì: OSCam apre i canali di questo decoder. Senza, la TV resta nera."
+
+msgid "Name of the user in oscam.user that this receiver uses."
+msgstr "Nome dell'utente in oscam.user usato da questo decoder."
+
+msgid "Type of receiver. For Enigma2: dreambox."
+msgstr "Tipo di decoder. Per Enigma2: dreambox."
+
+msgid "Updates of the card while watching. 1: yes."
+msgstr "Aggiornamento della card mentre guardi. 1: sì."
+
+msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
+msgstr "Come OSCam riceve il canale dal decoder. 0 va bene per quasi tutte le immagini."
+
+msgid "Port of the web interface. With + in front it uses SSL. If you change it, change it in the server profile too."
+msgstr "Porta della webif. Con + davanti usa SSL. Se la cambi, cambiala anche nel profilo server."
+
+msgid "User of the web interface."
+msgstr "Utente della webif."
+
+msgid "Password of the web interface."
+msgstr "Password della webif."
+
+msgid "Addresses that can open the web interface. Always keep 127.0.0.1, or this plugin stops working."
+msgstr "Indirizzi che possono aprire la webif. Lascia sempre 127.0.0.1, o questo plugin smette di funzionare."
+
+msgid "yes: nothing can be changed, not even with this plugin."
+msgstr "sì: non si può modificare niente, nemmeno da questo plugin."
+
+msgid "File in which the log is written. Empty: no file."
+msgstr "File in cui viene scritto il log. Vuoto: nessun file."
+
+msgid "Size in KB at which the log file starts again."
+msgstr "Dimensione in KB a cui il file di log ricomincia."
+
+msgid "Lines kept in memory for the live log. 0: the live log stays empty."
+msgstr "Righe tenute in memoria per il log in diretta. 0: il log in diretta resta vuoto."
+
+msgid "How long OSCam looks for an answer, in milliseconds."
+msgstr "Per quanto tempo OSCam cerca una risposta, in millisecondi."
+
+msgid "After this time, in milliseconds, the fallback readers are asked too."
+msgstr "Dopo questo tempo, in millisecondi, vengono interrogati anche i lettori di riserva."
+
+msgid "Uses the cards of this receiver before the others."
+msgstr "Usa le card di questo decoder prima delle altre."
+
+msgid "From the OSCam manual:"
+msgstr "Dal manuale di OSCam:"
+
+msgid "The OSCam manual says nothing about this option."
+msgstr "Il manuale di OSCam non dice niente su questa opzione."
+
+msgid "left / right: page"
+msgstr "sinistra / destra: pagina"
+
+msgid "up / down: topic"
+msgstr "su / giù: argomento"
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Guide"
+msgstr "Guida"
+
+msgid "HELP opens the right page from every screen"
+msgstr "HELP apre la pagina giusta da ogni schermata"
+
+msgid "ECM time"
+msgstr "Tempo ECM"
+
+msgid "clients"
+msgstr "client"
+
+msgid "Connected clients"
+msgstr "Client collegati"
+
+msgid "Card entitlements"
+msgstr "Diritti della card"
+
+msgid "System and statistics"
+msgstr "Sistema e statistiche"
+
+msgid "Restart and shutdown"
+msgstr "Riavvio e arresto"
+
+msgid "Log"
+msgstr "Log"
+
+msgid "Readers"
+msgstr "Lettori"
+
+msgid "Status and control of OSCam"
+msgstr "Stato e controllo di OSCam"
+
+msgid "right"
+msgstr "destra"
+
+msgid "left"
+msgstr "sinistra"
+
+msgid "This receiver"
+msgstr "Questo decoder"
+
+msgid "%dd %s"
+msgstr "%dg %s"
+
+msgid "%dd %dh"
+msgstr "%dg %dh"
+
+msgid "Idle"
+msgstr "Inattivo"
+
+msgid "%d connected, %d watching"
+msgstr "%d collegati, %d in visione"
+
+msgid "No client is connected"
+msgstr "Nessun client collegato"
+
+msgid "Disconnect"
+msgstr "Scollega"
+
+msgid "User"
+msgstr "Utente"
+
+msgid "Reader"
+msgstr "Lettore"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "OSCam non scollega il client dvbapi"
+
+msgid "%s disconnected"
+msgstr "%s scollegato"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"Scollegare %s?\n"
+"Il client potrà ricollegarsi da solo."
+
+msgid "No reader has answered yet"
+msgstr "Nessun lettore ha ancora risposto"
+
+msgid "The client is no longer connected"
+msgstr "Il client non è più collegato"
+
+msgid "Channel"
+msgstr "Canale"
+
+msgid "Provider"
+msgstr "Provider"
+
+msgid "Answered by"
+msgstr "Risposta da"
+
+msgid "off"
+msgstr "spento"
+
+msgid "on"
+msgstr "attivo"
+
+msgid "active"
+msgstr "attivo"
+
+msgid "Online for"
+msgstr "Collegato da"
+
+msgid "Idle for"
+msgstr "Inattivo da"
+
+msgid "Connection"
+msgstr "Connessione"
+
+msgid "Description"
+msgstr "Descrizione"
+
+msgid "Last %d ECMs"
+msgstr "Ultimi %d ECM"
+
+msgid "No ECM yet"
+msgstr "Ancora nessun ECM"
+
+msgid "Disabled"
+msgstr "Disattivato"
+
+msgid "Expired"
+msgstr "Scaduto"
+
+msgid "Connected, idle"
+msgstr "Collegato, inattivo"
+
+msgid "%d users, %d online"
+msgstr "%d utenti, %d online"
+
+msgid "MENU: other commands"
+msgstr "MENU: altri comandi"
+
+msgid "Enable"
+msgstr "Attiva"
+
+msgid "Disable"
+msgstr "Disattiva"
+
+msgid "Reset stats"
+msgstr "Azzera stat."
+
+msgid "Reload users (oscam.user)"
+msgstr "Ricarica gli utenti (oscam.user)"
+
+msgid "Users reloaded"
+msgstr "Utenti ricaricati"
+
+msgid "Reset the statistics of all users"
+msgstr "Azzera le statistiche di tutti gli utenti"
+
+msgid "Delete %s"
+msgstr "Elimina %s"
+
+msgid "Reset the statistics of all users?"
+msgstr "Azzerare le statistiche di tutti gli utenti?"
+
+msgid "Statistics reset"
+msgstr "Statistiche azzerate"
+
+msgid "%s enabled"
+msgstr "%s attivato"
+
+msgid "%s disabled"
+msgstr "%s disattivato"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"Disattivare l'utente %s?\n"
+"Verrà scollegato."
+
+msgid "Reset the statistics of %s?"
+msgstr "Azzerare le statistiche di %s?"
+
+msgid "Delete the user %s?"
+msgstr "Eliminare l'utente %s?"
+
+msgid "This user is not in oscam.user"
+msgstr "Questo utente non è in oscam.user"
+
+msgid "Protocol"
+msgstr "Protocollo"
+
+msgid "From cache"
+msgstr "Da cache"
+
+msgid "Ignored"
+msgstr "Ignorati"
+
+msgid "Last ECM time"
+msgstr "Ultimo tempo ECM"
+
+msgid "Seconds between ECMs"
+msgstr "Secondi tra gli ECM"
+
+msgid "Time on channel"
+msgstr "Tempo sul canale"
+
+msgid "Connected"
+msgstr "Collegato"
+
+msgid "Needs init"
+msgstr "Da inizializzare"
+
+msgid "Off"
+msgstr "Spento"
+
+msgid "Card error"
+msgstr "Errore card"
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Disable the reader %s?"
+msgstr "Disattivare il lettore %s?"
+
+msgid "Restart the reader %s?"
+msgstr "Riavviare il lettore %s?"
+
+msgid "%s restarted"
+msgstr "%s riavviato"
+
+msgid "%d ready of %d"
+msgstr "%d pronti su %d"
+
+msgid "Entitlements"
+msgstr "Diritti"
+
+msgid "Empty reader"
+msgstr "Lettore vuoto"
+
+msgid "From a template"
+msgstr "Da un template"
+
+msgid "Reload readers (oscam.server)"
+msgstr "Ricarica i lettori (oscam.server)"
+
+msgid "Readers reloaded"
+msgstr "Lettori ricaricati"
+
+msgid "Reset the statistics of all readers"
+msgstr "Azzera le statistiche di tutti i lettori"
+
+msgid "Reset the statistics of all readers?"
+msgstr "Azzerare le statistiche di tutti i lettori?"
+
+msgid "This reader is not in oscam.server"
+msgstr "Questo lettore non è in oscam.server"
+
+msgid "Status"
+msgstr "Stato"
+
+msgid "ECM filtered (header / length)"
+msgstr "ECM filtrati (header / lunghezza)"
+
+msgid "unknown / global / shared / unique"
+msgstr "sconosciuti / globali / condivisi / unici"
+
+msgid "Written"
+msgstr "Scritti"
+
+msgid "Skipped"
+msgstr "Saltati"
+
+msgid "Blocked"
+msgstr "Bloccati"
+
+msgid "Errors"
+msgstr "Errori"
+
+msgid "Loadbalancer weight"
+msgstr "Peso loadbalancer"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: modifica, template, importa chiavi..."
+
+msgid "Statistics by channel"
+msgstr "Statistiche per canale"
+
+msgid "Read the card again"
+msgstr "Rileggi la card"
+
+msgid "Reading the card again"
+msgstr "Rilettura della card avviata"
+
+msgid "Apply a template"
+msgstr "Applica un template"
+
+msgid "Save as template (without keys)"
+msgstr "Salva come template (senza chiavi)"
+
+msgid "Delete reader"
+msgstr "Elimina lettore"
+
+msgid "Template saved"
+msgstr "Template salvato"
+
+msgid "Name of the template"
+msgstr "Nome del template"
+
+msgid "Delete the reader %s?"
+msgstr "Eliminare il lettore %s?"
+
+msgid "Reader statistics"
+msgstr "Statistiche lettore"
+
+msgid "%s, %d entries"
+msgstr "%s, %d voci"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "Nessuna statistica: serve il loadbalancer attivo"
+
+msgid "expired"
+msgstr "scaduto"
+
+msgid "expires in %d days"
+msgstr "scade tra %d giorni"
+
+msgid "valid"
+msgstr "valido"
+
+msgid "%d expired entries not shown"
+msgstr "%d voci scadute non mostrate"
+
+msgid "No entitlement on this card"
+msgstr "Nessun diritto su questa card"
+
+msgid "Read again"
+msgstr "Rileggi"
+
+msgid "Valid only"
+msgstr "Solo validi"
+
+msgid "Show expired"
+msgstr "Anche scaduti"
+
+msgid "Clear"
+msgstr "Svuota"
+
+msgid "Resume"
+msgstr "Riprendi"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Smaller"
+msgstr "Riduci"
+
+msgid "Full screen"
+msgstr "Schermo intero"
+
+msgid "Paused"
+msgstr "In pausa"
+
+msgid "Refresh every 2 s"
+msgstr "Aggiornamento ogni 2 s"
+
+msgid " with \"%s\""
+msgstr " con \"%s\""
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: riga intera   MENU: filtro   HELP"
+
+msgid "Show only the lines with"
+msgstr "Mostra solo le righe con"
+
+msgid "Log cleared"
+msgstr "Log svuotato"
+
+msgid "Clear the log?"
+msgstr "Svuotare il log?"
+
+msgid "No debug"
+msgstr "Nessun debug"
+
+msgid "Detailed error messages"
+msgstr "Errori dettagliati"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "ATR, dump ECM e CW"
+
+msgid "Reader traffic"
+msgstr "Traffico lettori"
+
+msgid "Client traffic"
+msgstr "Traffico client"
+
+msgid "Reader device, IFD layer"
+msgstr "Lettore, livello IFD"
+
+msgid "Reader device, I/O layer"
+msgstr "Lettore, livello I/O"
+
+msgid "Client ECM"
+msgstr "ECM dei client"
+
+msgid "Everything"
+msgstr "Tutto"
+
+msgid "Debug level"
+msgstr "Livello di debug"
+
+msgid "Level %d, OK switches on or off"
+msgstr "Livello %d, OK attiva o spegne"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "Carico 1 / 5 / 15 min"
+
+msgid "OSCam memory"
+msgstr "Memoria OSCam"
+
+msgid "Free memory"
+msgstr "Memoria libera"
+
+msgid "ECM found"
+msgstr "ECM trovati"
+
+msgid "ECM not found"
+msgstr "ECM non trovati"
+
+msgid "ECMs per minute"
+msgstr "ECM al minuto"
+
+msgid "Users online"
+msgstr "Utenti online"
+
+msgid "Active readers"
+msgstr "Lettori attivi"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX push / got / hit"
+
+msgid "Processes"
+msgstr "Processi"
+
+msgid "Started"
+msgstr "Avviato"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "Azzerare le statistiche di tutti gli utenti e lettori?"
+
+msgid "%s attempts, user %s"
+msgstr "%s tentativi, utente %s"
+
+msgid "to release"
+msgstr "al rilascio"
+
+msgid "%d blocked addresses"
+msgstr "%d indirizzi bloccati"
+
+msgid "No address is blocked"
+msgstr "Nessun indirizzo bloccato"
+
+msgid "Unblock"
+msgstr "Sblocca"
+
+msgid "Unblock all"
+msgstr "Sblocca tutti"
+
+msgid "Unblock all addresses?"
+msgstr "Sbloccare tutti gli indirizzi?"
+
+msgid "Address unblocked"
+msgstr "Indirizzo sbloccato"
+
+msgid "List emptied"
+msgstr "Elenco svuotato"
+
+msgid "Restart OSCam"
+msgstr "Riavvia OSCam"
+
+msgid "Back in a few seconds"
+msgstr "Torna attivo in pochi secondi"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Riavviare OSCam?\n"
+"Tutti i client verranno scollegati."
+
+msgid "OSCam is restarting"
+msgstr "OSCam si sta riavviando"
+
+msgid "Shut down OSCam"
+msgstr "Arresta OSCam"
+
+msgid "You cannot start it again from here"
+msgstr "Da qui non potrai riaccenderlo"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"Arrestare OSCam?\n"
+"Tutti i client verranno scollegati. Per riaccenderlo usa il gestore softcam del decoder."
+
+msgid "OSCam is shutting down"
+msgstr "OSCam si sta arrestando"
+
+msgid "Reload readers"
+msgstr "Ricarica i lettori"
+
+msgid "Reads oscam.server again"
+msgstr "Rilegge oscam.server"
+
+msgid "Reload users"
+msgstr "Ricarica gli utenti"
+
+msgid "Reads oscam.user again"
+msgstr "Rilegge oscam.user"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Utente o password della webif non accettati"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam rifiuta questo indirizzo: controlla httpallowed"
+
+msgid "OSCam does not answer"
+msgstr "OSCam non risponde"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "La webif è in sola lettura (httpreadonly)"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "Risposta non riconosciuta: OSCam forse è troppo vecchio"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "Questo OSCam non gestisce il file %s"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s è troppo grande per l'invio: aumenta httpmaxrequestsize"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "%s non è stato salvato. La versione precedente è nei backup."
+
+msgid "The web interface answered with error %s"
+msgstr "La webif ha risposto con l'errore %s"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "La voce non c'è più: riapri l'elenco"
+
+msgid "The name %s is already in use"
+msgstr "Il nome %s è già in uso"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"
+
+msgid "online"
+msgstr "online"
+
+msgid "offline"
+msgstr "offline"
+
+msgid "Reading..."
+msgstr "Lettura..."
+
+msgid "not set"
+msgstr "non impostato"
+
+msgid "About"
+msgstr "Informazioni"
+
+msgid "Manages OSCam from the TV"
+msgstr "Gestisce OSCam dalla TV"
+
+msgid "Author:"
+msgstr "Autore:"
+
+msgid "Credits"
+msgstr "Crediti"
+
+msgid "the idea, and the picon lookup"
+msgstr "l'idea e la ricerca dei picon"
+
+msgid "OscamStatus, from which the server list format comes"
+msgstr "OscamStatus, da cui viene il formato della lista server"
+
+msgid "OSCam, and the manual shown by the HELP key"
+msgstr "OSCam e il manuale mostrato dal tasto HELP"
+
+msgid "Free software, GNU GPL license. No warranty."
+msgstr "Software libero, licenza GNU GPL. Nessuna garanzia."
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: impostazioni, info   HELP: guida"
+
+msgid "OSCam folder"
+msgstr "Cartella OSCam"
+
+msgid "There is no oscam.conf in %s"
+msgstr "In %s non c'è oscam.conf"
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "oscam.conf non trovato: MENU, Impostazioni plugin"
+
+msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
+msgstr "I file sono sempre quelli che OSCam sta usando: non c'è niente da importare. La loro cartella è scritta sotto Configurazione OSCam e File. Se il plugin non la trova, impostala con MENU, Impostazioni plugin."
+
+msgid "OSCam folder (automatic)"
+msgstr "Cartella OSCam (automatica)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "Cartella OSCam (scelta da te)"

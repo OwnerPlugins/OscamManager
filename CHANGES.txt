@@ -1,0 +1,10 @@
+1.0 - First release
+Clients: channel, ECM time, chart of the last ECMs, disconnect
+Users and readers: create, edit, enable, disable, delete, statistics
+Card entitlements, failban, system, restart
+Live log: band or full screen, pause, filter, debug level, clear
+Forms for oscam.conf, oscam.server, oscam.user and oscam.services
+Files line by line, with backup before every save
+Templates and import of long keys from a text file
+Guide, and explanation of the options with the HELP key
+One skin for HD and FHD

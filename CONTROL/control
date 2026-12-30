@@ -1,0 +1,11 @@
+Package: enigma2-plugin-extensions-oscammanager
+Version: 1.0
+Description: OscamManager - manage OSCam from the TV: clients, users, readers, live log, configuration, files with backup, templates, guide
+Section: extra
+Priority: optional
+Maintainer: Lululla
+License: GPL-3.0
+Architecture: all
+OE: 2.0
+Homepage: https://github.com/Belfagor2005/OscamManager
+Source: enigma2-plugin-extensions-oscammanager

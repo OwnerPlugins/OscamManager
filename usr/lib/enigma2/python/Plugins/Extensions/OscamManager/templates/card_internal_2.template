@@ -1,0 +1,13 @@
+# name: Internal card slot 2
+# description: Card reader of the receiver, second slot
+
+[reader]
+label    = internal-2
+enable   = 1
+protocol = internal
+device   = /dev/sci1
+detect = cd
+mhz      = 357
+cardmhz  = 357
+emmcache = 1,3,2,0
+group    = 1

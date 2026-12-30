@@ -1,0 +1,10 @@
+#!/bin/sh
+echo "Checking for an older version of OscamManager..."
+if [ -d "/usr/lib/enigma2/python/Plugins/Extensions/OscamManager" ]; then
+    rm -rf "/usr/lib/enigma2/python/Plugins/Extensions/OscamManager" > /dev/null 2>&1
+    echo "An older version of OscamManager was found and removed."
+else
+    echo "OscamManager was not found on the box: new installation."
+fi
+echo "Proceeding to installation..."
+exit 0

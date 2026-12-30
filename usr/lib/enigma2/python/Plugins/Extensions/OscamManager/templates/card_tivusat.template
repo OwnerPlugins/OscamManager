@@ -1,0 +1,15 @@
+# name: Tivusat card
+# description: Own card in slot 1. Keys are not included
+
+[reader]
+label       = tivusat
+enable      = 1
+protocol    = internal
+device      = /dev/sci0
+caid        = 183E
+detect      = cd
+nagra_read  = 1
+mhz         = 500
+group       = 1
+emmcache    = 1,15,3,0
+resetalways = 1

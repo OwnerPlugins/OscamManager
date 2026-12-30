@@ -1,0 +1,1224 @@
+# OscamManager translations
+msgid ""
+msgstr ""
+"Project-Id-Version: OscamManager\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "   part %d of %d"
+msgstr ""
+
+msgid " with \"%s\""
+msgstr ""
+
+msgid "%d blocked addresses"
+msgstr ""
+
+msgid "%d bytes found. Which key is it?"
+msgstr ""
+
+msgid "%d connected, %d watching"
+msgstr ""
+
+msgid "%d expired entries not shown"
+msgstr ""
+
+msgid "%d lines"
+msgstr ""
+
+msgid "%d options"
+msgstr ""
+
+msgid "%d ready of %d"
+msgstr ""
+
+msgid "%d users, %d online"
+msgstr ""
+
+msgid "%dd %dh"
+msgstr ""
+
+msgid "%dd %s"
+msgstr ""
+
+msgid "%s attempts, user %s"
+msgstr ""
+
+msgid "%s deleted"
+msgstr ""
+
+msgid "%s disabled"
+msgstr ""
+
+msgid "%s disconnected"
+msgstr ""
+
+msgid "%s does not exist yet"
+msgstr ""
+
+msgid "%s enabled"
+msgstr ""
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr ""
+
+msgid "%s restarted"
+msgstr ""
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr ""
+
+msgid "%s, %d entries"
+msgstr ""
+
+msgid "%s: %d bytes, OK"
+msgstr ""
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr ""
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr ""
+
+msgid "1. Readers and cards: the reader must be green, with Card OK."
+msgstr ""
+
+msgid "2. Card entitlements: the package must be valid."
+msgstr ""
+
+msgid "3. Connected clients: with the channel on, dvbapi must be there. If it is missing, check the DVB-API section."
+msgstr ""
+
+msgid "4. Users and readers must have a group in common."
+msgstr ""
+
+msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
+msgstr ""
+
+msgid "A reader is a card slot, or an USB card reader."
+msgstr ""
+
+msgid "A template is a text file with values already filled in. Yours go in /etc/enigma2/oscammanager/templates and end with .template."
+msgstr ""
+
+msgid "A user is who asks OSCam for a channel: this receiver (dvbapi) or another one of the house."
+msgstr ""
+
+msgid "ATR, ECM and CW dumps"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Active readers"
+msgstr ""
+
+msgid "Add line"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Address unblocked"
+msgstr ""
+
+msgid "Address, user and password cannot contain spaces."
+msgstr ""
+
+msgid "Addresses that can open the web interface. Always keep 127.0.0.1, or this plugin stops working."
+msgstr ""
+
+msgid "Advanced"
+msgstr ""
+
+msgid "After this time, in milliseconds, the fallback readers are asked too."
+msgstr ""
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr ""
+
+msgid "Answered by"
+msgstr ""
+
+msgid "Anti-cascading"
+msgstr ""
+
+msgid "Apply a template"
+msgstr ""
+
+msgid "Apply the template %s?\nIt changes: %s"
+msgstr ""
+
+msgid "Ask before commands"
+msgstr ""
+
+msgid "Author:"
+msgstr ""
+
+msgid "Back in a few seconds"
+msgstr ""
+
+msgid "Before every save the old version goes to /etc/enigma2/oscammanager/backup. The last 5 are kept."
+msgstr ""
+
+msgid "Blocked"
+msgstr ""
+
+msgid "CacheEX push / got / hit"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Card entitlements"
+msgstr ""
+
+msgid "Card error"
+msgstr ""
+
+msgid "Card reader"
+msgstr ""
+
+msgid "Card reader of the receiver, first slot"
+msgstr ""
+
+msgid "Card reader of the receiver, second slot"
+msgstr ""
+
+msgid "Card system"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid "Choose a file"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Clear empties the screen and the log file, if there is one. The lines that come later appear again."
+msgstr ""
+
+msgid "Clear the log?"
+msgstr ""
+
+msgid "Client ECM"
+msgstr ""
+
+msgid "Client traffic"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Close without saving the changes?"
+msgstr ""
+
+msgid "Comments and options that the plugin does not know stay in the file."
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Connected clients"
+msgstr ""
+
+msgid "Connected, idle"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
+msgid "Connection OK: OSCam %s"
+msgstr ""
+
+msgid "Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB stick."
+msgstr ""
+
+msgid "Copy them into the reader %s?"
+msgstr ""
+
+msgid "Credits"
+msgstr ""
+
+msgid "Debug level"
+msgstr ""
+
+msgid "Debug: leave it at 0. Raise it only to look for a problem, then put it back to 0."
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete %s"
+msgstr ""
+
+msgid "Delete line"
+msgstr ""
+
+msgid "Delete reader"
+msgstr ""
+
+msgid "Delete the group %s?"
+msgstr ""
+
+msgid "Delete the reader %s?"
+msgstr ""
+
+msgid "Delete the template %s?"
+msgstr ""
+
+msgid "Delete the user %s?"
+msgstr ""
+
+msgid "Delete this server?"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Detailed error messages"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Disable the reader %s?"
+msgstr ""
+
+msgid "Disable the user %s?\nIt will be disconnected."
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Disconnect %s?\nThe client may connect again by itself."
+msgstr ""
+
+msgid "Distance from the edge"
+msgstr ""
+
+msgid "ECM filtered (header / length)"
+msgstr ""
+
+msgid "ECM found"
+msgstr ""
+
+msgid "ECM not found"
+msgstr ""
+
+msgid "ECM time"
+msgstr ""
+
+msgid "ECMs per minute"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Empty reader"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Encryption systems the reader answers for. Empty: OSCam reads it from the card."
+msgstr ""
+
+msgid "Enter a name first"
+msgstr ""
+
+msgid "Entitlements"
+msgstr ""
+
+msgid "Errors"
+msgstr ""
+
+msgid "Every section of oscam.conf has its own form. HELP explains the selected option."
+msgstr ""
+
+msgid "Everything"
+msgstr ""
+
+msgid "Example:"
+msgstr ""
+
+msgid "Expired"
+msgstr ""
+
+msgid "File in which the log is written. Empty: no file."
+msgstr ""
+
+msgid "Files"
+msgstr ""
+
+msgid "Files and backups"
+msgstr ""
+
+msgid "Files shows them line by line. OK changes the line, red deletes it, green adds one, yellow loads a whole file, blue saves."
+msgstr ""
+
+msgid "Find"
+msgstr ""
+
+msgid "Find next \"%s\""
+msgstr ""
+
+msgid "First steps"
+msgstr ""
+
+msgid "Folders of the receiver"
+msgstr ""
+
+msgid "For this receiver the user must be the same written in the DVB-API section, option user."
+msgstr ""
+
+msgid "Free memory"
+msgstr ""
+
+msgid "Free software, GNU GPL license. No warranty."
+msgstr ""
+
+msgid "From a reader, MENU, Save as template: makes one from a reader that works, without keys and passwords."
+msgstr ""
+
+msgid "From a template"
+msgstr ""
+
+msgid "From cache"
+msgstr ""
+
+msgid "From the OSCam manual:"
+msgstr ""
+
+msgid "Full screen"
+msgstr ""
+
+msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
+msgstr ""
+
+msgid "Green: answered. Red: not found or timeout. OK shows the whole line, MENU filters by text."
+msgstr ""
+
+msgid "Guide"
+msgstr ""
+
+msgid "HELP explains the screen. In a form it explains the selected option."
+msgstr ""
+
+msgid "HELP opens the right page from every screen"
+msgstr ""
+
+msgid "Highest number of connections of this user."
+msgstr ""
+
+msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
+msgstr ""
+
+msgid "How long OSCam looks for an answer, in milliseconds."
+msgstr ""
+
+msgid "How the updates of the card are written. Common value: 1,3,2,0."
+msgstr ""
+
+msgid "Idle"
+msgstr ""
+
+msgid "Idle for"
+msgstr ""
+
+msgid "If a channel does not open"
+msgstr ""
+
+msgid "If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."
+msgstr ""
+
+msgid "Ignored"
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Import keys from a file"
+msgstr ""
+
+msgid "Imported: %s"
+msgstr ""
+
+msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
+msgstr ""
+
+msgid "Internal card slot 1"
+msgstr ""
+
+msgid "Internal card slot 2"
+msgstr ""
+
+msgid "Internal slots: protocol internal, device /dev/sci0 for the first and /dev/sci1 for the second."
+msgstr ""
+
+msgid "It may contain [reader], [account] or the sections of oscam.conf. An empty value changes nothing."
+msgstr ""
+
+msgid "Key for some cards: 128 or 240 digits. Use Import keys from a file in the menu of the reader."
+msgstr ""
+
+msgid "Key that ties the card to its receiver. Use Import keys from a file in the menu of the reader."
+msgstr ""
+
+msgid "Keys and pairing"
+msgstr ""
+
+msgid "Last %d ECMs"
+msgstr ""
+
+msgid "Last ECM time"
+msgstr ""
+
+msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
+msgstr ""
+
+msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
+msgstr ""
+
+msgid "Level %d, OK switches on or off"
+msgstr ""
+
+msgid "Limits"
+msgstr ""
+
+msgid "Limits the same user connected more than once. 0: no limit. 1: one connection only."
+msgstr ""
+
+msgid "Line %d"
+msgstr ""
+
+msgid "Lines kept in memory for the live log. 0: the live log stays empty."
+msgstr ""
+
+msgid "List emptied"
+msgstr ""
+
+msgid "Live log"
+msgstr ""
+
+msgid "Load 1 / 5 / 15 min"
+msgstr ""
+
+msgid "Loadbalancer weight"
+msgstr ""
+
+msgid "Loaded. Press blue to save it."
+msgstr ""
+
+msgid "Log"
+msgstr ""
+
+msgid "Log cleared"
+msgstr ""
+
+msgid "Long keys do not have to be typed. Write them in a text file, for example:"
+msgstr ""
+
+msgid "MENU: edit, template, import keys..."
+msgstr ""
+
+msgid "MENU: find"
+msgstr ""
+
+msgid "MENU: other commands"
+msgstr ""
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr ""
+
+msgid "Main settings"
+msgstr ""
+
+msgid "Manages OSCam from the TV"
+msgstr ""
+
+msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
+msgstr ""
+
+msgid "Mouse USB reader"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Name of the group"
+msgstr ""
+
+msgid "Name of the reader. It must be unique."
+msgstr ""
+
+msgid "Name of the template"
+msgstr ""
+
+msgid "Name of the user in oscam.user that this receiver uses."
+msgstr ""
+
+msgid "Name of the user. It must be unique."
+msgstr ""
+
+msgid "Needs init"
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "New line"
+msgstr ""
+
+msgid "New reader"
+msgstr ""
+
+msgid "New reader: Readers and cards, blue key, From a template. The template already has protocol, device and speed: usually it is enough to save."
+msgstr ""
+
+msgid "New user"
+msgstr ""
+
+msgid "New user: Users, blue key. Enter User and Password, then a Group: the user sees only the readers that have at least one group in common."
+msgstr ""
+
+msgid "Next part"
+msgstr ""
+
+msgid "No ECM yet"
+msgstr ""
+
+msgid "No address is blocked"
+msgstr ""
+
+msgid "No client is connected"
+msgstr ""
+
+msgid "No debug"
+msgstr ""
+
+msgid "No entitlement on this card"
+msgstr ""
+
+msgid "No key found in this file"
+msgstr ""
+
+msgid "No reader has answered yet"
+msgstr ""
+
+msgid "No service group"
+msgstr ""
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr ""
+
+msgid "No template"
+msgstr ""
+
+msgid "Normal speed of the card. Almost always 357."
+msgstr ""
+
+msgid "Not found"
+msgstr ""
+
+msgid "Nothing to save"
+msgstr ""
+
+msgid "Numbers from 1 to 64. The user can use the readers with the same group."
+msgstr ""
+
+msgid "Numbers from 1 to 64. Users with the same group can use this reader."
+msgstr ""
+
+msgid "OK opens the details. MENU shows the other commands of the screen."
+msgstr ""
+
+msgid "OK selects the server in use"
+msgstr ""
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr ""
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr ""
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr ""
+
+msgid "OSCam configuration"
+msgstr ""
+
+msgid "OSCam does not answer"
+msgstr ""
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr ""
+
+msgid "OSCam folder"
+msgstr ""
+
+msgid "OSCam folder (automatic)"
+msgstr ""
+
+msgid "OSCam folder (chosen by you)"
+msgstr ""
+
+msgid "OSCam is restarting"
+msgstr ""
+
+msgid "OSCam is shutting down"
+msgstr ""
+
+msgid "OSCam memory"
+msgstr ""
+
+msgid "OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."
+msgstr ""
+
+msgid "OSCam reads oscam.conf only when it starts: after saving, the plugin asks if it has to restart it."
+msgstr ""
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr ""
+
+msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
+msgstr ""
+
+msgid "OSCam, and the manual shown by the HELP key"
+msgstr ""
+
+msgid "OSCam: %s"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Online for"
+msgstr ""
+
+msgid "Only one active reader for each slot."
+msgstr ""
+
+msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
+msgstr ""
+
+msgid "OscamStatus, from which the server list format comes"
+msgstr ""
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr ""
+
+msgid "Password (httppwd)"
+msgstr ""
+
+msgid "Password of the user."
+msgstr ""
+
+msgid "Password of the web interface."
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Paused"
+msgstr ""
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr ""
+
+msgid "Plugin settings"
+msgstr ""
+
+msgid "Port"
+msgstr ""
+
+msgid "Port of the web interface. With + in front it uses SSL. If you change it, change it in the server profile too."
+msgstr ""
+
+msgid "Previous part"
+msgstr ""
+
+msgid "Processes"
+msgstr ""
+
+msgid "Protocol"
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "Providers the reader answers for, written as CAID:provider."
+msgstr ""
+
+msgid "Put your own .template files in the folder above"
+msgstr ""
+
+msgid "Read again"
+msgstr ""
+
+msgid "Read the card again"
+msgstr ""
+
+msgid "Reader"
+msgstr ""
+
+msgid "Reader device, I/O layer"
+msgstr ""
+
+msgid "Reader device, IFD layer"
+msgstr ""
+
+msgid "Reader statistics"
+msgstr ""
+
+msgid "Reader traffic"
+msgstr ""
+
+msgid "Readers"
+msgstr ""
+
+msgid "Readers and cards"
+msgstr ""
+
+msgid "Readers reloaded"
+msgstr ""
+
+msgid "Reading %s..."
+msgstr ""
+
+msgid "Reading the card again"
+msgstr ""
+
+msgid "Reading..."
+msgstr ""
+
+msgid "Reads oscam.server again"
+msgstr ""
+
+msgid "Reads oscam.user again"
+msgstr ""
+
+msgid "Red disables the user without deleting it. MENU deletes it."
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Refresh every 2 s"
+msgstr ""
+
+msgid "Reload readers"
+msgstr ""
+
+msgid "Reload readers (oscam.server)"
+msgstr ""
+
+msgid "Reload users"
+msgstr ""
+
+msgid "Reload users (oscam.user)"
+msgstr ""
+
+msgid "Remote control"
+msgstr ""
+
+msgid "Replace the content of %s with\n%s?"
+msgstr ""
+
+msgid "Reset stats"
+msgstr ""
+
+msgid "Reset the statistics of %s?"
+msgstr ""
+
+msgid "Reset the statistics of all readers"
+msgstr ""
+
+msgid "Reset the statistics of all readers?"
+msgstr ""
+
+msgid "Reset the statistics of all users"
+msgstr ""
+
+msgid "Reset the statistics of all users and readers?"
+msgstr ""
+
+msgid "Reset the statistics of all users?"
+msgstr ""
+
+msgid "Restart"
+msgstr ""
+
+msgid "Restart OSCam"
+msgstr ""
+
+msgid "Restart OSCam?\nAll clients will be disconnected."
+msgstr ""
+
+msgid "Restart and shutdown"
+msgstr ""
+
+msgid "Restart the reader %s?"
+msgstr ""
+
+msgid "Restore backup of %s"
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save %s?\nThe previous version is kept as a backup."
+msgstr ""
+
+msgid "Save as template (without keys)"
+msgstr ""
+
+msgid "Saved"
+msgstr ""
+
+msgid "Saved. The changes become active when OSCam restarts.\nRestart it now?"
+msgstr ""
+
+msgid "Saving..."
+msgstr ""
+
+msgid "Seconds between ECMs"
+msgstr ""
+
+msgid "Section"
+msgstr ""
+
+msgid "Serial USB reader, change the device if needed"
+msgstr ""
+
+msgid "Server profile"
+msgstr ""
+
+msgid "Servers"
+msgstr ""
+
+msgid "Service group"
+msgstr ""
+
+msgid "Service groups"
+msgstr ""
+
+msgid "Service groups allowed on this reader. With ! in front: forbidden."
+msgstr ""
+
+msgid "Service groups allowed to this user. With ! in front: forbidden."
+msgstr ""
+
+msgid "Show expired"
+msgstr ""
+
+msgid "Show in the extensions menu"
+msgstr ""
+
+msgid "Show only the lines with"
+msgstr ""
+
+msgid "Show picons"
+msgstr ""
+
+msgid "Shut down OSCam"
+msgstr ""
+
+msgid "Shut down OSCam?\nAll clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+
+msgid "Side of the panel"
+msgstr ""
+
+msgid "Signal that tells if the card is inserted. For internal slots: cd."
+msgstr ""
+
+msgid "Size in KB at which the log file starts again."
+msgstr ""
+
+msgid "Skipped"
+msgstr ""
+
+msgid "Smaller"
+msgstr ""
+
+msgid "Smargo USB reader"
+msgstr ""
+
+msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
+msgstr ""
+
+msgid "Started"
+msgstr ""
+
+msgid "Statistics by channel"
+msgstr ""
+
+msgid "Statistics reset"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Status and control of OSCam"
+msgstr ""
+
+msgid "System and statistics"
+msgstr ""
+
+msgid "Template applied"
+msgstr ""
+
+msgid "Template saved"
+msgstr ""
+
+msgid "Templates"
+msgstr ""
+
+msgid "Test"
+msgstr ""
+
+msgid "The OSCam manual says nothing about this option."
+msgstr ""
+
+msgid "The client is no longer connected"
+msgstr ""
+
+msgid "The colour keys act on the selected row. What they do is written at the bottom."
+msgstr ""
+
+msgid "The entry is no longer there: open the list again"
+msgstr ""
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr ""
+
+msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
+msgstr ""
+
+msgid "The name %s is already in use"
+msgstr ""
+
+msgid "The plugin contains no keys."
+msgstr ""
+
+msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
+msgstr ""
+
+msgid "The server in use cannot be deleted"
+msgstr ""
+
+msgid "The web interface answered with error %s"
+msgstr ""
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr ""
+
+msgid "There is no oscam.conf in %s"
+msgstr ""
+
+msgid "There is no template in this file"
+msgstr ""
+
+msgid "This OSCam does not manage the file %s"
+msgstr ""
+
+msgid "This folder is empty"
+msgstr ""
+
+msgid "This is not a text file that can be read"
+msgstr ""
+
+msgid "This reader is not in oscam.server"
+msgstr ""
+
+msgid "This receiver"
+msgstr ""
+
+msgid "This receiver (DVB-API)"
+msgstr ""
+
+msgid "This receiver (automatic)"
+msgstr ""
+
+msgid "This user is not in oscam.user"
+msgstr ""
+
+msgid "Time on channel"
+msgstr ""
+
+msgid "Tivusat card"
+msgstr ""
+
+msgid "To change something the web interface must not be read only: httpreadonly = 0."
+msgstr ""
+
+msgid "To go back: open the file, MENU, Restore backup, then blue to save."
+msgstr ""
+
+msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
+msgstr ""
+
+msgid "Type of receiver. For Enigma2: dreambox."
+msgstr ""
+
+msgid "Unblock"
+msgstr ""
+
+msgid "Unblock all"
+msgstr ""
+
+msgid "Unblock all addresses?"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Updates of the card while watching. 1: yes."
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "User (httpuser)"
+msgstr ""
+
+msgid "User of the web interface."
+msgstr ""
+
+msgid "User or password of the web interface not accepted"
+msgstr ""
+
+msgid "Users"
+msgstr ""
+
+msgid "Users online"
+msgstr ""
+
+msgid "Users reloaded"
+msgstr ""
+
+msgid "Uses the cards of this receiver before the others."
+msgstr ""
+
+msgid "Valid only"
+msgstr ""
+
+msgid "What the user can see with a monitor program. 0: nothing."
+msgstr ""
+
+msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
+msgstr ""
+
+msgid "Written"
+msgstr ""
+
+msgid "You cannot start it again from here"
+msgstr ""
+
+msgid "active"
+msgstr ""
+
+msgid "clients"
+msgstr ""
+
+msgid "dvbapi section and its local user"
+msgstr ""
+
+msgid "expired"
+msgstr ""
+
+msgid "expires in %d days"
+msgstr ""
+
+msgid "in use"
+msgstr ""
+
+msgid "left"
+msgstr ""
+
+msgid "left / right: page"
+msgstr ""
+
+msgid "not set"
+msgstr ""
+
+msgid "off"
+msgstr ""
+
+msgid "offline"
+msgstr ""
+
+msgid "on"
+msgstr ""
+
+msgid "online"
+msgstr ""
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr ""
+
+msgid "read only"
+msgstr ""
+
+msgid "reader"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "services"
+msgstr ""
+
+msgid "the idea, and the picon lookup"
+msgstr ""
+
+msgid "to release"
+msgstr ""
+
+msgid "unknown / global / shared / unique"
+msgstr ""
+
+msgid "up / down: topic"
+msgstr ""
+
+msgid "user"
+msgstr ""
+
+msgid "valid"
+msgstr ""
+
+msgid "yes: OSCam opens the channels of this receiver. Without it the TV stays dark."
+msgstr ""
+
+msgid "yes: nothing can be changed, not even with this plugin."
+msgstr ""
+
+msgid "yes: the card is never updated by this reader."
+msgstr ""
+
+msgid "yes: the reader is used. no: it stays in the file but is off."
+msgstr ""
+
+msgid "yes: the user cannot connect."
+msgstr ""
+
+msgid "yours"
+msgstr ""
+

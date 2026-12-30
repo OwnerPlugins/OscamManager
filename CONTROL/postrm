@@ -1,0 +1,13 @@
+#!/bin/sh
+case "$1" in
+    remove|purge|"") ;;
+    *) exit 0 ;;
+esac
+rm -rf /usr/lib/enigma2/python/Plugins/Extensions/OscamManager > /dev/null 2>&1
+echo "****************************************"
+echo "*  OscamManager removed."
+echo "*  The OSCam configuration has not been touched."
+echo "*  Your templates and backups are still in /etc/enigma2/oscammanager"
+echo "*  Please restart Enigma2.             *"
+echo "****************************************"
+exit 0

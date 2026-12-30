@@ -1,0 +1,16 @@
+# name: This receiver (DVB-API)
+# description: dvbapi section and its local user
+
+[dvbapi]
+enabled  = 1
+au       = 1
+pmt_mode = 0
+user     = dvbapi
+boxtype  = dreambox
+
+[account]
+user     = dvbapi
+group    = 1
+au       = 1
+uniq     = 0
+monlevel = 0

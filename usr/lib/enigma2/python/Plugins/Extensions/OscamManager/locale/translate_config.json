@@ -1,0 +1,5 @@
+{
+    "languages": ["en", "it", "de", "fr", "es", "pt", "nl", "pl", "cs", "ru", "uk", "tr", "el", "ar", "fa", "zh"],
+    "protected_names": ["OscamManager", "OSCam", "oscam.conf", "oscam.server", "oscam.user", "dvbapi", "DVB-API", "Failban", "CacheEX", "httpport", "httpallowed", "httpreadonly", "httpmaxrequestsize", "/etc/enigma2/oscammanager", "/dev/sci0", "/dev/sci1", "/dev/ttyUSB0", ".template", "[reader]", "[account]", "[webif]"],
+    "source_lang": "en"
+}
