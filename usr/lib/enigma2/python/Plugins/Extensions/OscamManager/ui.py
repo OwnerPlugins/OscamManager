@@ -312,6 +312,8 @@ def errorText(err):
             "forbidden": _("OSCam refuses this address: check httpallowed"),
             "offline": _("OSCam does not answer"),
             "readonly": _("The web interface is read only (httpreadonly)"),
+            "stillreadonly": _("OSCam is still read only: it does not use the file\n%s") %
+            err.detail,
             "format": _("Answer not understood: OSCam may be too old"),
             "nofile": _("This OSCam does not manage the file %s") %
             err.detail,
@@ -339,6 +341,7 @@ class Base(Screen):
         self.client = client
         self.alive = True
         self.busy = 0
+        self.unlockTried = False
         self.keyFuncs = {}
         self.hint = ""
         self["title"] = StaticText(title)
@@ -428,11 +431,54 @@ class Base(Screen):
         self["hint"].text = self.hint
 
     def error(self, err):
+        if isinstance(err, OscamError) and err.code == "readonly" and self.client:
+            self.unlock()
+            return
         self.session.open(
             MessageBox,
             errorText(err),
             MessageBox.TYPE_ERROR,
             timeout=10)
+
+    def unlock(self):
+        """OSCam refuses every change: tells why and offers to allow them"""
+        path, closed = self.client.unlockState()
+        if path and not closed and self.unlockTried:
+            # already restarted once: asking again would never end
+            self.session.open(
+                MessageBox,
+                errorText(OscamError("stillreadonly", path)),
+                MessageBox.TYPE_ERROR)
+            return
+        if not path:
+            self.session.open(
+                MessageBox,
+                _("OSCam is read only and refuses every change.\nOn that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."),
+                MessageBox.TYPE_ERROR)
+            return
+        if closed:
+            text = _("OSCam is read only: httpreadonly = 1 in\n%s\n\nAllow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds.")
+        else:
+            text = _("OSCam is running read only, but this is not written in\n%s\n\nRestart OSCam, so it reads the file again?")
+        self.ask(text % path, self.doUnlock, always=True)
+
+    def doUnlock(self):
+        def done(active):
+            if active:
+                self.toast(_("Changes are now allowed"))
+                self.unlocked()
+            else:
+                self.session.open(
+                    MessageBox,
+                    _("oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."),
+                    MessageBox.TYPE_INFO)
+        self.unlockTried = True
+        self.setHint(_("OSCam is restarting"))
+        self.background(self.client.unlock, done)
+
+    def unlocked(self):
+        self.setHint("")
+        self.refresh()
 
     def ask(self, text, func, always=False):
         if not always and not CONFIRM.value:

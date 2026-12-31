@@ -9,11 +9,11 @@ from Screens.MessageBox import MessageBox
 
 from .__init__ import _
 from . import importer
-from .settings import AUTODETECTED, serverTitle, CONFIRM, EXTMENU, FOLDER, LASTSERVER, REFRESH, SIDE, USEPICONS, XOFFSET, oscamServer, readCFG, writeCFG
-from .oscamapi import FILES, FORCED, foundDir, OscamClient, OscamError
+from .settings import AUTODETECTED, serverTitle, CONFIRM, EXTMENU, FOLDER, LASTSERVER, REFRESH, SIDE, UPDATES, USEPICONS, XOFFSET, oscamServer, readCFG, writeCFG
+from .oscamapi import FILES, FORCED, foundDir, instances, OscamClient, OscamError, usualDirs
 from .oscamconf import ConfFile
 from .schema import ACCOUNT, CONF, READER
-from .ui import DESIGNW, MUTED, OK, PLUGINPATH, ROWLINE, S, SELECTED, TEXT, WHITE, Base, Form, Panel, RowList, bandSkin, element, elementValue, errorText
+from .ui import DESIGNW, MUTED, OK, PLUGINPATH, ROWLINE, S, SELECTED, TEXT, WARN, WHITE, Base, Form, Panel, RowList, bandSkin, element, elementValue, errorText
 
 SERVICE = [("Service group", [
     ("disabled", "Disabled", "bool", "0", None, "", 0),
@@ -111,6 +111,7 @@ class FieldsForm(Form):
         self.stored = {}
         self.reset = set()
         self.overlay = {}
+        self.saving = False
         if template:
             source = template.conf.section(section)
             self.overlay = dict(
@@ -166,15 +167,12 @@ class FieldsForm(Form):
             option, text, kind, default, choices, unit, size = f
             if option not in self.elements:
                 current = self.stored.get(option, default)
-                self.elements[option] = (
-                    f,
-                    element(
-                        kind,
-                        self.overlay.get(
-                            option,
-                            current),
-                        choices),
-                    current)
+                item = element(
+                    kind, self.overlay.get(option, current), choices)
+                if option not in self.overlay:
+                    # as the field shows it: "0100" and "100" are not a change
+                    current = elementValue(item)
+                self.elements[option] = (f, item, current)
             rows.append(
                 ("%s (%s)" %
                  (_(text),
@@ -284,12 +282,25 @@ class FieldsForm(Form):
                 else:
                     section.set(option, changes[option])
         self.setHint(_("Saving..."))
+        self.saving = True
         self.background(
             lambda: edit(
                 self.client,
                 self.filename,
                 change),
             self.saved)
+
+    def error(self, err):
+        self.setHint(_("OK: edit   left / right: change   HELP: explanation"))
+        Form.error(self, err)
+
+    def unlocked(self):
+        """changes are allowed now: what was being saved is saved"""
+        if self.saving:
+            self.save()
+        else:
+            self.setHint(
+                _("OK: edit   left / right: change   HELP: explanation"))
 
     def saved(self, how):
         if self.filename in ("oscam.conf",
@@ -571,8 +582,15 @@ class FileView(Base):
                 "Import"), self.importFile), (_("Save"), self.save))
             self.setHint(_("OK: edit line   MENU: find, backups"))
         else:
-            self.setKeys()
-            self.setHint(_("MENU: find"))
+            locked = self.client.readonly and (self.name, True) in FILES
+            self.setKeys((_("Allow changes"), self.unlock) if locked else None)
+            self.setHint(_("Read only   MENU: find"))
+
+    def unlocked(self):
+        if self.lines != self.original:
+            self.store()
+        else:
+            self.start()
 
     def pages(self):
         return max(1, (len(self.lines) + self.PAGE - 1) // self.PAGE)
@@ -689,6 +707,11 @@ class FileView(Base):
         if self.lines == self.original:
             self.toast(_("Nothing to save"))
             return
+        self.ask(
+            _("Save %s?\nThe previous version is kept as a backup.") %
+            self.name, self.store)
+
+    def store(self):
         text = "\n".join(self.lines) + "\n"
 
         def work():
@@ -715,10 +738,7 @@ class FileView(Base):
                 restartNeeded(self, lambda: None)
             else:
                 self.toast(_("Saved"))
-        self.ask(
-            _("Save %s?\nThe previous version is kept as a backup.") %
-            self.name, lambda: self.background(
-                work, done))
+        self.background(work, done)
 
 
 class FilePicker(Panel):
@@ -1019,15 +1039,68 @@ class Servers(Panel):
                     "s": "%s:%s%s" %
                     (s.serverIP,
                      s.serverPort,
-                     "  SSL" if s.useSSL else ""),
-                    "v": _("in use") if i == LASTSERVER.value else "",
+                     "  SSL" if s.useSSL else "") + (
+                        "   " + s.folder.rsplit("/", 1)[1] if s.folder else ""),
+                    "v": _("in use") if i == LASTSERVER.value and not (
+                        s.serverName == AUTODETECTED and FOLDER.value) else "",
                     "vc": OK,
                     "icon": "servers",
                     "data": i,
                     "ok": lambda i=i: self.use(i)})
-        self.setRows(rows)
+        self.setRows(rows + self.localRows())
+
+    def localRows(self):
+        """every OSCam of this receiver, also the ones that are not running"""
+        running = {}
+        active = []
+        for x in instances():
+            if x["folder"] not in running:
+                running[x["folder"]] = x
+                active.append(x["folder"])
+        folders = active + [x for x in usualDirs() if x not in active]
+        if len(folders) < 2:
+            return []
+        rows = []
+        for folder in folders:
+            entry = running.get(folder)
+            on = bool(entry and entry["web"])
+            chosen = on and FOLDER.value == folder and LASTSERVER.value == len(
+                self.servers) - 1
+            rows.append({"t": "OSCam  " + (folder.rsplit("/", 1)[1] or "/"),
+                         "s": folder,
+                         "v": _("in use") if chosen else _("running") if on else _(
+                             "no web interface") if entry else _("stopped"),
+                         "vs": "PID %d" % entry["pid"] if entry else "",
+                         "vc": OK if on else WARN if entry else MUTED,
+                         "icon": "servers",
+                         "ok": lambda folder=folder, on=on, entry=entry: self.useFolder(folder, on, entry)})
+        return rows
+
+    def useFolder(self, folder, on, entry):
+        if entry and not on:
+            self.session.open(
+                MessageBox,
+                _("This OSCam is running (PID %d) but its web interface does not answer on port %d.\nAnother OSCam may already use that port: stop one of the two, or give them different httpport values.") %
+                (entry["pid"], entry["port"]),
+                MessageBox.TYPE_INFO)
+            return
+        if not on:
+            self.toast(
+                _("Not running: start it from the softcam manager of the receiver"))
+            return
+        self.keepFolder(folder)
+        LASTSERVER.value = len(self.servers) - 1
+        LASTSERVER.save()
+        self.close(readCFG()[-1])
+
+    def keepFolder(self, folder):
+        FOLDER.value = FORCED[0] = folder
+        FOLDER.save()
 
     def use(self, i):
+        if self.servers[i].serverName == AUTODETECTED and FOLDER.value:
+            self.keepFolder("")
+            self.servers = readCFG()
         LASTSERVER.value = i
         LASTSERVER.save()
         self.close(self.servers[i])
@@ -1044,7 +1117,7 @@ class Servers(Panel):
              lambda: self.edit(
                 self.current())) if own else None,
             (_("Test"),
-             self.test))
+             self.test) if i is not None else None)
 
     def edit(self, i):
         def closed(server=None):
@@ -1150,6 +1223,7 @@ class Settings(Form):
             (_("Refresh"), REFRESH),
             (_("Ask before commands"), CONFIRM),
             (_("Show picons"), USEPICONS),
+            (_("Look for updates when it opens"), UPDATES),
             (_("OSCam folder (chosen by you)") if FOLDER.value else _("OSCam folder (automatic)"), self.folder),
         ])
 

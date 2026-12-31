@@ -31,6 +31,7 @@ config.plugins.OscamManager.refresh = ConfigSelection(
          x) for x in (
             "2", "5", "10", "30")])
 config.plugins.OscamManager.confirm = ConfigYesNo(default=True)
+config.plugins.OscamManager.updates = ConfigYesNo(default=True)
 config.plugins.OscamManager.usePicons = ConfigYesNo(default=False)
 config.plugins.OscamManager.folder = ConfigText(
     default="", fixed_size=False, visible_width=30)
@@ -42,6 +43,7 @@ SIDE = config.plugins.OscamManager.side
 REFRESH = config.plugins.OscamManager.refresh
 CONFIRM = config.plugins.OscamManager.confirm
 USEPICONS = config.plugins.OscamManager.usePicons
+UPDATES = config.plugins.OscamManager.updates
 FOLDER = config.plugins.OscamManager.folder
 FORCED[0] = FOLDER.value.strip().rstrip("/")
 
@@ -58,13 +60,14 @@ class oscamServer:
     username = ""
     password = ""
     useSSL = False
+    folder = None  # of the automatic one
 
 
 def autodetect():
     """the OSCam of this receiver, read from its own oscam.conf"""
     server = oscamServer()
     server.serverName = AUTODETECTED
-    folder = configDir()
+    folder = server.folder = configDir()
     if folder:
         try:
             with io.open(os.path.join(folder, "oscam.conf"), "rb") as f:
@@ -123,6 +126,11 @@ def activeServer():
     servers = readCFG()
     index = LASTSERVER.value
     return servers[index] if index < len(servers) else servers[0]
+
+
+def sameServer(a, b):
+    return all(getattr(a, x) == getattr(b, x) for x in (
+        "serverName", "serverIP", "serverPort", "username", "password", "useSSL", "folder"))
 
 
 def serverTitle(client):
