@@ -54,6 +54,7 @@ def topics():
         ("import", _("Import keys from a file"), [
             _("Long keys do not have to be typed. Write them in a text file, for example:") + "\nrsakey = 0123AB...",
             _("Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB stick."),
+            _("A file kept elsewhere: choose Whole receiver and open its folder."),
             _("Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."),
             _("The plugin contains no keys."),
         ]),

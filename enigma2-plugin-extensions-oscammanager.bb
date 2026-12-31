@@ -8,9 +8,9 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
 inherit allarch gitpkgv
 
 SRCREV = "${AUTOREV}"
-PV = "1.1+git${SRCPV}"
-PKGV = "1.1+git${GITPKGV}"
-VER = "1.1"
+PV = "1.2+git${SRCPV}"
+PKGV = "1.2+git${GITPKGV}"
+VER = "1.2"
 PR = "r0"
 
 SRC_URI = "git://github.com/OwnerPlugins/OscamManager.git;protocol=https;branch=main"

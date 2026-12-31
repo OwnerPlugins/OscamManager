@@ -770,7 +770,7 @@ class FilePicker(Panel):
             folders = [
                 importer.IMPORTDIR,
                 importer.TEMPLATEDIR,
-                "/tmp"] + mounts
+                "/tmp"] + mounts + ["/"]
             return [(x, True) for x in folders if os.path.isdir(x)]
         result = []
         try:
@@ -792,7 +792,7 @@ class FilePicker(Panel):
         for path, folder in entries:
             rows.append(
                 {
-                    "t": path if self.folder is None else os.path.basename(path),
+                    "t": _("Whole receiver") if path == "/" else path if self.folder is None else os.path.basename(path),
                     "icon": "folder" if folder else "log",
                     "v": "" if folder else "%d KB" %
                     (os.path.getsize(path) //
@@ -818,7 +818,7 @@ class FilePicker(Panel):
         top = self.folder in (
             importer.IMPORTDIR,
             importer.TEMPLATEDIR,
-            "/tmp") or parent == "/media"
+            "/tmp", "/") or parent == "/media"
         self.folder = None if top else parent
         self.refresh()
 
