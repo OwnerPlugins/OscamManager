@@ -1392,3 +1392,9 @@ msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpre
 
 msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
 msgstr "Più OSCam su questo decoder: il plugin segue quello che risponde. Server li mostra tutti."
+
+msgid "Whole receiver"
+msgstr "Tutto il decoder"
+
+msgid "A file kept elsewhere: choose Whole receiver and open its folder."
+msgstr "Un file che sta altrove: scegli Tutto il decoder e apri la sua cartella."

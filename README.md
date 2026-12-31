@@ -1,6 +1,6 @@
 <h1 align="center">📡 OscamManager for Enigma2
 
-![Version](https://img.shields.io/badge/version-1.1-blue)
+![Version](https://img.shields.io/badge/version-1.2-blue)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 ![Python](https://img.shields.io/badge/Python3-only-orange.svg)
 ![Skin](https://img.shields.io/badge/skin-HD%20%7C%20FHD-9cf)
@@ -32,7 +32,7 @@
 - **Live log**: band at the bottom or full screen, pause, filter, debug level
 - **Configuration**: forms for oscam.conf, oscam.server, oscam.user and oscam.services; comments and unknown options are kept
 - **Files** line by line, with a backup before every save (the last 5)
-- **Templates** and import of long keys from a text file
+- **Templates**, also loaded from any folder of the receiver
 - **Guide** in the plugin; the HELP key explains the screen or the selected option
 - More servers: also the OSCam of another receiver, and all the ones installed on this one
 - **Updates**: once a day the plugin looks for a new version and asks before installing it
@@ -117,10 +117,21 @@ The pictures use sample data.
 <td width="280"><a href="screen/rights.jpg"><img src="screen/rights.jpg" width="260" alt="Card entitlements"></a></td>
 <td valign="top">
 <h3>Card entitlements</h3>
-<p>The packages of the card with their expiry date. Yellow is about to expire.</p>
+<p>First the card with its end date, then its packages, if it lists them. Yellow is about to expire.</p>
 <ul>
 <li><b>Green</b> reads the card again</li>
 <li><b>Yellow</b> also shows the expired ones</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="280"><a href="screen/servers.jpg"><img src="screen/servers.jpg" width="260" alt="Servers"></a></td>
+<td valign="top">
+<h3>Servers</h3>
+<p>Every OSCam installed on the receiver, with its folder: running, stopped or without web interface.</p>
+<ul>
+<li><b>OK</b> chooses the one to manage; automatic follows the one that answers</li>
+<li><b>Green</b> adds the OSCam of another receiver, <b>blue</b> tests the connection</li>
 </ul>
 </td>
 </tr>

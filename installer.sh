@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/OscamManager/main/installer.sh -O - | /bin/sh
 
-version='1.1'
-changelog='Online updates, follows the running OSCam, disabled readers stay in the list, saving fixed, card end date'
+version='1.2'
+changelog='Files can be chosen from any folder of the receiver, new pictures in the readme'
 TMPPATH=/tmp/oscammanager-install
 FILEPATH=/tmp/oscammanager-main.tar.gz
 

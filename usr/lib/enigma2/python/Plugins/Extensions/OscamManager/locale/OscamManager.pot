@@ -1363,3 +1363,9 @@ msgstr ""
 
 msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
 msgstr ""
+
+msgid "Whole receiver"
+msgstr ""
+
+msgid "A file kept elsewhere: choose Whole receiver and open its folder."
+msgstr ""

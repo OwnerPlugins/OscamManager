@@ -1,3 +1,7 @@
+1.2 - Files from any folder
+Templates and text files can be chosen from any folder of the receiver, not only /tmp and USB
+Readme: new pictures in English, with the list of the OSCam installed and the end date of the card
+
 1.1 - Online updates and fixes
 Online updates: the plugin tells when there is a new version and asks before installing it
 Readers: a disabled reader that OSCam does not list is taken from oscam.server and can be enabled again
