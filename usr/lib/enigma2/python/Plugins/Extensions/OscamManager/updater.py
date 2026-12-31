@@ -19,7 +19,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 VERSION = re.compile(r"""^__version__\s*=\s*["'](\d+(?:\.\d+)*)["']""", re.M)
-REPO = "Belfagor2005/OscamManager"
+REPO = "OwnerPlugins/OscamManager"
 RAW = "https://raw.githubusercontent.com/%s/main/" % REPO
 ARCHIVE = "https://codeload.github.com/%s/tar.gz/refs/" % REPO
 INSIDE = "usr/lib/enigma2/python/Plugins/Extensions/OscamManager/"

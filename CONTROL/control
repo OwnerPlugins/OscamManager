@@ -7,5 +7,5 @@ Maintainer: Lululla
 License: GPL-3.0
 Architecture: all
 OE: 2.0
-Homepage: https://github.com/Belfagor2005/OscamManager
+Homepage: https://github.com/OwnerPlugins/OscamManager
 Source: enigma2-plugin-extensions-oscammanager

@@ -1,5 +1,5 @@
 #!/bin/bash
-## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/OscamManager/main/installer.sh -O - | /bin/sh
+## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/OscamManager/main/installer.sh -O - | /bin/sh
 
 version='1.1'
 changelog='Online updates, follows the running OSCam, disabled readers stay in the list, saving fixed, card end date'
@@ -73,7 +73,7 @@ fi
 
 # Download and extract
 echo "Downloading OscamManager..."
-wget --no-check-certificate 'https://github.com/Belfagor2005/OscamManager/archive/refs/heads/main.tar.gz' -O "$FILEPATH"
+wget --no-check-certificate 'https://github.com/OwnerPlugins/OscamManager/archive/refs/heads/main.tar.gz' -O "$FILEPATH"
 if [ $? -ne 0 ]; then
     echo "Failed to download OscamManager package!"
     cleanup

@@ -40,7 +40,7 @@
 ## 🛠️ Installation
 
 ```bash
-wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/OscamManager/main/installer.sh -O - | /bin/sh
+wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/OscamManager/main/installer.sh -O - | /bin/sh
 ```
 
 A Python 3 image is needed. OSCam must already be installed, with its web interface on.
