@@ -1250,3 +1250,142 @@ msgstr "Cartella OSCam (automatica)"
 
 msgid "OSCam folder (chosen by you)"
 msgstr "Cartella OSCam (scelta da te)"
+
+#, python-format
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam è ancora in sola lettura: non usa il file\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam è in sola lettura e rifiuta ogni modifica.\n"
+"Su quel decoder metti httpreadonly = 0 nella sezione [webif] di oscam.conf, poi riavvia OSCam."
+
+#, python-format
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam è in sola lettura: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Consentire le modifiche? Il plugin scrive 0 e riavvia OSCam. Il canale può fermarsi per qualche secondo."
+
+#, python-format
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam lavora in sola lettura, ma questo non è scritto in\n"
+"%s\n"
+"\n"
+"Riavviare OSCam, così rilegge il file?"
+
+msgid "Changes are now allowed"
+msgstr "Ora le modifiche sono consentite"
+
+msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgstr "oscam.conf è pronto, ma OSCam va riavviato dal gestore softcam del decoder."
+
+msgid "Allow changes"
+msgstr "Consenti modifiche"
+
+msgid "Read only   MENU: find"
+msgstr "Sola lettura   MENU: cerca"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam in sola lettura: MENU, Consenti modifiche"
+
+msgid "Not loaded"
+msgstr "Non caricato"
+
+msgid "The card does not list single packages"
+msgstr "La card non elenca singoli pacchetti"
+
+#, python-format
+msgid "Card %s"
+msgstr "Card %s"
+
+msgid "running"
+msgstr "in funzione"
+
+msgid "stopped"
+msgstr "fermo"
+
+msgid "Not running: start it from the softcam manager of the receiver"
+msgstr "È fermo: avvialo dal gestore softcam del decoder"
+
+msgid "no web interface"
+msgstr "senza webif"
+
+#, python-format
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d.\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Questo OSCam è acceso (PID %d) ma la sua webif non risponde sulla porta %d.\n"
+"Forse la porta è già usata da un altro OSCam: fermane uno, oppure metti valori diversi in httpport."
+
+msgid "Look for updates when it opens"
+msgstr "Cerca aggiornamenti all'apertura"
+
+msgid "GitHub cannot be reached."
+msgstr "GitHub non è raggiungibile."
+
+msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgstr "Il certificato di GitHub non si può verificare. Controlla la data del decoder, oppure installa ca-certificates."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "Il pacchetto scaricato non è completo. Riprova più tardi."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "Impossibile scrivere i file. Controlla lo spazio libero."
+
+msgid "Updates"
+msgstr "Aggiornamenti"
+
+#, python-format
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s è l'ultima versione."
+
+msgid "Looking for updates..."
+msgstr "Cerco aggiornamenti..."
+
+#, python-format
+msgid "OscamManager %s is available, you have %s."
+msgstr "È disponibile OscamManager %s, tu hai la %s."
+
+msgid "Update now?"
+msgstr "Aggiornare adesso?"
+
+#, python-format
+msgid "Not updated: version %s stays."
+msgstr "Non aggiornato: resta la versione %s."
+
+#, python-format
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "OscamManager %s è installato. Riavviare la GUI adesso?"
+
+msgid "Installing the update..."
+msgstr "Installo l'aggiornamento..."
+
+msgid "Look for updates"
+msgstr "Cerca aggiornamenti"
+
+msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
+msgstr "Aggiornamenti: il plugin li cerca su GitHub una volta al giorno e chiede prima di installare. A mano: MENU, Cerca aggiornamenti."
+
+msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
+msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpreadonly = 0. Se lo è, il plugin propone di cambiarlo."
+
+msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
+msgstr "Più OSCam su questo decoder: il plugin segue quello che risponde. Server li mostra tutti."

@@ -1,3 +1,11 @@
+1.1 - Online updates and fixes
+Online updates: the plugin tells when there is a new version and asks before installing it
+Readers: a disabled reader that OSCam does not list is taken from oscam.server and can be enabled again
+Read only OSCam (httpreadonly = 1): the plugin explains it and offers to allow changes, with a backup of oscam.conf
+Saving: works also with the OSCam versions that wrongly declare their files not writable; no more questions in a loop
+Card entitlements: card system, ROM and end of validity, also when the card has no single packages (Tivusat)
+More than one OSCam on the receiver: the plugin follows the one that is running, the list Servers shows them all
+
 1.0 - First release
 Clients: channel, ECM time, chart of the last ECMs, disconnect
 Users and readers: create, edit, enable, disable, delete, statistics

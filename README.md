@@ -1,6 +1,6 @@
 <h1 align="center">📡 OscamManager for Enigma2
 
-![Version](https://img.shields.io/badge/version-1.0-blue)
+![Version](https://img.shields.io/badge/version-1.1-blue)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 ![Python](https://img.shields.io/badge/Python3-only-orange.svg)
 ![Skin](https://img.shields.io/badge/skin-HD%20%7C%20FHD-9cf)
@@ -34,12 +34,13 @@
 - **Files** line by line, with a backup before every save (the last 5)
 - **Templates** and import of long keys from a text file
 - **Guide** in the plugin; the HELP key explains the screen or the selected option
-- More servers: also the OSCam of another receiver
+- More servers: also the OSCam of another receiver, and all the ones installed on this one
+- **Updates**: once a day the plugin looks for a new version and asks before installing it
 
 ## 🛠️ Installation
 
 ```bash
-wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/OscamManager/main/installer.sh -O - | /bin/sh
+wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/OscamManager/main/installer.sh -O - | /bin/sh
 ```
 
 A Python 3 image is needed. OSCam must already be installed, with its web interface on.
@@ -47,7 +48,8 @@ A Python 3 image is needed. OSCam must already be installed, with its web interf
 ## ⚙️ How it finds OSCam
 
 Folder, port and password are read from the OSCam of the receiver: usually there is nothing to set. If it is not found: MENU, Plugin settings, OSCam folder.
-To change something, `httpreadonly` in oscam.conf must be 0.
+With more than one OSCam, the plugin follows the one that answers; **Servers** shows them all: running, stopped or without web interface.
+To change something, `httpreadonly` in oscam.conf must be 0: if it is not, the plugin offers to change it.
 
 ## 📸 Screen by screen
 

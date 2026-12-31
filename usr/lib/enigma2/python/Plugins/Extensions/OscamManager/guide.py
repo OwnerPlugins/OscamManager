@@ -22,7 +22,8 @@ def topics():
             _("The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."),
             _("The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."),
             _("If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."),
-            _("To change something the web interface must not be read only: httpreadonly = 0."),
+            _("To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."),
+            _("More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."),
             _("OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."),
         ]),
         ("keys", _("Remote control"), [
@@ -82,6 +83,7 @@ def topics():
         ]),
         ("about", _("About"), [
             "OscamManager %s\n%s" % (__version__, _("Manages OSCam from the TV")),
+            _("Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."),
             _("Author:") + " Lululla\n" + HOMEPAGE,
             _("Credits") + "\n"
             + "Pr2: " + _("the idea, and the picon lookup") + "\n"

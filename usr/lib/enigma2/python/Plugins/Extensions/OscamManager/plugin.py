@@ -11,10 +11,16 @@
 # version.
 # ===============================================================================
 
+from time import time
+
+from twisted.internet import threads
+
 from Plugins.Plugin import PluginDescriptor
+from Screens.MessageBox import MessageBox
+from Screens.Standby import TryQuitMainloop
 
 from .__init__ import _
-from .settings import EXTMENU, activeServer, serverTitle
+from .settings import AUTODETECTED, EXTMENU, UPDATES, activeServer, sameServer, serverTitle
 from .editors import ConfigMenu, Servers, Settings
 from .guide import Guide, openTopic
 from .oscamapi import OscamClient, OscamError, configDir, num, plain
@@ -22,6 +28,21 @@ from .status import Clients, Entitlements, Failban, Power, Readers, System, User
 from .ui import Panel, errorText
 
 from . import __version__ as VERSION
+from . import updater
+
+LOOKED = [0]  # when the updates were looked for: once a day is enough
+
+
+def updateError(err):
+    if not isinstance(err, updater.UpdateError):
+        return "%s: %s" % (err.__class__.__name__, err)
+    texts = {
+        "network": _("GitHub cannot be reached."),
+        "certificate": _("The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."),
+        "package": _("The downloaded package is not complete. Try again later."),
+        "space": _("The files cannot be written. Look at the free space."),
+    }
+    return "\n".join(x for x in (texts[err.code], err.detail[:120]) if x)
 
 
 class OscamManager(Panel):
@@ -43,19 +64,96 @@ class OscamManager(Panel):
         s = self.client.server
         self["sub"].text = "%s   %s:%s" % (
             serverTitle(self.client), s.serverIP, s.serverPort)
+        if s.folder:
+            self["sub"].text += "   " + (s.folder.rsplit("/", 1)[1] or "/")
 
     def start(self):
         self.menu({}, [])
+        self.found = None  # new version, not shown yet
         Panel.start(self)
+        if UPDATES.value and not 0 <= time() - LOOKED[0] < 86400:
+            LOOKED[0] = time()
+            self.lookForUpdates(True)
+
+    # --- updates ---
+
+    def lookForUpdates(self, quiet=False):
+        def work():
+            # an error here has nothing to do with OSCam: it is a result like the others
+            try:
+                return updater.check(VERSION), None
+            except Exception as err:
+                return None, err
+
+        def done(result):
+            found, err = result
+            if err:
+                print("[OscamManager] updates:", err)
+                if not quiet:
+                    self.message(_("Updates") + "\n" + updateError(err), MessageBox.TYPE_ERROR)
+            elif found:
+                self.found = found
+                if self.execing or not quiet:
+                    self.offerUpdate()
+            elif not quiet:
+                self.message(_("OscamManager %s is the latest version.") % VERSION, MessageBox.TYPE_INFO)
+        if not quiet:
+            self.toast(_("Looking for updates..."))
+        self.outside(work, done)
+
+    def outside(self, func, done):
+        """like background, but the answer says nothing about OSCam"""
+        threads.deferToThread(func).addCallback(
+            lambda result: done(result) if self.alive else None).addErrback(
+            lambda failure: failure.printTraceback())
+
+    def message(self, text, kind):
+        self.session.open(MessageBox, text, kind)
+
+    def offerUpdate(self):
+        version, changes = self.found
+        self.found = None
+        self.ask("\n".join(
+            [_("OscamManager %s is available, you have %s.") % (version, VERSION)] +
+            ["- " + x for x in changes] + ["", _("Update now?")]),
+            lambda: self.installUpdate(version), always=True)
+
+    def installUpdate(self, version):
+        def work():
+            try:
+                updater.install(version)
+            except Exception as err:
+                return err
+
+        def done(err):
+            if err:
+                print("[OscamManager] update:", err)
+                self.message(_("Not updated: version %s stays.") % VERSION + "\n" + updateError(err),
+                             MessageBox.TYPE_ERROR)
+                return
+            self.ask(_("OscamManager %s is installed. Restart the GUI now?") % version,
+                     lambda: self.session.open(TryQuitMainloop, 3), always=True)
+        self.toastTimer.stop()
+        self.setHint(_("Installing the update..."))
+        self.outside(work, done)
 
     def load(self):
+        if self.client.server.serverName == AUTODETECTED:
+            # another OSCam may have been started in the meantime
+            server = activeServer()
+            if not sameServer(server, self.client.server):
+                self.client = OscamClient(server)
         data, clients = self.client.status()
         return data, clients, len(self.client.failban())
 
     def display(self, data):
         data, clients, banned = data
+        self.showServer()
         self.menu(data, clients, banned)
-        self.setHint(_("MENU: settings, about   HELP: guide"))
+        if self.found and self.execing:
+            self.offerUpdate()
+        self.setHint(_("OSCam is read only: MENU, Allow changes")
+                     if self.client.readonly else _("MENU: settings, about   HELP: guide"))
 
     def menu(self, data, clients, banned=0):
         t, i = data.get("totals", {}), data.get("sysinfo", {})
@@ -125,10 +223,10 @@ class OscamManager(Panel):
             if saved:  # position and side are read when the screen is built
                 self.close(True)
         self.choose(
-            "OscamManager", [
+            "OscamManager", ([(_("Allow changes"), self.unlock)] if self.client.readonly else []) + [
                 (_("Plugin settings"), lambda: self.session.openWithCallback(
                     closed, Settings)), (_("Guide"), lambda: self.session.open(
-                        Guide, self.client)), (_("About"), lambda: openTopic(
+                        Guide, self.client)), (_("Look for updates"), self.lookForUpdates), (_("About"), lambda: openTopic(
                             self.session, "about")), ])
 
 

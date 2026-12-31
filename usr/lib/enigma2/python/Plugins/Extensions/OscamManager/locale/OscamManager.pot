@@ -149,7 +149,9 @@ msgstr ""
 msgid "Apply a template"
 msgstr ""
 
-msgid "Apply the template %s?\nIt changes: %s"
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
 msgstr ""
 
 msgid "Ask before commands"
@@ -293,7 +295,9 @@ msgstr ""
 msgid "Disable the reader %s?"
 msgstr ""
 
-msgid "Disable the user %s?\nIt will be disconnected."
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
 msgstr ""
 
 msgid "Disabled"
@@ -302,7 +306,9 @@ msgstr ""
 msgid "Disconnect"
 msgstr ""
 
-msgid "Disconnect %s?\nThe client may connect again by itself."
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
 msgstr ""
 
 msgid "Distance from the edge"
@@ -836,7 +842,9 @@ msgstr ""
 msgid "Remote control"
 msgstr ""
 
-msgid "Replace the content of %s with\n%s?"
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
 msgstr ""
 
 msgid "Reset stats"
@@ -866,7 +874,9 @@ msgstr ""
 msgid "Restart OSCam"
 msgstr ""
 
-msgid "Restart OSCam?\nAll clients will be disconnected."
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
 msgstr ""
 
 msgid "Restart and shutdown"
@@ -884,7 +894,9 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-msgid "Save %s?\nThe previous version is kept as a backup."
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
 msgstr ""
 
 msgid "Save as template (without keys)"
@@ -893,7 +905,9 @@ msgstr ""
 msgid "Saved"
 msgstr ""
 
-msgid "Saved. The changes become active when OSCam restarts.\nRestart it now?"
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
 msgstr ""
 
 msgid "Saving..."
@@ -941,7 +955,9 @@ msgstr ""
 msgid "Shut down OSCam"
 msgstr ""
 
-msgid "Shut down OSCam?\nAll clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
 msgstr ""
 
 msgid "Side of the panel"
@@ -1223,3 +1239,127 @@ msgstr ""
 msgid "yours"
 msgstr ""
 
+#, python-format
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+
+#, python-format
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+
+#, python-format
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+
+msgid "Changes are now allowed"
+msgstr ""
+
+msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgstr ""
+
+msgid "Allow changes"
+msgstr ""
+
+msgid "Read only   MENU: find"
+msgstr ""
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr ""
+
+msgid "Not loaded"
+msgstr ""
+
+msgid "The card does not list single packages"
+msgstr ""
+
+#, python-format
+msgid "Card %s"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
+msgid "Not running: start it from the softcam manager of the receiver"
+msgstr ""
+
+msgid "no web interface"
+msgstr ""
+
+#, python-format
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d.\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "GitHub cannot be reached."
+msgstr ""
+
+msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgstr ""
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr ""
+
+msgid "The files cannot be written. Look at the free space."
+msgstr ""
+
+msgid "Updates"
+msgstr ""
+
+#, python-format
+msgid "OscamManager %s is the latest version."
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
+
+#, python-format
+msgid "OscamManager %s is available, you have %s."
+msgstr ""
+
+msgid "Update now?"
+msgstr ""
+
+#, python-format
+msgid "Not updated: version %s stays."
+msgstr ""
+
+#, python-format
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr ""
+
+msgid "Installing the update..."
+msgstr ""
+
+msgid "Look for updates"
+msgstr ""
+
+msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
+msgstr ""
+
+msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
+msgstr ""
+
+msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
+msgstr ""

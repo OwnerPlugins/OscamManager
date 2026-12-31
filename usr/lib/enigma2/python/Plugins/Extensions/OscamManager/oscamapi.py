@@ -2,6 +2,7 @@
 # Talks to the OSCam web interface. No enigma2 imports here, so it can be
 # tested alone.
 
+import glob
 import io
 import json
 import os
@@ -10,6 +11,9 @@ import ssl
 import time
 import xml.dom.minidom
 from threading import RLock
+
+from . import process
+from .oscamconf import ConfFile
 
 try:
     from urllib.request import Request, HTTPSHandler, HTTPPasswordMgrWithDefaultRealm, HTTPDigestAuthHandler, ProxyHandler, build_opener
@@ -31,6 +35,7 @@ BACKUPS = 5
 # (default 102400)
 MAXPOST = 95000
 VERSIONFILES = ("/tmp/.oscam/oscam.version", "/tmp/oscam.version")
+VERSIONGLOB = "/tmp/*/oscam.version"
 FORCED = [""]  # folder chosen in the settings of the plugin, empty = automatic
 CONFDIRS = (
     "/etc/tuxbox/config",
@@ -51,6 +56,10 @@ FILES = [
     ("sc.info", False), ("share.info", False), ("share.onl", False), ("gbox.ver", False),
     ("attack.txt", False), ("stats.info", False), ("expired.info", False), ("info.log", False),
 ]
+
+
+# titles of the web page of the card that are shown
+CARDINFO = ("cardsystem", "valid to", "maturity", "rom", "credit (nds)")
 
 
 class OscamError(Exception):
@@ -90,45 +99,113 @@ def plain(value):
                 (value or "")))).strip()
 
 
-def processDir():
-    """folder given with -c to the OSCam that is running"""
-    for pid in os.listdir("/proc") if os.path.isdir("/proc") else []:
-        if not pid.isdigit():
-            continue
+def configDir():
+    """folder of the OSCam of this receiver: the one that is running. The one
+    chosen by the user counts when it is running, or when none can be found"""
+    if FORCED[0]:
+        running = instances()
+        active = [x["folder"] for x in running if x["web"]]
+        if not running or FORCED[0] in active or not active:
+            return FORCED[0]
+        return active[0]
+    return foundDir()
+
+
+def versionFiles():
+    """(folder, pid) of every oscam.version, the newest first"""
+    names = list(VERSIONFILES) + glob.glob(VERSIONGLOB)
+    for args in process.running().values():
+        folder = process.option(args, "-t", "--temp-dir")
+        if folder:
+            names.append(os.path.join(folder, "oscam.version"))
+    found = []
+    for name in set(os.path.realpath(x) for x in names):
         try:
-            with io.open("/proc/%s/cmdline" % pid, "rb") as f:
-                args = f.read().decode("utf-8", "ignore").split(u"\0")
+            with io.open(name, encoding="utf-8", errors="ignore") as f:
+                text = f.read()
+            when = os.path.getmtime(name)
         except (IOError, OSError):
             continue
-        if not os.path.basename(args[0]).lower().startswith(("oscam", "ncam")):
-            continue
-        for i, arg in enumerate(args):
-            if arg in ("-c", "--config-dir") and i + 1 < len(args):
-                return args[i + 1]
-            if arg.startswith("--config-dir="):
-                return arg.split("=", 1)[1]
-            if arg.startswith("-c") and len(arg) > 2:
-                return arg[2:]
-    return None
+        folder = declaredDir(text)
+        pid = re.search(r"^PID:[ \t]*(\d+)", text, re.M)
+        if folder and os.path.isfile(os.path.join(folder, "oscam.conf")):
+            found.append((when, folder, int(pid.group(1)) if pid else 0))
+    return [x[1:] for x in sorted(found, reverse=True)]
 
 
-def configDir():
-    """folder of the OSCam of this receiver: the one in the settings or the one found"""
-    return FORCED[0] or foundDir()
+def usualDirs():
+    """the usual folders, and those inside them, that hold an oscam.conf"""
+    result = []
+    for folder in CONFDIRS:
+        for path in [folder] + sorted(glob.glob(os.path.join(folder, "*"))):
+            path = path.rstrip("/") or "/"
+            if path not in result and os.path.isfile(
+                    os.path.join(path, "oscam.conf")):
+                result.append(path)
+    return result
+
+
+def webPort(folder):
+    """httpport written in the oscam.conf of this folder, 0 if there is none"""
+    try:
+        with io.open(os.path.join(folder, "oscam.conf"), "rb") as f:
+            section = ConfFile(decode(f.read())[0]).section("webif")
+    except (IOError, OSError):
+        return 0
+    return int(num((section.get("httpport") if section else "") or 0))
+
+
+def instances():
+    """every OSCam that is running here: folder, pid, port and "web", False when
+    its web interface does not answer. First the ones that answer, then the
+    last started"""
+    found = process.running()
+    declared = versionFiles()
+    result = []
+    unknown = []
+
+    def add(folder, pid, used):
+        port = webPort(folder)
+        result.append({"folder": folder.rstrip("/") or "/", "pid": pid,
+                       "port": port, "web": used is None or port in used})
+
+    for pid in process.roots(found):
+        group = process.family(pid, found)
+        used = process.ports(group)
+        folder = process.option(found[pid], "-c", "--config-dir")
+        if not folder:
+            folder = next((d for d, p in declared if p in group), None)
+        if folder and os.path.isfile(os.path.join(folder, "oscam.conf")):
+            add(folder, pid, used)
+        else:
+            unknown.append((pid, used))
+    # started without -c: the folder is the one with the port on which it answers
+    for pid, used in unknown:
+        taken = [x["folder"] for x in result]
+        free = [x for x in [d for d, p in declared] +
+                usualDirs() if x not in taken]
+        if used:
+            free = [x for x in free if webPort(x) in used] or free
+        if free:
+            add(free[0], pid, used)
+    # an OSCam whose program has another name: only if it answers on its port
+    for folder, pid in declared:
+        if pid > 1 and pid not in found and folder not in [
+                x["folder"] for x in result] and process.parent(pid):
+            used = process.ports([pid])
+            if used and webPort(folder) in used:
+                add(folder, pid, used)
+    return sorted(result, key=lambda x: (not x["web"], -process.started(x["pid"])))
 
 
 def foundDir():
-    """the folder OSCam itself declares, the one it was started with, then the usual ones"""
-    for name in VERSIONFILES:
-        if os.path.isfile(name):
-            with io.open(name, encoding="utf-8", errors="ignore") as f:
-                folder = declaredDir(f.read())
-            if folder and os.path.isdir(folder):
-                return folder
-    for folder in [processDir()] + list(CONFDIRS):
-        if folder and os.path.isfile(os.path.join(folder, "oscam.conf")):
-            return folder.rstrip("/") or "/"
-    return None
+    """the OSCam that is running, then what the last one declared, then the usual folders"""
+    active = instances()
+    if active:
+        return active[0]["folder"]
+    for folder, unused in versionFiles():
+        return folder
+    return next(iter(usualDirs()), None)
 
 
 def declaredDir(text):
@@ -283,6 +360,68 @@ class OscamClient(object):
                 ("label", label)]).get(
             "entitlements", [])
 
+    def cardInfo(self, label):
+        """what the web page of the card says and the API does not: system, ROM,
+        end of validity. [(title, value)], serial numbers are left out"""
+        text = decode(self.fetch("entitlements.html", [("label", label)]))[0]
+        result = []
+        titles = []
+        for row in re.findall(r"<TR[^>]*>(.*?)</TR>", text, re.S | re.I):
+            heads = [plain(x) for x in re.findall(
+                r"<TH[^>]*>(.*?)</TH>", row, re.S | re.I)]
+            if heads:
+                titles = heads
+                continue
+            cells = [plain(x) for x in re.findall(
+                r"<TD[^>]*>(.*?)</TD>", row, re.S | re.I)]
+            if len(cells) == len(titles):
+                result += [(t, v) for t, v in zip(titles, cells)
+                           if t.lower() in CARDINFO and v and v != "n/a"]
+            titles = []
+        return result
+
+    def unlockState(self):
+        """why OSCam is read only: path of oscam.conf (None if not on this
+        receiver), and True if the file itself says so"""
+        path = self.localPath("oscam.conf")
+        if not path or not os.path.isfile(path):
+            return None, False
+        with io.open(path, "rb") as f:
+            section = ConfFile(decode(f.read())[0]).section("webif")
+        value = section.get("httpreadonly") if section else ""
+        return path, num(value) != 0
+
+    def unlock(self):
+        """httpreadonly = 0 in oscam.conf, then OSCam is started again.
+        True if it now accepts changes, False if it must be restarted by hand"""
+        path, closed = self.unlockState()
+        if not path:
+            raise OscamError("readonly")
+        if closed:
+            with io.open(path, "rb") as f:
+                text, encoding = decode(f.read())
+            self.backup("oscam.conf", text)
+            conf = ConfFile(text)
+            conf.section("webif").set("httpreadonly", "0")
+            self.writeLocal(path, conf.dump().encode(encoding, "replace"))
+        folder = os.path.dirname(path)
+        pids = [x["pid"] for x in instances() if x["folder"] == folder]
+        if len(pids) != 1 or not process.restart(pids[0]):
+            return False
+        for unused in range(20):
+            try:
+                self.json("status")
+                break
+            except OscamError as err:
+                if err.code != "offline":
+                    raise
+                time.sleep(1)
+        else:
+            raise OscamError("offline")
+        if self.readonly:
+            raise OscamError("stillreadonly", path)
+        return True
+
     def readerStats(self, label, action=None):
         params = [("label", label)] + ([("action", action)] if action else [])
         result = []
@@ -364,10 +503,12 @@ class OscamClient(object):
         return self.confdir
 
     def localPath(self, name):
-        folder = configDir() if self.isLocal() else None
-        if not folder:
+        if not self.isLocal():
             return None
-        return os.path.join(folder, name)
+        folder = self.confdir
+        if not folder or not os.path.isdir(folder):
+            folder = getattr(self.server, "folder", None) or configDir()
+        return os.path.join(folder, name) if folder else None
 
     def readFile(self, name):
         """text, encoding, exists, writable"""
@@ -391,14 +532,24 @@ class OscamClient(object):
         if not m:
             raise OscamError("api", plain(error.group(1)) if error else "")
         content = m.group(3).replace("]]]]><![CDATA[>", "]]>")
+        head = re.search(r'<oscam[^>]* readonly="(\d)"', text)
+        if head:
+            self.readonly = head.group(1) == "1"
+            # some versions say writable="0" although they are not read only:
+            # writeFile finds out by itself
+            writable = not self.readonly and (m.group(2) == "1" or dict(FILES).get(name, False))
+        else:
+            writable = m.group(2) == "1"
         if m.group(1) == "null":
             raise OscamError("nofile", name)
         exists = content.strip() != "File does not exist or no file selected!"
-        return content if exists else u"", encoding, exists, m.group(2) == "1"
+        return content if exists else u"", encoding, exists, writable
 
     def writeFile(self, name, text, encoding="utf-8"):
         """keeps a backup, saves, then reads the file again to be sure it was written.
         Returns how it was saved: api, direct (too large for a request) or offline"""
+        self.confdir = None  # another OSCam may be running now
+        self.folder()
         old, unused, exists, writable = self.readFile(name)
         if not writable:
             raise OscamError("readonly")
@@ -424,7 +575,13 @@ class OscamClient(object):
                 self.writeLocal(path, data)
                 how = "offline"
         if self.readFile(name)[0].rstrip() != text.rstrip():
-            raise OscamError("notsaved", name)
+            # accepted but not written: on this receiver the file is saved directly
+            if how != "api" or not path or not os.path.isdir(os.path.dirname(path)):
+                raise OscamError("notsaved", name)
+            self.writeLocal(path, data)
+            how = "direct"
+            if self.readFile(name)[0].rstrip() != text.rstrip():
+                raise OscamError("notsaved", name)
         return how
 
     def post(self, body):
@@ -447,7 +604,7 @@ class OscamClient(object):
     def writeLocal(self, path, data):
         path = os.path.realpath(path)
         tmp = path + ".tmp"
-        mode = os.stat(path).st_mode & 0o777
+        mode = os.stat(path).st_mode & 0o777 if os.path.isfile(path) else 0o644
         with io.open(tmp, "wb") as f:
             f.write(data)
             f.flush()

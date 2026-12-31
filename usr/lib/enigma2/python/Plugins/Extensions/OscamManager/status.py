@@ -445,6 +445,8 @@ class UserDetail(Panel):
 def readerState(r):
     if not r["on"]:
         return _("Disabled"), OFF
+    if r.get("missing"):
+        return _("Not loaded"), ERR
     card = r.get("card", "").upper()
     status = r["status"].lower()
     if "CARDOK" in card or card == "CONNECTED":
@@ -474,19 +476,55 @@ def loadReaders(client):
     readers = client.readers()
     for r in readers:
         r["card"] = cards.get(r["name"], "")
-    return readers
+    return addMissing(client, readers)
+
+
+def addMissing(client, readers):
+    """some versions of OSCam do not list the readers they did not start, for
+    example the disabled ones: they are taken from oscam.server"""
+    try:
+        sections = ConfFile(client.readFile("oscam.server")[0]).all("reader")
+    except OscamError:
+        return readers
+    known = dict((r["name"], r) for r in readers)
+    result = []
+    for s in sections:
+        name = s.get("label")
+        if not name:
+            continue
+        r = known.pop(name, None)
+        if r is None:
+            r = {"name": name, "status": "", "card": "", "missing": True,
+                 "on": s.get("enable", "1") != "0",
+                 "ip": (s.get("device") or "").split(",")[0]}
+        if not r.get("protocol"):  # OSCam does not send it for a disabled reader
+            r["protocol"] = s.get("protocol") or ""
+        result.append(r)
+    return result + [r for r in readers if r["name"] in known]
+
+
+def switchReader(client, r):
+    """asks OSCam; if it does not know the reader, or did not write the change,
+    oscam.server is edited"""
+    from .editors import edit
+    value = "0" if r["on"] else "1"
+    if not r.get("missing"):
+        client.command("readerlist", [
+            ("action", "disable" if r["on"] else "enable"), ("label", r["name"])])
+    section = ConfFile(client.readFile("oscam.server")[0]).named(
+        "reader", "label", r["name"])
+    if section is None:
+        raise OscamError("changed")
+    if (section.get("enable") or "1") != value:
+        def change(conf):
+            conf.named("reader", "label", r["name"]).set("enable", value)
+        edit(client, "oscam.server", change)
 
 
 def toggleReader(screen, r):
     def go():
         screen.command(
-            lambda: screen.client.command(
-                "readerlist",
-                [
-                    ("action",
-                     "disable" if r["on"] else "enable"),
-                    ("label",
-                     r["name"])]),
+            lambda: switchReader(screen.client, r),
             (_("%s disabled") if r["on"] else _("%s enabled")) %
             r["name"])
     if r["on"]:
@@ -700,7 +738,15 @@ class ReaderDetail(Panel):
         self.keyboard(_("Name of the template"), self.name, named)
 
     def delete(self):
+        def dropped(conf):
+            conf.delete(conf.named("reader", "label", self.name))
+
         def go():
+            if self.entry.get("missing"):  # OSCam cannot delete what it does not know
+                from .editors import edit
+                self.background(lambda: edit(self.client, "oscam.server", dropped),
+                                lambda unused: self.close())
+                return
             self.background(
                 lambda: withBackup(
                     self.client, "oscam.server", lambda: self.client.command(
@@ -758,6 +804,21 @@ class ReaderStats(Panel):
                 work, _("Statistics reset")))
 
 
+def cardRow(name, info, now):
+    """the card itself: Tivusat cards, for example, have an end date but no packages"""
+    values = dict((t.lower(), v) for t, v in info)
+    m = re.match(r"(\d{4})-(\d\d)-(\d\d)", values.get("valid to", ""))
+    end = datetime(int(m.group(1)), int(m.group(2)),
+                   int(m.group(3)), 23, 59) if m else None
+    late = end is not None and end < now
+    return {"t": _("Card %s") % name,
+            "s": "  ".join(x for x in (values.get("cardsystem"), values.get("rom")) if x),
+            "v": end.strftime("%d/%m/%Y") if end else "",
+            "vs": (_("expired") if late else _("valid")) if end else "",
+            "dot": ERR if late else OK,
+            "data": info}
+
+
 class Entitlements(Panel):
     HELP = "problems"
 
@@ -775,7 +836,14 @@ class Entitlements(Panel):
         names = [self.name] if self.name else [r["name"]
                                                for r in loadReaders(self.client) if readerState(r)[1] == OK]
         result = []
+        cards = []
         for name in names:
+            try:
+                info = self.client.cardInfo(name)
+            except OscamError:  # the page is only an addition
+                info = []
+            if info:
+                cards.append((name, info))
             try:
                 result += [(name, e) for e in self.client.entitlements(name)]
             except OscamError as err:
@@ -783,10 +851,10 @@ class Entitlements(Panel):
                     raise
                 if self.name:
                     raise
-        return names, result
+        return names, result, cards
 
     def display(self, data):
-        names, entries = data
+        names, entries, cards = data
         now = datetime.now()
         found = []
         hidden = 0
@@ -832,11 +900,13 @@ class Entitlements(Panel):
                      "vs": state,
                      "dot": dot,
                      "data": e}))
-        self.setRows([x[2] for x in sorted(found, key=lambda x: x[:2])])
+        self.setRows([cardRow(name, info, now) for name, info in cards] +
+                     [x[2] for x in sorted(found, key=lambda x: x[:2])])
         self["sub"].text = self.name or ", ".join(names)
         self.setHint(
             _("%d expired entries not shown") %
-            hidden if hidden else "" if found else _("No entitlement on this card"))
+            hidden if hidden else "" if found else _("The card does not list single packages")
+            if cards else _("No entitlement on this card"))
 
     def updateKeys(self):
         self.setKeys(
