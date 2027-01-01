@@ -1,3 +1,7 @@
+1.3.1 - Languages
+The screens are translated in Arabic, Chinese, Czech, Dutch, French, German, Greek, Persian,
+Polish, Portuguese, Russian, Spanish, Turkish and Ukrainian. The guide is still in English
+
 1.3 - Start OSCam, hide names
 OSCam stopped: the red key of the main menu starts it, the list Servers starts the one you choose
 If it was never seen running, the plugin shows the scripts and programs it finds and you choose

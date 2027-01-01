@@ -1,0 +1,1225 @@
+#
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   bölüm %d / %d"
+
+msgid " with \"%s\""
+msgstr " \"%s\" içeren"
+
+msgid "%d blocked addresses"
+msgstr "%d engelli adres"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "%d bayt bulundu. Hangi anahtar?"
+
+msgid "%d connected, %d watching"
+msgstr "%d bağlı, %d izliyor"
+
+msgid "%d expired entries not shown"
+msgstr "süresi dolan %d kayıt gösterilmiyor"
+
+msgid "%d lines"
+msgstr "%d satır"
+
+msgid "%d options"
+msgstr "%d seçenek"
+
+msgid "%d ready of %d"
+msgstr "hazır: %d / %d"
+
+msgid "%d users, %d online"
+msgstr "%d kullanıcı, %d çevrimiçi"
+
+msgid "%dd %dh"
+msgstr "%dg %ds"
+
+msgid "%dd %s"
+msgstr "%dg %s"
+
+msgid "%s attempts, user %s"
+msgstr "%s deneme, kullanıcı %s"
+
+msgid "%s deleted"
+msgstr "%s silindi"
+
+msgid "%s disabled"
+msgstr "%s devre dışı"
+
+msgid "%s disconnected"
+msgstr "%s bağlantısı kesildi"
+
+msgid "%s does not exist yet"
+msgstr "%s henüz yok"
+
+msgid "%s enabled"
+msgstr "%s etkin"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s gönderilemeyecek kadar büyük: httpmaxrequestsize değerini artırın"
+
+msgid "%s restarted"
+msgstr "%s yeniden başlatıldı"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "%s kaydedilmedi. Önceki sürüm yedeklerde."
+
+msgid "%s, %d entries"
+msgstr "%s, %d kayıt"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: %d bayt, tamam"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: geçersiz uzunluk (%d hane), atlandı"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: uzunluk OSCam tarafından kabul edilmedi (%d hane)"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "ATR, ECM ve CW dökümleri"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Active readers"
+msgstr "Etkin okuyucular"
+
+msgid "Add line"
+msgstr "Satır ekle"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Address unblocked"
+msgstr "Adres engeli kaldırıldı"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "Adres, kullanıcı ve parola boşluk içeremez."
+
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "Yanıt anlaşılamadı: OSCam çok eski olabilir"
+
+msgid "Answered by"
+msgstr "Yanıtlayan"
+
+msgid "Apply a template"
+msgstr "Şablon uygula"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"%s şablonu uygulansın mı?\n"
+"Değişecekler: %s"
+
+msgid "Ask before commands"
+msgstr "Komutlardan önce sor"
+
+msgid "Back in a few seconds"
+msgstr "Birkaç saniye içinde döner"
+
+msgid "Blocked"
+msgstr "Engelli"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Card entitlements"
+msgstr "Kart yetkileri"
+
+msgid "Card error"
+msgstr "Kart hatası"
+
+msgid "Card reader"
+msgstr "Kart okuyucu"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "Alıcının kart okuyucusu, birinci yuva"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "Alıcının kart okuyucusu, ikinci yuva"
+
+msgid "Card system"
+msgstr "Kart sistemi"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "Choose a file"
+msgstr "Dosya seç"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear the log?"
+msgstr "Günlük temizlensin mi?"
+
+msgid "Client traffic"
+msgstr "İstemci trafiği"
+
+msgid "Close without saving the changes?"
+msgstr "Değişiklikler kaydedilmeden kapatılsın mı?"
+
+msgid "Connected"
+msgstr "Bağlı"
+
+msgid "Connected clients"
+msgstr "Bağlı istemciler"
+
+msgid "Connected, idle"
+msgstr "Bağlı, boşta"
+
+msgid "Connection"
+msgstr "Bağlantı"
+
+msgid "Connection OK: OSCam %s"
+msgstr "Bağlantı tamam: OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "%s okuyucusuna kopyalansın mı?"
+
+msgid "Debug level"
+msgstr "Hata ayıklama düzeyi"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete %s"
+msgstr "Sil: %s"
+
+msgid "Delete line"
+msgstr "Satırı sil"
+
+msgid "Delete reader"
+msgstr "Okuyucuyu sil"
+
+msgid "Delete the group %s?"
+msgstr "%s grubu silinsin mi?"
+
+msgid "Delete the reader %s?"
+msgstr "%s okuyucusu silinsin mi?"
+
+msgid "Delete the template %s?"
+msgstr "%s şablonu silinsin mi?"
+
+msgid "Delete the user %s?"
+msgstr "%s kullanıcısı silinsin mi?"
+
+msgid "Delete this server?"
+msgstr "Bu sunucu silinsin mi?"
+
+msgid "Description"
+msgstr "Açıklama"
+
+msgid "Detailed error messages"
+msgstr "Ayrıntılı hata iletileri"
+
+msgid "Disable"
+msgstr "Devre dışı bırak"
+
+msgid "Disable the reader %s?"
+msgstr "%s okuyucusu devre dışı bırakılsın mı?"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"%s kullanıcısı devre dışı bırakılsın mı?\n"
+"Bağlantısı kesilecek."
+
+msgid "Disabled"
+msgstr "Devre dışı"
+
+msgid "Disconnect"
+msgstr "Bağlantıyı kes"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"%s bağlantısı kesilsin mi?\n"
+"İstemci kendiliğinden yeniden bağlanabilir."
+
+msgid "Distance from the edge"
+msgstr "Kenardan uzaklık"
+
+msgid "ECM filtered (header / length)"
+msgstr "Süzülen ECM (başlık / uzunluk)"
+
+msgid "ECM found"
+msgstr "Bulunan ECM"
+
+msgid "ECM not found"
+msgstr "Bulunamayan ECM"
+
+msgid "ECM time"
+msgstr "ECM süresi"
+
+msgid "ECMs per minute"
+msgstr "Dakikadaki ECM"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Empty reader"
+msgstr "Boş okuyucu"
+
+msgid "Enable"
+msgstr "Etkinleştir"
+
+msgid "Enter a name first"
+msgstr "Önce bir ad girin"
+
+msgid "Entitlements"
+msgstr "Yetkiler"
+
+msgid "Errors"
+msgstr "Hatalar"
+
+msgid "Everything"
+msgstr "Tümü"
+
+msgid "Expired"
+msgstr "Süresi doldu"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "Find"
+msgstr "Bul"
+
+msgid "Find next \"%s\""
+msgstr "Sonraki \"%s\" öğesini bul"
+
+msgid "Folders of the receiver"
+msgstr "Alıcının klasörleri"
+
+msgid "Free memory"
+msgstr "Boş bellek"
+
+msgid "From a template"
+msgstr "Şablondan"
+
+msgid "From cache"
+msgstr "Önbellekten"
+
+msgid "Full screen"
+msgstr "Tam ekran"
+
+msgid "Guide"
+msgstr "Kılavuz"
+
+msgid "Idle"
+msgstr "Boşta"
+
+msgid "Idle for"
+msgstr "Boşta süresi"
+
+msgid "Ignored"
+msgstr "Yok sayıldı"
+
+msgid "Import"
+msgstr "İçe aktar"
+
+msgid "Import keys from a file"
+msgstr "Dosyadan anahtar içe aktar"
+
+msgid "Imported: %s"
+msgstr "İçe aktarıldı: %s"
+
+msgid "Internal card slot 1"
+msgstr "Dahili kart yuvası 1"
+
+msgid "Internal card slot 2"
+msgstr "Dahili kart yuvası 2"
+
+msgid "Keys and pairing"
+msgstr "Anahtarlar ve eşleştirme"
+
+msgid "Last %d ECMs"
+msgstr "Son %d ECM"
+
+msgid "Last ECM time"
+msgstr "Son ECM süresi"
+
+msgid "Level %d, OK switches on or off"
+msgstr "Düzey %d, OK açar veya kapatır"
+
+msgid "Limits"
+msgstr "Sınırlar"
+
+msgid "Line %d"
+msgstr "Satır %d"
+
+msgid "List emptied"
+msgstr "Liste boşaltıldı"
+
+msgid "Live log"
+msgstr "Canlı günlük"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "Yük 1 / 5 / 15 dk"
+
+msgid "Loadbalancer weight"
+msgstr "Loadbalancer ağırlığı"
+
+msgid "Loaded. Press blue to save it."
+msgstr "Yüklendi. Kaydetmek için maviye basın."
+
+msgid "Log"
+msgstr "Günlük"
+
+msgid "Log cleared"
+msgstr "Günlük temizlendi"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: düzenle, şablon, anahtar içe aktar..."
+
+msgid "MENU: other commands"
+msgstr "MENU: diğer komutlar"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: ayarlar, hakkında   HELP: kılavuz"
+
+msgid "Main settings"
+msgstr "Ana ayarlar"
+
+msgid "Mouse USB reader"
+msgstr "Mouse USB okuyucu"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Name of the group"
+msgstr "Grup adı"
+
+msgid "Name of the template"
+msgstr "Şablon adı"
+
+msgid "Needs init"
+msgstr "Init gerekli"
+
+msgid "Network"
+msgstr "Ağ"
+
+msgid "New"
+msgstr "Yeni"
+
+msgid "New line"
+msgstr "Yeni satır"
+
+msgid "New reader"
+msgstr "Yeni okuyucu"
+
+msgid "New user"
+msgstr "Yeni kullanıcı"
+
+msgid "Next part"
+msgstr "Sonraki bölüm"
+
+msgid "No ECM yet"
+msgstr "Henüz ECM yok"
+
+msgid "No address is blocked"
+msgstr "Engelli adres yok"
+
+msgid "No client is connected"
+msgstr "Bağlı istemci yok"
+
+msgid "No debug"
+msgstr "Hata ayıklama yok"
+
+msgid "No entitlement on this card"
+msgstr "Bu kartta yetki yok"
+
+msgid "No key found in this file"
+msgstr "Bu dosyada anahtar bulunamadı"
+
+msgid "No reader has answered yet"
+msgstr "Henüz hiçbir okuyucu yanıt vermedi"
+
+msgid "No service group"
+msgstr "Servis grubu yok"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "İstatistik yok: loadbalancer etkin olmalı"
+
+msgid "No template"
+msgstr "Şablon yok"
+
+msgid "Not found"
+msgstr "Bulunamadı"
+
+msgid "Nothing to save"
+msgstr "Kaydedilecek bir şey yok"
+
+msgid "OK selects the server in use"
+msgstr "OK kullanılan sunucuyu seçer"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: düzenle   sol / sağ: değiştir   HELP: açıklama"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: satırı düzenle   MENU: bul, yedekler"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: tüm satır   MENU: süzgeç   HELP"
+
+msgid "OSCam configuration"
+msgstr "OSCam yapılandırması"
+
+msgid "OSCam does not answer"
+msgstr "OSCam yanıt vermiyor"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "OSCam dvbapi istemcisinin bağlantısını kesmez"
+
+msgid "OSCam folder"
+msgstr "OSCam klasörü"
+
+msgid "OSCam folder (automatic)"
+msgstr "OSCam klasörü (otomatik)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "OSCam klasörü (sizin seçtiğiniz)"
+
+msgid "OSCam is restarting"
+msgstr "OSCam yeniden başlatılıyor"
+
+msgid "OSCam is shutting down"
+msgstr "OSCam kapatılıyor"
+
+msgid "OSCam memory"
+msgstr "OSCam belleği"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam bu adresi reddediyor: httpallowed değerini denetleyin"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Online for"
+msgstr "Çevrimiçi süresi"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "Yuva 1'deki kendi kartınız. Anahtarlar dahil değildir"
+
+msgid "Password (httppwd)"
+msgstr "Parola (httppwd)"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Paused"
+msgstr "Duraklatıldı"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "USB seri bağdaştırıcıda Phoenix / mouse okuyucu"
+
+msgid "Plugin settings"
+msgstr "Eklenti ayarları"
+
+msgid "Previous part"
+msgstr "Önceki bölüm"
+
+msgid "Processes"
+msgstr "İşlemler"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Provider"
+msgstr "Sağlayıcı"
+
+msgid "Put your own .template files in the folder above"
+msgstr "Kendi .template dosyalarınızı yukarıdaki klasöre koyun"
+
+msgid "Read again"
+msgstr "Yeniden oku"
+
+msgid "Read the card again"
+msgstr "Kartı yeniden oku"
+
+msgid "Reader"
+msgstr "Okuyucu"
+
+msgid "Reader device, I/O layer"
+msgstr "Okuyucu aygıtı, G/Ç katmanı"
+
+msgid "Reader device, IFD layer"
+msgstr "Okuyucu aygıtı, IFD katmanı"
+
+msgid "Reader statistics"
+msgstr "Okuyucu istatistikleri"
+
+msgid "Reader traffic"
+msgstr "Okuyucu trafiği"
+
+msgid "Readers"
+msgstr "Okuyucular"
+
+msgid "Readers and cards"
+msgstr "Okuyucular ve kartlar"
+
+msgid "Readers reloaded"
+msgstr "Okuyucular yeniden yüklendi"
+
+msgid "Reading %s..."
+msgstr "%s okunuyor..."
+
+msgid "Reading the card again"
+msgstr "Kart yeniden okunuyor"
+
+msgid "Reading..."
+msgstr "Okunuyor..."
+
+msgid "Reads oscam.server again"
+msgstr "oscam.server dosyasını yeniden okur"
+
+msgid "Reads oscam.user again"
+msgstr "oscam.user dosyasını yeniden okur"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Refresh every 2 s"
+msgstr "Her 2 sn'de yenilenir"
+
+msgid "Reload readers"
+msgstr "Okuyucuları yeniden yükle"
+
+msgid "Reload readers (oscam.server)"
+msgstr "Okuyucuları yeniden yükle (oscam.server)"
+
+msgid "Reload users"
+msgstr "Kullanıcıları yeniden yükle"
+
+msgid "Reload users (oscam.user)"
+msgstr "Kullanıcıları yeniden yükle (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"%s içeriği şununla değiştirilsin mi:\n"
+"%s?"
+
+msgid "Reset stats"
+msgstr "Sıfırla"
+
+msgid "Reset the statistics of %s?"
+msgstr "%s istatistikleri sıfırlansın mı?"
+
+msgid "Reset the statistics of all readers"
+msgstr "Tüm okuyucuların istatistiklerini sıfırla"
+
+msgid "Reset the statistics of all readers?"
+msgstr "Tüm okuyucuların istatistikleri sıfırlansın mı?"
+
+msgid "Reset the statistics of all users"
+msgstr "Tüm kullanıcıların istatistiklerini sıfırla"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "Tüm kullanıcı ve okuyucuların istatistikleri sıfırlansın mı?"
+
+msgid "Reset the statistics of all users?"
+msgstr "Tüm kullanıcıların istatistikleri sıfırlansın mı?"
+
+msgid "Restart"
+msgstr "Yeniden başlat"
+
+msgid "Restart OSCam"
+msgstr "OSCam'ı yeniden başlat"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"OSCam yeniden başlatılsın mı?\n"
+"Tüm istemcilerin bağlantısı kesilecek."
+
+msgid "Restart and shutdown"
+msgstr "Yeniden başlatma ve kapatma"
+
+msgid "Restart the reader %s?"
+msgstr "%s okuyucusu yeniden başlatılsın mı?"
+
+msgid "Restore backup of %s"
+msgstr "%s yedeğini geri yükle"
+
+msgid "Resume"
+msgstr "Sürdür"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"%s kaydedilsin mi?\n"
+"Önceki sürüm yedek olarak saklanır."
+
+msgid "Save as template (without keys)"
+msgstr "Şablon olarak kaydet (anahtarsız)"
+
+msgid "Saved"
+msgstr "Kaydedildi"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"Kaydedildi. Değişiklikler OSCam yeniden başlayınca etkin olur.\n"
+"Şimdi yeniden başlatılsın mı?"
+
+msgid "Saving..."
+msgstr "Kaydediliyor..."
+
+msgid "Seconds between ECMs"
+msgstr "ECM'ler arası saniye"
+
+msgid "Section"
+msgstr "Bölüm"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "Seri USB okuyucu, gerekirse aygıtı değiştirin"
+
+msgid "Server profile"
+msgstr "Sunucu profili"
+
+msgid "Servers"
+msgstr "Sunucular"
+
+msgid "Service group"
+msgstr "Servis grubu"
+
+msgid "Service groups"
+msgstr "Servis grupları"
+
+msgid "Show expired"
+msgstr "Süresi dolan"
+
+msgid "Show in the extensions menu"
+msgstr "Uzantılar menüsünde göster"
+
+msgid "Show only the lines with"
+msgstr "Yalnızca şunu içeren satırlar"
+
+msgid "Show picons"
+msgstr "Piconları göster"
+
+msgid "Shut down OSCam"
+msgstr "OSCam'ı kapat"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"OSCam kapatılsın mı?\n"
+"Tüm istemcilerin bağlantısı kesilecek. Yeniden başlatmak için alıcının softcam yöneticisini kullanın."
+
+msgid "Side of the panel"
+msgstr "Panelin tarafı"
+
+msgid "Skipped"
+msgstr "Atlandı"
+
+msgid "Smaller"
+msgstr "Daha küçük"
+
+msgid "Smargo USB reader"
+msgstr "Smargo USB okuyucu"
+
+msgid "Started"
+msgstr "Başladı"
+
+msgid "Statistics by channel"
+msgstr "Kanala göre istatistikler"
+
+msgid "Statistics reset"
+msgstr "İstatistikler sıfırlandı"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Status and control of OSCam"
+msgstr "OSCam durumu ve denetimi"
+
+msgid "System and statistics"
+msgstr "Sistem ve istatistikler"
+
+msgid "Template applied"
+msgstr "Şablon uygulandı"
+
+msgid "Template saved"
+msgstr "Şablon kaydedildi"
+
+msgid "Templates"
+msgstr "Şablonlar"
+
+msgid "Test"
+msgstr "Sına"
+
+msgid "The client is no longer connected"
+msgstr "İstemci artık bağlı değil"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "Kayıt artık yok: listeyi yeniden açın"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "Dosyada %d onaltılık hane var: OSCam'da bu uzunlukta anahtar yok."
+
+msgid "The name %s is already in use"
+msgstr "%s adı zaten kullanılıyor"
+
+msgid "The server in use cannot be deleted"
+msgstr "Kullanılan sunucu silinemez"
+
+msgid "The web interface answered with error %s"
+msgstr "Web arayüzü %s hatasıyla yanıt verdi"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "Web arayüzü salt okunur (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "%s içinde oscam.conf yok"
+
+msgid "There is no template in this file"
+msgstr "Bu dosyada şablon yok"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "Bu OSCam %s dosyasını yönetmiyor"
+
+msgid "This folder is empty"
+msgstr "Bu klasör boş"
+
+msgid "This is not a text file that can be read"
+msgstr "Bu, okunabilir bir metin dosyası değil"
+
+msgid "This reader is not in oscam.server"
+msgstr "Bu okuyucu oscam.server içinde yok"
+
+msgid "This receiver"
+msgstr "Bu alıcı"
+
+msgid "This receiver (DVB-API)"
+msgstr "Bu alıcı (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "Bu alıcı (otomatik)"
+
+msgid "This user is not in oscam.user"
+msgstr "Bu kullanıcı oscam.user içinde yok"
+
+msgid "Time on channel"
+msgstr "Kanaldaki süre"
+
+msgid "Tivusat card"
+msgstr "Tivusat kartı"
+
+msgid "Unblock"
+msgstr "Engeli kaldır"
+
+msgid "Unblock all"
+msgstr "Tümünü aç"
+
+msgid "Unblock all addresses?"
+msgstr "Tüm adreslerin engeli kaldırılsın mı?"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "User"
+msgstr "Kullanıcı"
+
+msgid "User (httpuser)"
+msgstr "Kullanıcı (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Web arayüzü kullanıcısı veya parolası kabul edilmedi"
+
+msgid "Users"
+msgstr "Kullanıcılar"
+
+msgid "Users online"
+msgstr "Çevrimiçi kullanıcılar"
+
+msgid "Users reloaded"
+msgstr "Kullanıcılar yeniden yüklendi"
+
+msgid "Valid only"
+msgstr "Yalnızca geçerli"
+
+msgid "Written"
+msgstr "Yazıldı"
+
+msgid "You cannot start it again from here"
+msgstr "Buradan yeniden başlatılamaz"
+
+msgid "active"
+msgstr "etkin"
+
+msgid "clients"
+msgstr "istemciler"
+
+msgid "dvbapi section and its local user"
+msgstr "dvbapi bölümü ve yerel kullanıcısı"
+
+msgid "expired"
+msgstr "süresi doldu"
+
+msgid "expires in %d days"
+msgstr "%d gün içinde doluyor"
+
+msgid "in use"
+msgstr "kullanımda"
+
+msgid "left"
+msgstr "sol"
+
+msgid "not set"
+msgstr "ayarlanmadı"
+
+msgid "off"
+msgstr "kapalı"
+
+msgid "offline"
+msgstr "çevrimdışı"
+
+msgid "on"
+msgstr "açık"
+
+msgid "online"
+msgstr "çevrimiçi"
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "oscam.conf bulunamadı: MENU, Eklenti ayarları"
+
+msgid "read only"
+msgstr "salt okunur"
+
+msgid "reader"
+msgstr "okuyucu"
+
+msgid "right"
+msgstr "sağ"
+
+msgid "services"
+msgstr "servisler"
+
+msgid "to release"
+msgstr "serbest kalmasına"
+
+msgid "unknown / global / shared / unique"
+msgstr "bilinmeyen / genel / paylaşılan / benzersiz"
+
+msgid "user"
+msgstr "kullanıcı"
+
+msgid "valid"
+msgstr "geçerli"
+
+msgid "yours"
+msgstr "sizin"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam hâlâ salt okunur: şu dosyayı kullanmıyor\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam salt okunur ve tüm değişiklikleri reddediyor.\n"
+"O alıcıda oscam.conf dosyasının [webif] bölümünde httpreadonly = 0 yapın ve OSCam'ı yeniden başlatın."
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam salt okunur: httpreadonly = 1, dosya\n"
+"%s\n"
+"\n"
+"Değişikliklere izin verilsin mi? Eklenti 0 yazar ve OSCam'ı yeniden başlatır. Kanal birkaç saniye durabilir."
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam salt okunur çalışıyor ama bu şu dosyada yazmıyor\n"
+"%s\n"
+"\n"
+"Dosyayı yeniden okuması için OSCam yeniden başlatılsın mı?"
+
+msgid "Changes are now allowed"
+msgstr "Değişikliklere artık izin veriliyor"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr ""
+"oscam.conf hazır ama OSCam alıcının softcam yöneticisinden yeniden "
+"başlatılmalı."
+
+msgid "Allow changes"
+msgstr "Değişikliklere izin ver"
+
+msgid "Read only   MENU: find"
+msgstr "Salt okunur   MENU: bul"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam salt okunur: MENU, Değişikliklere izin ver"
+
+msgid "Not loaded"
+msgstr "Yüklenmedi"
+
+msgid "The card does not list single packages"
+msgstr "Kart paketleri tek tek listelemiyor"
+
+msgid "Card %s"
+msgstr "Kart %s"
+
+msgid "running"
+msgstr "çalışıyor"
+
+msgid "stopped"
+msgstr "durdu"
+
+msgid "no web interface"
+msgstr "web arayüzü yok"
+
+msgid "Look for updates when it opens"
+msgstr "Açılışta güncelleme ara"
+
+msgid "GitHub cannot be reached."
+msgstr "GitHub'a ulaşılamıyor."
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr ""
+"GitHub sertifikası denetlenemiyor. Alıcının tarihine bakın veya ca-"
+"certificates kurun."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "İndirilen paket eksik. Daha sonra yeniden deneyin."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "Dosyalar yazılamıyor. Boş alanı denetleyin."
+
+msgid "Updates"
+msgstr "Güncellemeler"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s en son sürüm."
+
+msgid "Looking for updates..."
+msgstr "Güncellemeler aranıyor..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "OscamManager %s hazır, sizdeki sürüm %s."
+
+msgid "Update now?"
+msgstr "Şimdi güncellensin mi?"
+
+msgid "Not updated: version %s stays."
+msgstr "Güncellenmedi: %s sürümü kalıyor."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "OscamManager %s kuruldu. Arayüz şimdi yeniden başlatılsın mı?"
+
+msgid "Installing the update..."
+msgstr "Güncelleme kuruluyor..."
+
+msgid "Look for updates"
+msgstr "Güncelleme ara"
+
+msgid "Whole receiver"
+msgstr "Tüm alıcı"
+
+msgid "Server"
+msgstr "Sunucu"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+"Eklenti bu OSCam'ın nasıl başlatılacağını bilmiyor. Alıcının softcam "
+"yöneticisinden bir kez başlatın: sonra eklenti de yapabilir."
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr ""
+"OSCam başlatıldı ama web arayüzü yanıt vermiyor. oscam.conf içindeki "
+"httpport değerine bakın."
+
+msgid "Start it again from the main menu, red key"
+msgstr "Ana menüden kırmızı tuşla yeniden başlatın"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"OSCam kapatılsın mı?\n"
+"Tüm istemcilerin bağlantısı kesilecek."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam yanıt vermiyor: kırmızı başlatır"
+
+msgid "OSCam is running"
+msgstr "OSCam çalışıyor"
+
+msgid "OSCam is starting..."
+msgstr "OSCam başlatılıyor..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Adlar ve adresler gizli, düzenleme formları hariç"
+
+msgid "Names and addresses are shown"
+msgstr "Adlar ve adresler gösteriliyor"
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "Show names and addresses"
+msgstr "Adları ve adresleri göster"
+
+msgid "Hide names and addresses"
+msgstr "Adları ve adresleri gizle"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr ""
+"Başka bir OSCam çalışıyor. Önce onu durdurun: ikisi aynı kartı kullanır."
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Şu OSCam başlatılsın mı:\n"
+"%s?"
+
+msgid "How is OSCam started?"
+msgstr "OSCam nasıl başlatılıyor?"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"Bu alıcıda zaten bir OSCam çalışıyor ama web arayüzü bulunamadı.\n"
+"Klasörü ve dinlediği portlar:\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Bu OSCam çalışıyor (PID %d) ama web arayüzü %d portunda yanıt vermiyor (dinlediği: %s).\n"
+"Bu portu başka bir OSCam kullanıyor olabilir: birini durdurun veya farklı httpport değerleri verin."
+
+msgid "Choose which OSCam to start"
+msgstr "Başlatılacak OSCam'ı seç"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam web arayüzü olmadan çalışıyor: kırmızı yeniden başlatır"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam zaten çalışıyor ama web arayüzü yok. Başlarken portu doluysa olur, örneğin başka bir OSCam yüzünden.\n"
+"\n"
+"%s\n"
+"\n"
+"Yeniden başlatılsın mı?"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "Sonraki açılıştan itibaren tek OSCam başlar"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "Açılışta iki OSCam başlıyor ve birbirini bozuyor. Hangisi kalsın?"
+
+msgid "Softcam manager of the image: %s"
+msgstr "İmajın softcam yöneticisi: %s"
+
+msgid "Leave both"
+msgstr "İkisi de kalsın"
+
+msgid "Two OSCam start at boot"
+msgstr "Açılışta iki OSCam başlıyor"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Bu OSCam web arayüzü olmadan derlenmiş: eklentiye başka bir sürüm gerekli.\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr ""
+"Web arayüzü kapalı kalıyor: oscam.conf içinde httpuser ve httppwd'den "
+"yalnızca biri var. Ne yapılsın?"
+
+msgid "Write a password"
+msgstr "Parola yaz"
+
+msgid "Password of the web interface"
+msgstr "Web arayüzü parolası"
+
+msgid "No user and no password"
+msgstr "Kullanıcı ve parola olmasın"
+
+msgid "Nothing"
+msgstr "Hiçbir şey"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"Web arayüzü kapalı: httpport eksik, dosya\n"
+"%s/oscam.conf\n"
+"\n"
+"Port 8888 yapılıp OSCam yeniden başlatılsın mı?"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX push / got / hit"
+
+msgid "Client ECM"
+msgstr "Client ECM"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"
+
+msgid "Port"
+msgstr "Port"

@@ -1,0 +1,1227 @@
+#
+msgid ""
+msgstr ""
+"Language: pl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   część %d z %d"
+
+msgid " with \"%s\""
+msgstr " z \"%s\""
+
+msgid "%d blocked addresses"
+msgstr "zablokowane adresy: %d"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "Znaleziono bajtów: %d. Który to klucz?"
+
+msgid "%d connected, %d watching"
+msgstr "połączonych: %d, ogląda: %d"
+
+msgid "%d expired entries not shown"
+msgstr "ukryte wygasłe wpisy: %d"
+
+msgid "%d lines"
+msgstr "wierszy: %d"
+
+msgid "%d options"
+msgstr "opcji: %d"
+
+msgid "%d ready of %d"
+msgstr "gotowe: %d z %d"
+
+msgid "%d users, %d online"
+msgstr "użytkowników: %d, online: %d"
+
+msgid "%s attempts, user %s"
+msgstr "próby: %s, użytkownik %s"
+
+msgid "%s deleted"
+msgstr "Usunięto %s"
+
+msgid "%s disabled"
+msgstr "Wyłączono %s"
+
+msgid "%s disconnected"
+msgstr "Rozłączono %s"
+
+msgid "%s does not exist yet"
+msgstr "%s jeszcze nie istnieje"
+
+msgid "%s enabled"
+msgstr "Włączono %s"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s jest za duży do wysłania: zwiększ httpmaxrequestsize"
+
+msgid "%s restarted"
+msgstr "Uruchomiono ponownie %s"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "%s nie został zapisany. Poprzednia wersja jest w kopiach."
+
+msgid "%s, %d entries"
+msgstr "%s, wpisów: %d"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: bajtów %d, OK"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: niedozwolona długość (cyfr: %d), pominięto"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: długość nieprzyjęta przez OSCam (cyfr: %d)"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "Zrzuty ATR, ECM i CW"
+
+msgid "About"
+msgstr "O programie"
+
+msgid "Active readers"
+msgstr "Aktywne czytniki"
+
+msgid "Add line"
+msgstr "Dodaj wiersz"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Address unblocked"
+msgstr "Adres odblokowany"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "Adres, użytkownik i hasło nie mogą zawierać spacji."
+
+msgid "Advanced"
+msgstr "Zaawansowane"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "Niezrozumiała odpowiedź: OSCam może być za stary"
+
+msgid "Answered by"
+msgstr "Odpowiedział"
+
+msgid "Apply a template"
+msgstr "Zastosuj szablon"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"Zastosować szablon %s?\n"
+"Zmienia: %s"
+
+msgid "Ask before commands"
+msgstr "Pytaj przed poleceniami"
+
+msgid "Back in a few seconds"
+msgstr "Powrót za kilka sekund"
+
+msgid "Blocked"
+msgstr "Zablokowany"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Card entitlements"
+msgstr "Uprawnienia karty"
+
+msgid "Card error"
+msgstr "Błąd karty"
+
+msgid "Card reader"
+msgstr "Czytnik kart"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "Czytnik kart odbiornika, pierwszy slot"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "Czytnik kart odbiornika, drugi slot"
+
+msgid "Card system"
+msgstr "System karty"
+
+msgid "Channel"
+msgstr "Kanał"
+
+msgid "Choose a file"
+msgstr "Wybierz plik"
+
+msgid "Clear"
+msgstr "Wyczyść"
+
+msgid "Clear the log?"
+msgstr "Wyczyścić dziennik?"
+
+msgid "Client traffic"
+msgstr "Ruch klientów"
+
+msgid "Close without saving the changes?"
+msgstr "Zamknąć bez zapisywania zmian?"
+
+msgid "Connected"
+msgstr "Połączony"
+
+msgid "Connected clients"
+msgstr "Połączeni klienci"
+
+msgid "Connected, idle"
+msgstr "Połączony, bezczynny"
+
+msgid "Connection"
+msgstr "Połączenie"
+
+msgid "Connection OK: OSCam %s"
+msgstr "Połączenie OK: OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "Skopiować do czytnika %s?"
+
+msgid "Debug level"
+msgstr "Poziom debugowania"
+
+msgid "Default"
+msgstr "Domyślnie"
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Delete %s"
+msgstr "Usuń %s"
+
+msgid "Delete line"
+msgstr "Usuń wiersz"
+
+msgid "Delete reader"
+msgstr "Usuń czytnik"
+
+msgid "Delete the group %s?"
+msgstr "Usunąć grupę %s?"
+
+msgid "Delete the reader %s?"
+msgstr "Usunąć czytnik %s?"
+
+msgid "Delete the template %s?"
+msgstr "Usunąć szablon %s?"
+
+msgid "Delete the user %s?"
+msgstr "Usunąć użytkownika %s?"
+
+msgid "Delete this server?"
+msgstr "Usunąć ten serwer?"
+
+msgid "Description"
+msgstr "Opis"
+
+msgid "Detailed error messages"
+msgstr "Szczegółowe komunikaty błędów"
+
+msgid "Disable"
+msgstr "Wyłącz"
+
+msgid "Disable the reader %s?"
+msgstr "Wyłączyć czytnik %s?"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"Wyłączyć użytkownika %s?\n"
+"Zostanie rozłączony."
+
+msgid "Disabled"
+msgstr "Wyłączony"
+
+msgid "Disconnect"
+msgstr "Rozłącz"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"Rozłączyć %s?\n"
+"Klient może połączyć się sam ponownie."
+
+msgid "Distance from the edge"
+msgstr "Odległość od krawędzi"
+
+msgid "ECM filtered (header / length)"
+msgstr "ECM odfiltrowane (nagłówek / długość)"
+
+msgid "ECM found"
+msgstr "ECM znalezione"
+
+msgid "ECM not found"
+msgstr "ECM nieznalezione"
+
+msgid "ECM time"
+msgstr "Czas ECM"
+
+msgid "ECMs per minute"
+msgstr "ECM na minutę"
+
+msgid "Edit"
+msgstr "Edytuj"
+
+msgid "Empty reader"
+msgstr "Pusty czytnik"
+
+msgid "Enable"
+msgstr "Włącz"
+
+msgid "Enter a name first"
+msgstr "Najpierw wpisz nazwę"
+
+msgid "Entitlements"
+msgstr "Uprawnienia"
+
+msgid "Errors"
+msgstr "Błędy"
+
+msgid "Everything"
+msgstr "Wszystko"
+
+msgid "Expired"
+msgstr "Wygasło"
+
+msgid "Files"
+msgstr "Pliki"
+
+msgid "Find"
+msgstr "Szukaj"
+
+msgid "Find next \"%s\""
+msgstr "Szukaj następnego \"%s\""
+
+msgid "Folders of the receiver"
+msgstr "Foldery odbiornika"
+
+msgid "Free memory"
+msgstr "Wolna pamięć"
+
+msgid "From a template"
+msgstr "Z szablonu"
+
+msgid "From cache"
+msgstr "Z pamięci cache"
+
+msgid "Full screen"
+msgstr "Pełny ekran"
+
+msgid "Guide"
+msgstr "Instrukcja"
+
+msgid "Idle"
+msgstr "Bezczynny"
+
+msgid "Idle for"
+msgstr "Bezczynny od"
+
+msgid "Ignored"
+msgstr "Zignorowane"
+
+msgid "Import"
+msgstr "Importuj"
+
+msgid "Import keys from a file"
+msgstr "Importuj klucze z pliku"
+
+msgid "Imported: %s"
+msgstr "Zaimportowano: %s"
+
+msgid "Internal card slot 1"
+msgstr "Wewnętrzny slot karty 1"
+
+msgid "Internal card slot 2"
+msgstr "Wewnętrzny slot karty 2"
+
+msgid "Keys and pairing"
+msgstr "Klucze i parowanie"
+
+msgid "Last %d ECMs"
+msgstr "Ostatnie ECM: %d"
+
+msgid "Last ECM time"
+msgstr "Czas ostatniego ECM"
+
+msgid "Level %d, OK switches on or off"
+msgstr "Poziom %d, OK włącza lub wyłącza"
+
+msgid "Limits"
+msgstr "Limity"
+
+msgid "Line %d"
+msgstr "Wiersz %d"
+
+msgid "List emptied"
+msgstr "Lista wyczyszczona"
+
+msgid "Live log"
+msgstr "Dziennik na żywo"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "Obciążenie 1 / 5 / 15 min"
+
+msgid "Loadbalancer weight"
+msgstr "Waga loadbalancera"
+
+msgid "Loaded. Press blue to save it."
+msgstr "Wczytano. Naciśnij niebieski, aby zapisać."
+
+msgid "Log"
+msgstr "Dziennik"
+
+msgid "Log cleared"
+msgstr "Dziennik wyczyszczony"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: edycja, szablon, import kluczy..."
+
+msgid "MENU: other commands"
+msgstr "MENU: inne polecenia"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: ustawienia, o programie   HELP: instrukcja"
+
+msgid "Main settings"
+msgstr "Główne ustawienia"
+
+msgid "Mouse USB reader"
+msgstr "Czytnik USB Mouse"
+
+msgid "Name"
+msgstr "Nazwa"
+
+msgid "Name of the group"
+msgstr "Nazwa grupy"
+
+msgid "Name of the template"
+msgstr "Nazwa szablonu"
+
+msgid "Needs init"
+msgstr "Wymaga init"
+
+msgid "Network"
+msgstr "Sieć"
+
+msgid "New"
+msgstr "Nowy"
+
+msgid "New line"
+msgstr "Nowy wiersz"
+
+msgid "New reader"
+msgstr "Nowy czytnik"
+
+msgid "New user"
+msgstr "Nowy użytkownik"
+
+msgid "Next part"
+msgstr "Następna część"
+
+msgid "No ECM yet"
+msgstr "Brak ECM"
+
+msgid "No address is blocked"
+msgstr "Brak zablokowanych adresów"
+
+msgid "No client is connected"
+msgstr "Brak połączonych klientów"
+
+msgid "No debug"
+msgstr "Bez debugowania"
+
+msgid "No entitlement on this card"
+msgstr "Brak uprawnień na tej karcie"
+
+msgid "No key found in this file"
+msgstr "Nie znaleziono klucza w tym pliku"
+
+msgid "No reader has answered yet"
+msgstr "Żaden czytnik jeszcze nie odpowiedział"
+
+msgid "No service group"
+msgstr "Brak grupy usług"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "Brak statystyk: loadbalancer musi być aktywny"
+
+msgid "No template"
+msgstr "Brak szablonu"
+
+msgid "Not found"
+msgstr "Nie znaleziono"
+
+msgid "Nothing to save"
+msgstr "Nie ma czego zapisać"
+
+msgid "OK selects the server in use"
+msgstr "OK wybiera używany serwer"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: edycja   lewo / prawo: zmiana   HELP: wyjaśnienie"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: edycja wiersza   MENU: szukaj, kopie"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: cały wiersz   MENU: filtr   HELP"
+
+msgid "OSCam configuration"
+msgstr "Konfiguracja OSCam"
+
+msgid "OSCam does not answer"
+msgstr "OSCam nie odpowiada"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "OSCam nie rozłącza klienta dvbapi"
+
+msgid "OSCam folder"
+msgstr "Folder OSCam"
+
+msgid "OSCam folder (automatic)"
+msgstr "Folder OSCam (automatyczny)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "Folder OSCam (wybrany przez ciebie)"
+
+msgid "OSCam is restarting"
+msgstr "OSCam uruchamia się ponownie"
+
+msgid "OSCam is shutting down"
+msgstr "OSCam się wyłącza"
+
+msgid "OSCam memory"
+msgstr "Pamięć OSCam"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam odrzuca ten adres: sprawdź httpallowed"
+
+msgid "Off"
+msgstr "Wyłączone"
+
+msgid "Online for"
+msgstr "Online od"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "Własna karta w slocie 1. Klucze nie są dołączone"
+
+msgid "Password (httppwd)"
+msgstr "Hasło (httppwd)"
+
+msgid "Pause"
+msgstr "Pauza"
+
+msgid "Paused"
+msgstr "Wstrzymano"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "Czytnik Phoenix / mouse na adapterze USB-serial"
+
+msgid "Plugin settings"
+msgstr "Ustawienia wtyczki"
+
+msgid "Previous part"
+msgstr "Poprzednia część"
+
+msgid "Processes"
+msgstr "Procesy"
+
+msgid "Protocol"
+msgstr "Protokół"
+
+msgid "Provider"
+msgstr "Dostawca"
+
+msgid "Put your own .template files in the folder above"
+msgstr "Umieść własne pliki .template w folderze powyżej"
+
+msgid "Read again"
+msgstr "Czytaj ponownie"
+
+msgid "Read the card again"
+msgstr "Odczytaj kartę ponownie"
+
+msgid "Reader"
+msgstr "Czytnik"
+
+msgid "Reader device, I/O layer"
+msgstr "Urządzenie czytnika, warstwa I/O"
+
+msgid "Reader device, IFD layer"
+msgstr "Urządzenie czytnika, warstwa IFD"
+
+msgid "Reader statistics"
+msgstr "Statystyki czytników"
+
+msgid "Reader traffic"
+msgstr "Ruch czytników"
+
+msgid "Readers"
+msgstr "Czytniki"
+
+msgid "Readers and cards"
+msgstr "Czytniki i karty"
+
+msgid "Readers reloaded"
+msgstr "Czytniki wczytane ponownie"
+
+msgid "Reading %s..."
+msgstr "Odczyt %s..."
+
+msgid "Reading the card again"
+msgstr "Ponowny odczyt karty"
+
+msgid "Reading..."
+msgstr "Odczyt..."
+
+msgid "Reads oscam.server again"
+msgstr "Ponownie czyta oscam.server"
+
+msgid "Reads oscam.user again"
+msgstr "Ponownie czyta oscam.user"
+
+msgid "Refresh"
+msgstr "Odśwież"
+
+msgid "Refresh every 2 s"
+msgstr "Odświeżanie co 2 s"
+
+msgid "Reload readers"
+msgstr "Wczytaj czytniki ponownie"
+
+msgid "Reload readers (oscam.server)"
+msgstr "Wczytaj czytniki ponownie (oscam.server)"
+
+msgid "Reload users"
+msgstr "Wczytaj użytkowników ponownie"
+
+msgid "Reload users (oscam.user)"
+msgstr "Wczytaj użytkowników ponownie (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"Zastąpić zawartość %s przez\n"
+"%s?"
+
+msgid "Reset stats"
+msgstr "Wyzeruj"
+
+msgid "Reset the statistics of %s?"
+msgstr "Wyzerować statystyki %s?"
+
+msgid "Reset the statistics of all readers"
+msgstr "Wyzeruj statystyki wszystkich czytników"
+
+msgid "Reset the statistics of all readers?"
+msgstr "Wyzerować statystyki wszystkich czytników?"
+
+msgid "Reset the statistics of all users"
+msgstr "Wyzeruj statystyki wszystkich użytkowników"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "Wyzerować statystyki wszystkich użytkowników i czytników?"
+
+msgid "Reset the statistics of all users?"
+msgstr "Wyzerować statystyki wszystkich użytkowników?"
+
+msgid "Restart"
+msgstr "Restart"
+
+msgid "Restart OSCam"
+msgstr "Uruchom ponownie OSCam"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Uruchomić ponownie OSCam?\n"
+"Wszyscy klienci zostaną rozłączeni."
+
+msgid "Restart and shutdown"
+msgstr "Restart i wyłączenie"
+
+msgid "Restart the reader %s?"
+msgstr "Uruchomić ponownie czytnik %s?"
+
+msgid "Restore backup of %s"
+msgstr "Przywróć kopię %s"
+
+msgid "Resume"
+msgstr "Wznów"
+
+msgid "Save"
+msgstr "Zapisz"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"Zapisać %s?\n"
+"Poprzednia wersja zostanie zachowana jako kopia."
+
+msgid "Save as template (without keys)"
+msgstr "Zapisz jako szablon (bez kluczy)"
+
+msgid "Saved"
+msgstr "Zapisano"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"Zapisano. Zmiany zadziałają po ponownym uruchomieniu OSCam.\n"
+"Uruchomić teraz?"
+
+msgid "Saving..."
+msgstr "Zapisywanie..."
+
+msgid "Seconds between ECMs"
+msgstr "Sekundy między ECM"
+
+msgid "Section"
+msgstr "Sekcja"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "Szeregowy czytnik USB, w razie potrzeby zmień urządzenie"
+
+msgid "Server profile"
+msgstr "Profil serwera"
+
+msgid "Servers"
+msgstr "Serwery"
+
+msgid "Service group"
+msgstr "Grupa usług"
+
+msgid "Service groups"
+msgstr "Grupy usług"
+
+msgid "Show expired"
+msgstr "Wygasłe"
+
+msgid "Show in the extensions menu"
+msgstr "Pokaż w menu rozszerzeń"
+
+msgid "Show only the lines with"
+msgstr "Pokaż tylko wiersze z"
+
+msgid "Show picons"
+msgstr "Pokaż picony"
+
+msgid "Shut down OSCam"
+msgstr "Wyłącz OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"Wyłączyć OSCam?\n"
+"Wszyscy klienci zostaną rozłączeni. Aby go uruchomić, użyj menedżera softcam odbiornika."
+
+msgid "Side of the panel"
+msgstr "Strona panelu"
+
+msgid "Skipped"
+msgstr "Pominięto"
+
+msgid "Smaller"
+msgstr "Mniejsze"
+
+msgid "Smargo USB reader"
+msgstr "Czytnik USB Smargo"
+
+msgid "Started"
+msgstr "Uruchomiono"
+
+msgid "Statistics by channel"
+msgstr "Statystyki według kanału"
+
+msgid "Statistics reset"
+msgstr "Statystyki wyzerowane"
+
+msgid "Status and control of OSCam"
+msgstr "Stan i sterowanie OSCam"
+
+msgid "System and statistics"
+msgstr "System i statystyki"
+
+msgid "Template applied"
+msgstr "Szablon zastosowany"
+
+msgid "Template saved"
+msgstr "Szablon zapisany"
+
+msgid "Templates"
+msgstr "Szablony"
+
+msgid "The client is no longer connected"
+msgstr "Klient nie jest już połączony"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "Wpisu już nie ma: otwórz listę ponownie"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "Plik ma %d cyfr szesnastkowych: OSCam nie ma klucza tej długości."
+
+msgid "The name %s is already in use"
+msgstr "Nazwa %s jest już używana"
+
+msgid "The server in use cannot be deleted"
+msgstr "Nie można usunąć używanego serwera"
+
+msgid "The web interface answered with error %s"
+msgstr "Interfejs web odpowiedział błędem %s"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "Interfejs web jest tylko do odczytu (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "Brak oscam.conf w %s"
+
+msgid "There is no template in this file"
+msgstr "W tym pliku nie ma szablonu"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "Ten OSCam nie obsługuje pliku %s"
+
+msgid "This folder is empty"
+msgstr "Ten folder jest pusty"
+
+msgid "This is not a text file that can be read"
+msgstr "To nie jest czytelny plik tekstowy"
+
+msgid "This reader is not in oscam.server"
+msgstr "Tego czytnika nie ma w oscam.server"
+
+msgid "This receiver"
+msgstr "Ten odbiornik"
+
+msgid "This receiver (DVB-API)"
+msgstr "Ten odbiornik (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "Ten odbiornik (automatycznie)"
+
+msgid "This user is not in oscam.user"
+msgstr "Tego użytkownika nie ma w oscam.user"
+
+msgid "Time on channel"
+msgstr "Czas na kanale"
+
+msgid "Tivusat card"
+msgstr "Karta Tivusat"
+
+msgid "Unblock"
+msgstr "Odblokuj"
+
+msgid "Unblock all"
+msgstr "Wszystkie"
+
+msgid "Unblock all addresses?"
+msgstr "Odblokować wszystkie adresy?"
+
+msgid "Unknown"
+msgstr "Nieznany"
+
+msgid "User"
+msgstr "Użytkownik"
+
+msgid "User (httpuser)"
+msgstr "Użytkownik (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Użytkownik lub hasło interfejsu web nieprzyjęte"
+
+msgid "Users"
+msgstr "Użytkownicy"
+
+msgid "Users online"
+msgstr "Użytkownicy online"
+
+msgid "Users reloaded"
+msgstr "Użytkownicy wczytani ponownie"
+
+msgid "Valid only"
+msgstr "Tylko ważne"
+
+msgid "Written"
+msgstr "Zapisano"
+
+msgid "You cannot start it again from here"
+msgstr "Stąd nie można go ponownie uruchomić"
+
+msgid "active"
+msgstr "aktywny"
+
+msgid "clients"
+msgstr "klienci"
+
+msgid "dvbapi section and its local user"
+msgstr "sekcja dvbapi i jej lokalny użytkownik"
+
+msgid "expired"
+msgstr "wygasło"
+
+msgid "expires in %d days"
+msgstr "wygasa za dni: %d"
+
+msgid "in use"
+msgstr "w użyciu"
+
+msgid "left"
+msgstr "lewa"
+
+msgid "not set"
+msgstr "nie ustawiono"
+
+msgid "off"
+msgstr "wył."
+
+msgid "on"
+msgstr "wł."
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "Nie znaleziono oscam.conf: MENU, Ustawienia wtyczki"
+
+msgid "read only"
+msgstr "tylko odczyt"
+
+msgid "reader"
+msgstr "czytnik"
+
+msgid "right"
+msgstr "prawa"
+
+msgid "services"
+msgstr "usługi"
+
+msgid "to release"
+msgstr "do odblokowania"
+
+msgid "unknown / global / shared / unique"
+msgstr "nieznane / globalne / współdzielone / unikalne"
+
+msgid "user"
+msgstr "użytkownik"
+
+msgid "valid"
+msgstr "ważne"
+
+msgid "yours"
+msgstr "twoje"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam jest nadal tylko do odczytu: nie używa pliku\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam jest tylko do odczytu i odrzuca wszystkie zmiany.\n"
+"Na tamtym odbiorniku ustaw httpreadonly = 0 w sekcji [webif] pliku oscam.conf i uruchom ponownie OSCam."
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam jest tylko do odczytu: httpreadonly = 1 w\n"
+"%s\n"
+"\n"
+"Zezwolić na zmiany? Wtyczka wpisze 0 i uruchomi ponownie OSCam. Kanał może się zatrzymać na kilka sekund."
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam działa tylko do odczytu, ale nie jest to zapisane w\n"
+"%s\n"
+"\n"
+"Uruchomić ponownie OSCam, aby odczytał plik od nowa?"
+
+msgid "Changes are now allowed"
+msgstr "Zmiany są teraz dozwolone"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr ""
+"oscam.conf jest gotowy, ale OSCam trzeba uruchomić ponownie z menedżera "
+"softcam odbiornika."
+
+msgid "Allow changes"
+msgstr "Zezwól na zmiany"
+
+msgid "Read only   MENU: find"
+msgstr "Tylko odczyt   MENU: szukaj"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam jest tylko do odczytu: MENU, Zezwól na zmiany"
+
+msgid "Not loaded"
+msgstr "Nie wczytano"
+
+msgid "The card does not list single packages"
+msgstr "Karta nie podaje pojedynczych pakietów"
+
+msgid "Card %s"
+msgstr "Karta %s"
+
+msgid "running"
+msgstr "działa"
+
+msgid "stopped"
+msgstr "zatrzymany"
+
+msgid "no web interface"
+msgstr "brak interfejsu web"
+
+msgid "Look for updates when it opens"
+msgstr "Szukaj aktualizacji przy otwarciu"
+
+msgid "GitHub cannot be reached."
+msgstr "Nie można połączyć się z GitHub."
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr ""
+"Nie można sprawdzić certyfikatu GitHub. Sprawdź datę odbiornika lub "
+"zainstaluj ca-certificates."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "Pobrany pakiet jest niekompletny. Spróbuj później."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "Nie można zapisać plików. Sprawdź wolne miejsce."
+
+msgid "Updates"
+msgstr "Aktualizacje"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s to najnowsza wersja."
+
+msgid "Looking for updates..."
+msgstr "Szukanie aktualizacji..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "Dostępny jest OscamManager %s, masz %s."
+
+msgid "Update now?"
+msgstr "Zaktualizować teraz?"
+
+msgid "Not updated: version %s stays."
+msgstr "Nie zaktualizowano: zostaje wersja %s."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "Zainstalowano OscamManager %s. Uruchomić ponownie GUI?"
+
+msgid "Installing the update..."
+msgstr "Instalowanie aktualizacji..."
+
+msgid "Look for updates"
+msgstr "Szukaj aktualizacji"
+
+msgid "Whole receiver"
+msgstr "Cały odbiornik"
+
+msgid "Server"
+msgstr "Serwer"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+"Wtyczka nie wie, jak uruchomić ten OSCam. Uruchom go raz z menedżera softcam"
+" odbiornika: potem zrobi to też wtyczka."
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr ""
+"OSCam został uruchomiony, ale interfejs web nie odpowiada. Sprawdź httpport "
+"w oscam.conf."
+
+msgid "Start it again from the main menu, red key"
+msgstr "Uruchom go ponownie z menu głównego, czerwony przycisk"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Wyłączyć OSCam?\n"
+"Wszyscy klienci zostaną rozłączeni."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam nie odpowiada: czerwony go uruchamia"
+
+msgid "OSCam is running"
+msgstr "OSCam działa"
+
+msgid "OSCam is starting..."
+msgstr "OSCam się uruchamia..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Nazwy i adresy są ukryte, oprócz formularzy"
+
+msgid "Names and addresses are shown"
+msgstr "Nazwy i adresy są widoczne"
+
+msgid "Start"
+msgstr "Uruchom"
+
+msgid "Show names and addresses"
+msgstr "Pokaż nazwy i adresy"
+
+msgid "Hide names and addresses"
+msgstr "Ukryj nazwy i adresy"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr ""
+"Działa inny OSCam. Najpierw go zatrzymaj: oba używałyby tej samej karty."
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Uruchomić OSCam z\n"
+"%s?"
+
+msgid "How is OSCam started?"
+msgstr "Jak uruchamia się OSCam?"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"Na tym odbiorniku działa już OSCam, ale nie znaleziono jego interfejsu web.\n"
+"Jego folder i porty, na których nasłuchuje:\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Ten OSCam działa (PID %d), ale jego interfejs web nie odpowiada na porcie %d (nasłuchuje na: %s).\n"
+"Być może tego portu używa inny OSCam: zatrzymaj jeden z nich lub ustaw różne wartości httpport."
+
+msgid "Choose which OSCam to start"
+msgstr "Wybierz OSCam do uruchomienia"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam działa bez interfejsu web: czerwony uruchamia go ponownie"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam już działa, ale bez interfejsu web. Zdarza się to, gdy port był zajęty przy starcie, na przykład przez inny OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Uruchomić ponownie?"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "Od następnego startu uruchomi się tylko jeden OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr ""
+"Przy starcie uruchamiają się dwa OSCam i przeszkadzają sobie. Który "
+"zostawiasz?"
+
+msgid "Softcam manager of the image: %s"
+msgstr "Menedżer softcam obrazu: %s"
+
+msgid "Leave both"
+msgstr "Zostaw oba"
+
+msgid "Two OSCam start at boot"
+msgstr "Przy starcie uruchamiają się dwa OSCam"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Ten OSCam zbudowano bez interfejsu web: wtyczka potrzebuje innej wersji.\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr ""
+"Interfejs web pozostaje zamknięty: w oscam.conf jest tylko jedno z httpuser "
+"i httppwd. Co robisz?"
+
+msgid "Write a password"
+msgstr "Wpisz hasło"
+
+msgid "Password of the web interface"
+msgstr "Hasło interfejsu web"
+
+msgid "No user and no password"
+msgstr "Bez użytkownika i bez hasła"
+
+msgid "Nothing"
+msgstr "Nic"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"Interfejs web jest wyłączony: brak httpport w\n"
+"%s/oscam.conf\n"
+"\n"
+"Ustawić port 8888 i uruchomić ponownie OSCam?"
+
+msgid "%dd %dh"
+msgstr "%dd %dh"
+
+msgid "%dd %s"
+msgstr "%dd %s"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX push / got / hit"
+
+msgid "Client ECM"
+msgstr "Client ECM"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "offline"
+msgstr "offline"
+
+msgid "online"
+msgstr "online"

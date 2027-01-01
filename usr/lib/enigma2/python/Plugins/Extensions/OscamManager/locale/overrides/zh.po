@@ -1,0 +1,1214 @@
+#
+msgid ""
+msgstr ""
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   第 %d 部分，共 %d 部分"
+
+msgid " with \"%s\""
+msgstr " 含 \"%s\""
+
+msgid "%d blocked addresses"
+msgstr "%d 个被封锁的地址"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "找到 %d 字节。这是哪个密钥？"
+
+msgid "%d connected, %d watching"
+msgstr "%d 个已连接，%d 个正在观看"
+
+msgid "%d expired entries not shown"
+msgstr "%d 个过期条目未显示"
+
+msgid "%d lines"
+msgstr "%d 行"
+
+msgid "%d options"
+msgstr "%d 个选项"
+
+msgid "%d ready of %d"
+msgstr "%d 个就绪，共 %d 个"
+
+msgid "%d users, %d online"
+msgstr "%d 个用户，%d 个在线"
+
+msgid "%dd %dh"
+msgstr "%d天 %d小时"
+
+msgid "%dd %s"
+msgstr "%d天 %s"
+
+msgid "%s attempts, user %s"
+msgstr "%s 次尝试，用户 %s"
+
+msgid "%s deleted"
+msgstr "已删除 %s"
+
+msgid "%s disabled"
+msgstr "已停用 %s"
+
+msgid "%s disconnected"
+msgstr "已断开 %s"
+
+msgid "%s does not exist yet"
+msgstr "%s 尚不存在"
+
+msgid "%s enabled"
+msgstr "已启用 %s"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s 太大，无法发送：请提高 httpmaxrequestsize"
+
+msgid "%s restarted"
+msgstr "已重启 %s"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "%s 未保存。上一版本在备份中。"
+
+msgid "%s, %d entries"
+msgstr "%s，%d 个条目"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s：%d 字节，正常"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s：长度无效（%d 位），已跳过"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s：OSCam 不接受该长度（%d 位）"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "ATR、ECM 和 CW 转储"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Active readers"
+msgstr "活动读卡器"
+
+msgid "Add line"
+msgstr "添加行"
+
+msgid "Address"
+msgstr "地址"
+
+msgid "Address unblocked"
+msgstr "地址已解除封锁"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "地址、用户和密码不能包含空格。"
+
+msgid "Advanced"
+msgstr "高级"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "无法理解应答：OSCam 可能太旧"
+
+msgid "Answered by"
+msgstr "应答者"
+
+msgid "Anti-cascading"
+msgstr "防级联"
+
+msgid "Apply a template"
+msgstr "应用模板"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"应用模板 %s？\n"
+"将更改：%s"
+
+msgid "Ask before commands"
+msgstr "执行命令前询问"
+
+msgid "Back in a few seconds"
+msgstr "几秒后恢复"
+
+msgid "Blocked"
+msgstr "已封锁"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX 推送 / 接收 / 命中"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Card entitlements"
+msgstr "卡片授权"
+
+msgid "Card error"
+msgstr "卡片错误"
+
+msgid "Card reader"
+msgstr "读卡器"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "接收机读卡器，第一卡槽"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "接收机读卡器，第二卡槽"
+
+msgid "Card system"
+msgstr "卡片系统"
+
+msgid "Channel"
+msgstr "频道"
+
+msgid "Choose a file"
+msgstr "选择文件"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Clear the log?"
+msgstr "清除日志？"
+
+msgid "Client ECM"
+msgstr "客户端 ECM"
+
+msgid "Client traffic"
+msgstr "客户端流量"
+
+msgid "Close without saving the changes?"
+msgstr "不保存更改就关闭？"
+
+msgid "Connected"
+msgstr "已连接"
+
+msgid "Connected clients"
+msgstr "已连接的客户端"
+
+msgid "Connected, idle"
+msgstr "已连接，空闲"
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "Connection OK: OSCam %s"
+msgstr "连接正常：OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "复制到读卡器 %s？"
+
+msgid "Debug level"
+msgstr "调试级别"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete %s"
+msgstr "删除 %s"
+
+msgid "Delete line"
+msgstr "删除行"
+
+msgid "Delete reader"
+msgstr "删除读卡器"
+
+msgid "Delete the group %s?"
+msgstr "删除组 %s？"
+
+msgid "Delete the reader %s?"
+msgstr "删除读卡器 %s？"
+
+msgid "Delete the template %s?"
+msgstr "删除模板 %s？"
+
+msgid "Delete the user %s?"
+msgstr "删除用户 %s？"
+
+msgid "Delete this server?"
+msgstr "删除此服务器？"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Detailed error messages"
+msgstr "详细错误信息"
+
+msgid "Disable"
+msgstr "停用"
+
+msgid "Disable the reader %s?"
+msgstr "停用读卡器 %s？"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"停用用户 %s？\n"
+"该用户将被断开。"
+
+msgid "Disabled"
+msgstr "已停用"
+
+msgid "Disconnect"
+msgstr "断开"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"断开 %s？\n"
+"客户端可能会自动重新连接。"
+
+msgid "Distance from the edge"
+msgstr "与边缘的距离"
+
+msgid "ECM filtered (header / length)"
+msgstr "已过滤的 ECM（头 / 长度）"
+
+msgid "ECM found"
+msgstr "找到的 ECM"
+
+msgid "ECM not found"
+msgstr "未找到的 ECM"
+
+msgid "ECM time"
+msgstr "ECM 时间"
+
+msgid "ECMs per minute"
+msgstr "每分钟 ECM"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Empty reader"
+msgstr "空读卡器"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Enter a name first"
+msgstr "请先输入名称"
+
+msgid "Entitlements"
+msgstr "授权"
+
+msgid "Errors"
+msgstr "错误"
+
+msgid "Everything"
+msgstr "全部"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Files"
+msgstr "文件"
+
+msgid "Find"
+msgstr "查找"
+
+msgid "Find next \"%s\""
+msgstr "查找下一个 \"%s\""
+
+msgid "Folders of the receiver"
+msgstr "接收机的文件夹"
+
+msgid "Free memory"
+msgstr "可用内存"
+
+msgid "From a template"
+msgstr "来自模板"
+
+msgid "From cache"
+msgstr "来自缓存"
+
+msgid "Full screen"
+msgstr "全屏"
+
+msgid "Guide"
+msgstr "指南"
+
+msgid "Idle"
+msgstr "空闲"
+
+msgid "Idle for"
+msgstr "空闲时长"
+
+msgid "Ignored"
+msgstr "已忽略"
+
+msgid "Import"
+msgstr "导入"
+
+msgid "Import keys from a file"
+msgstr "从文件导入密钥"
+
+msgid "Imported: %s"
+msgstr "已导入：%s"
+
+msgid "Internal card slot 1"
+msgstr "内置卡槽 1"
+
+msgid "Internal card slot 2"
+msgstr "内置卡槽 2"
+
+msgid "Keys and pairing"
+msgstr "密钥和配对"
+
+msgid "Last %d ECMs"
+msgstr "最近 %d 个 ECM"
+
+msgid "Last ECM time"
+msgstr "上次 ECM 时间"
+
+msgid "Level %d, OK switches on or off"
+msgstr "级别 %d，OK 开启或关闭"
+
+msgid "Limits"
+msgstr "限制"
+
+msgid "Line %d"
+msgstr "第 %d 行"
+
+msgid "List emptied"
+msgstr "列表已清空"
+
+msgid "Live log"
+msgstr "实时日志"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "负载 1 / 5 / 15 分钟"
+
+msgid "Loadbalancer weight"
+msgstr "负载均衡权重"
+
+msgid "Loaded. Press blue to save it."
+msgstr "已载入。按蓝键保存。"
+
+msgid "Log"
+msgstr "日志"
+
+msgid "Log cleared"
+msgstr "日志已清除"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU：编辑、模板、导入密钥..."
+
+msgid "MENU: other commands"
+msgstr "MENU：其他命令"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU：设置、关于   HELP：指南"
+
+msgid "Main settings"
+msgstr "主要设置"
+
+msgid "Mouse USB reader"
+msgstr "Mouse USB 读卡器"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Name of the group"
+msgstr "组名称"
+
+msgid "Name of the template"
+msgstr "模板名称"
+
+msgid "Needs init"
+msgstr "需要初始化"
+
+msgid "Network"
+msgstr "网络"
+
+msgid "New"
+msgstr "新建"
+
+msgid "New line"
+msgstr "新行"
+
+msgid "New reader"
+msgstr "新读卡器"
+
+msgid "New user"
+msgstr "新用户"
+
+msgid "Next part"
+msgstr "下一部分"
+
+msgid "No ECM yet"
+msgstr "尚无 ECM"
+
+msgid "No address is blocked"
+msgstr "没有被封锁的地址"
+
+msgid "No client is connected"
+msgstr "没有已连接的客户端"
+
+msgid "No debug"
+msgstr "无调试"
+
+msgid "No entitlement on this card"
+msgstr "此卡没有授权"
+
+msgid "No key found in this file"
+msgstr "此文件中没有密钥"
+
+msgid "No reader has answered yet"
+msgstr "尚无读卡器应答"
+
+msgid "No service group"
+msgstr "无服务组"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "无统计：必须启用负载均衡"
+
+msgid "No template"
+msgstr "无模板"
+
+msgid "Not found"
+msgstr "未找到"
+
+msgid "Nothing to save"
+msgstr "没有要保存的内容"
+
+msgid "OK selects the server in use"
+msgstr "OK 选择使用的服务器"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK：编辑   左 / 右：更改   HELP：说明"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK：编辑行   MENU：查找、备份"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK：整行   MENU：过滤   HELP"
+
+msgid "OSCam configuration"
+msgstr "OSCam 配置"
+
+msgid "OSCam does not answer"
+msgstr "OSCam 无应答"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "OSCam 不会断开 dvbapi 客户端"
+
+msgid "OSCam folder"
+msgstr "OSCam 文件夹"
+
+msgid "OSCam folder (automatic)"
+msgstr "OSCam 文件夹（自动）"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "OSCam 文件夹（由您选择）"
+
+msgid "OSCam is restarting"
+msgstr "OSCam 正在重启"
+
+msgid "OSCam is shutting down"
+msgstr "OSCam 正在关闭"
+
+msgid "OSCam memory"
+msgstr "OSCam 内存"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam 拒绝此地址：请检查 httpallowed"
+
+msgid "OSCam: %s"
+msgstr "OSCam：%s"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Online for"
+msgstr "在线时长"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "卡槽 1 中的自有卡。不包含密钥"
+
+msgid "Password (httppwd)"
+msgstr "密码 (httppwd)"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "USB 串口适配器上的 Phoenix / mouse 读卡器"
+
+msgid "Plugin settings"
+msgstr "插件设置"
+
+msgid "Port"
+msgstr "端口"
+
+msgid "Previous part"
+msgstr "上一部分"
+
+msgid "Processes"
+msgstr "进程"
+
+msgid "Protocol"
+msgstr "协议"
+
+msgid "Provider"
+msgstr "提供商"
+
+msgid "Put your own .template files in the folder above"
+msgstr "请将您的 .template 文件放入上面的文件夹"
+
+msgid "Read again"
+msgstr "重新读取"
+
+msgid "Read the card again"
+msgstr "重新读卡"
+
+msgid "Reader"
+msgstr "读卡器"
+
+msgid "Reader device, I/O layer"
+msgstr "读卡器设备，I/O 层"
+
+msgid "Reader device, IFD layer"
+msgstr "读卡器设备，IFD 层"
+
+msgid "Reader statistics"
+msgstr "读卡器统计"
+
+msgid "Reader traffic"
+msgstr "读卡器流量"
+
+msgid "Readers"
+msgstr "读卡器"
+
+msgid "Readers and cards"
+msgstr "读卡器和卡片"
+
+msgid "Readers reloaded"
+msgstr "读卡器已重新载入"
+
+msgid "Reading %s..."
+msgstr "正在读取 %s..."
+
+msgid "Reading the card again"
+msgstr "正在重新读卡"
+
+msgid "Reading..."
+msgstr "正在读取..."
+
+msgid "Reads oscam.server again"
+msgstr "重新读取 oscam.server"
+
+msgid "Reads oscam.user again"
+msgstr "重新读取 oscam.user"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Refresh every 2 s"
+msgstr "每 2 秒刷新"
+
+msgid "Reload readers"
+msgstr "重新载入读卡器"
+
+msgid "Reload readers (oscam.server)"
+msgstr "重新载入读卡器 (oscam.server)"
+
+msgid "Reload users"
+msgstr "重新载入用户"
+
+msgid "Reload users (oscam.user)"
+msgstr "重新载入用户 (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"将 %s 的内容替换为\n"
+"%s？"
+
+msgid "Reset stats"
+msgstr "重置统计"
+
+msgid "Reset the statistics of %s?"
+msgstr "重置 %s 的统计？"
+
+msgid "Reset the statistics of all readers"
+msgstr "重置所有读卡器的统计"
+
+msgid "Reset the statistics of all readers?"
+msgstr "重置所有读卡器的统计？"
+
+msgid "Reset the statistics of all users"
+msgstr "重置所有用户的统计"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "重置所有用户和读卡器的统计？"
+
+msgid "Reset the statistics of all users?"
+msgstr "重置所有用户的统计？"
+
+msgid "Restart"
+msgstr "重启"
+
+msgid "Restart OSCam"
+msgstr "重启 OSCam"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"重启 OSCam？\n"
+"所有客户端将被断开。"
+
+msgid "Restart and shutdown"
+msgstr "重启和关闭"
+
+msgid "Restart the reader %s?"
+msgstr "重启读卡器 %s？"
+
+msgid "Restore backup of %s"
+msgstr "恢复 %s 的备份"
+
+msgid "Resume"
+msgstr "继续"
+
+msgid "Save"
+msgstr "保存"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"保存 %s？\n"
+"上一版本将保留为备份。"
+
+msgid "Save as template (without keys)"
+msgstr "保存为模板（不含密钥）"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"已保存。更改在 OSCam 重启后生效。\n"
+"现在重启？"
+
+msgid "Saving..."
+msgstr "正在保存..."
+
+msgid "Seconds between ECMs"
+msgstr "ECM 间隔秒数"
+
+msgid "Section"
+msgstr "部分"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "串口 USB 读卡器，必要时更改设备"
+
+msgid "Server profile"
+msgstr "服务器配置"
+
+msgid "Servers"
+msgstr "服务器"
+
+msgid "Service group"
+msgstr "服务组"
+
+msgid "Service groups"
+msgstr "服务组"
+
+msgid "Show expired"
+msgstr "显示已过期"
+
+msgid "Show in the extensions menu"
+msgstr "在扩展菜单中显示"
+
+msgid "Show only the lines with"
+msgstr "仅显示包含以下内容的行"
+
+msgid "Show picons"
+msgstr "显示台标"
+
+msgid "Shut down OSCam"
+msgstr "关闭 OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"关闭 OSCam？\n"
+"所有客户端将被断开。要再次启动，请使用接收机的 softcam 管理器。"
+
+msgid "Side of the panel"
+msgstr "面板位置"
+
+msgid "Skipped"
+msgstr "已跳过"
+
+msgid "Smaller"
+msgstr "更小"
+
+msgid "Smargo USB reader"
+msgstr "Smargo USB 读卡器"
+
+msgid "Started"
+msgstr "已启动"
+
+msgid "Statistics by channel"
+msgstr "按频道统计"
+
+msgid "Statistics reset"
+msgstr "统计已重置"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Status and control of OSCam"
+msgstr "OSCam 的状态和控制"
+
+msgid "System and statistics"
+msgstr "系统和统计"
+
+msgid "Template applied"
+msgstr "模板已应用"
+
+msgid "Template saved"
+msgstr "模板已保存"
+
+msgid "Templates"
+msgstr "模板"
+
+msgid "Test"
+msgstr "测试"
+
+msgid "The client is no longer connected"
+msgstr "客户端已不再连接"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "该条目已不存在：请重新打开列表"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "文件有 %d 位十六进制数字：OSCam 没有这种长度的密钥。"
+
+msgid "The name %s is already in use"
+msgstr "名称 %s 已被使用"
+
+msgid "The server in use cannot be deleted"
+msgstr "无法删除正在使用的服务器"
+
+msgid "The web interface answered with error %s"
+msgstr "Web 界面返回错误 %s"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "Web 界面为只读 (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "%s 中没有 oscam.conf"
+
+msgid "There is no template in this file"
+msgstr "此文件中没有模板"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "此 OSCam 不管理文件 %s"
+
+msgid "This folder is empty"
+msgstr "此文件夹为空"
+
+msgid "This is not a text file that can be read"
+msgstr "这不是可读的文本文件"
+
+msgid "This reader is not in oscam.server"
+msgstr "此读卡器不在 oscam.server 中"
+
+msgid "This receiver"
+msgstr "本接收机"
+
+msgid "This receiver (DVB-API)"
+msgstr "本接收机 (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "本接收机（自动）"
+
+msgid "This user is not in oscam.user"
+msgstr "此用户不在 oscam.user 中"
+
+msgid "Time on channel"
+msgstr "在频道上的时间"
+
+msgid "Tivusat card"
+msgstr "Tivusat 卡"
+
+msgid "Unblock"
+msgstr "解除封锁"
+
+msgid "Unblock all"
+msgstr "全部解除封锁"
+
+msgid "Unblock all addresses?"
+msgstr "解除所有地址的封锁？"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "User"
+msgstr "用户"
+
+msgid "User (httpuser)"
+msgstr "用户 (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Web 界面的用户或密码不被接受"
+
+msgid "Users"
+msgstr "用户"
+
+msgid "Users online"
+msgstr "在线用户"
+
+msgid "Users reloaded"
+msgstr "用户已重新载入"
+
+msgid "Valid only"
+msgstr "仅有效"
+
+msgid "Written"
+msgstr "已写入"
+
+msgid "You cannot start it again from here"
+msgstr "无法从此处再次启动"
+
+msgid "active"
+msgstr "活动"
+
+msgid "clients"
+msgstr "客户端"
+
+msgid "dvbapi section and its local user"
+msgstr "dvbapi 部分及其本地用户"
+
+msgid "expired"
+msgstr "已过期"
+
+msgid "expires in %d days"
+msgstr "%d 天后过期"
+
+msgid "in use"
+msgstr "使用中"
+
+msgid "left"
+msgstr "左"
+
+msgid "not set"
+msgstr "未设置"
+
+msgid "off"
+msgstr "关"
+
+msgid "offline"
+msgstr "离线"
+
+msgid "on"
+msgstr "开"
+
+msgid "online"
+msgstr "在线"
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "未找到 oscam.conf：MENU，插件设置"
+
+msgid "read only"
+msgstr "只读"
+
+msgid "reader"
+msgstr "读卡器"
+
+msgid "right"
+msgstr "右"
+
+msgid "services"
+msgstr "服务"
+
+msgid "to release"
+msgstr "后解除"
+
+msgid "unknown / global / shared / unique"
+msgstr "未知 / 全局 / 共享 / 唯一"
+
+msgid "user"
+msgstr "用户"
+
+msgid "valid"
+msgstr "有效"
+
+msgid "yours"
+msgstr "您的"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam 仍为只读：它没有使用文件\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam 为只读并拒绝所有更改。\n"
+"请在那台接收机上将 oscam.conf 的 [webif] 部分设为 httpreadonly = 0，然后重启 OSCam。"
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam 为只读：httpreadonly = 1，位于\n"
+"%s\n"
+"\n"
+"允许更改？插件会写入 0 并重启 OSCam。频道可能停止几秒。"
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam 以只读方式运行，但这没有写在\n"
+"%s\n"
+"\n"
+"重启 OSCam 以便重新读取文件？"
+
+msgid "Changes are now allowed"
+msgstr "现在允许更改"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr "oscam.conf 已就绪，但必须从接收机的 softcam 管理器重启 OSCam。"
+
+msgid "Allow changes"
+msgstr "允许更改"
+
+msgid "Read only   MENU: find"
+msgstr "只读   MENU：查找"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam 为只读：MENU，允许更改"
+
+msgid "Not loaded"
+msgstr "未载入"
+
+msgid "The card does not list single packages"
+msgstr "该卡不逐个列出节目包"
+
+msgid "Card %s"
+msgstr "卡片 %s"
+
+msgid "running"
+msgstr "运行中"
+
+msgid "stopped"
+msgstr "已停止"
+
+msgid "no web interface"
+msgstr "无 Web 界面"
+
+msgid "Look for updates when it opens"
+msgstr "打开时检查更新"
+
+msgid "GitHub cannot be reached."
+msgstr "无法访问 GitHub。"
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr "无法验证 GitHub 的证书。请检查接收机的日期，或安装 ca-certificates。"
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "下载的软件包不完整。请稍后再试。"
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "无法写入文件。请检查可用空间。"
+
+msgid "Updates"
+msgstr "更新"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s 是最新版本。"
+
+msgid "Looking for updates..."
+msgstr "正在检查更新..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "OscamManager %s 可用，您的版本是 %s。"
+
+msgid "Update now?"
+msgstr "现在更新？"
+
+msgid "Not updated: version %s stays."
+msgstr "未更新：保留版本 %s。"
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "OscamManager %s 已安装。现在重启界面？"
+
+msgid "Installing the update..."
+msgstr "正在安装更新..."
+
+msgid "Look for updates"
+msgstr "检查更新"
+
+msgid "Whole receiver"
+msgstr "整个接收机"
+
+msgid "Server"
+msgstr "服务器"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr "插件不知道如何启动此 OSCam。请先从接收机的 softcam 管理器启动一次：之后插件也能启动。"
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr "OSCam 已启动，但其 Web 界面无应答。请检查 oscam.conf 中的 httpport。"
+
+msgid "Start it again from the main menu, red key"
+msgstr "从主菜单按红键再次启动"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"关闭 OSCam？\n"
+"所有客户端将被断开。"
+
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam 无应答：红键启动"
+
+msgid "OSCam is running"
+msgstr "OSCam 正在运行"
+
+msgid "OSCam is starting..."
+msgstr "OSCam 正在启动..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "名称和地址已隐藏，编辑表单除外"
+
+msgid "Names and addresses are shown"
+msgstr "名称和地址已显示"
+
+msgid "Start"
+msgstr "启动"
+
+msgid "Show names and addresses"
+msgstr "显示名称和地址"
+
+msgid "Hide names and addresses"
+msgstr "隐藏名称和地址"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr "另一个 OSCam 正在运行。请先停止它：两者会使用同一张卡。"
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"启动此 OSCam：\n"
+"%s？"
+
+msgid "How is OSCam started?"
+msgstr "如何启动 OSCam？"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"此接收机上已有 OSCam 在运行，但未找到其 Web 界面。\n"
+"其文件夹和监听的端口：\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"此 OSCam 正在运行（PID %d），但其 Web 界面在端口 %d 上无应答（监听：%s）。\n"
+"可能另一个 OSCam 已占用该端口：请停止其中一个，或设置不同的 httpport。"
+
+msgid "Choose which OSCam to start"
+msgstr "选择要启动的 OSCam"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam 运行中但无 Web 界面：红键重启"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam 已在运行，但没有 Web 界面。启动时端口被占用就会这样，例如被另一个 OSCam 占用。\n"
+"\n"
+"%s\n"
+"\n"
+"重新启动？"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "从下次开机起只启动一个 OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "开机时启动两个 OSCam，会互相干扰。保留哪一个？"
+
+msgid "Softcam manager of the image: %s"
+msgstr "系统的 softcam 管理器：%s"
+
+msgid "Leave both"
+msgstr "两个都保留"
+
+msgid "Two OSCam start at boot"
+msgstr "开机时启动两个 OSCam"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"此 OSCam 编译时不含 Web 界面：插件需要其他版本。\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr "Web 界面保持关闭：oscam.conf 中 httpuser 和 httppwd 只有一个。您要怎么做？"
+
+msgid "Write a password"
+msgstr "输入密码"
+
+msgid "Password of the web interface"
+msgstr "Web 界面密码"
+
+msgid "No user and no password"
+msgstr "不设用户和密码"
+
+msgid "Nothing"
+msgstr "不做任何操作"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"Web 界面已关闭：缺少 httpport，位于\n"
+"%s/oscam.conf\n"
+"\n"
+"设置端口 8888 并重启 OSCam？"

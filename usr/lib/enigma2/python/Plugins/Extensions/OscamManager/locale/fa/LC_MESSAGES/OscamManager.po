@@ -8,79 +8,79 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "   part %d of %d"
-msgstr ""
+msgstr "   بخش %d از %d"
 
 msgid " with \"%s\""
-msgstr ""
+msgstr " با \"%s\""
 
 msgid "%d blocked addresses"
-msgstr ""
+msgstr "%d نشانی مسدود"
 
 msgid "%d bytes found. Which key is it?"
-msgstr ""
+msgstr "%d بایت پیدا شد. کدام کلید است؟"
 
 msgid "%d connected, %d watching"
-msgstr ""
+msgstr "%d متصل، %d در حال تماشا"
 
 msgid "%d expired entries not shown"
-msgstr ""
+msgstr "%d مورد منقضی نمایش داده نشد"
 
 msgid "%d lines"
-msgstr ""
+msgstr "%d خط"
 
 msgid "%d options"
-msgstr ""
+msgstr "%d گزینه"
 
 msgid "%d ready of %d"
-msgstr ""
+msgstr "%d آماده از %d"
 
 msgid "%d users, %d online"
-msgstr ""
+msgstr "%d کاربر، %d آنلاین"
 
 msgid "%dd %dh"
-msgstr ""
+msgstr "%dر %dس"
 
 msgid "%dd %s"
-msgstr ""
+msgstr "%dر %s"
 
 msgid "%s attempts, user %s"
-msgstr ""
+msgstr "%s تلاش، کاربر %s"
 
 msgid "%s deleted"
-msgstr ""
+msgstr "%s حذف شد"
 
 msgid "%s disabled"
-msgstr ""
+msgstr "%s غیرفعال شد"
 
 msgid "%s disconnected"
-msgstr ""
+msgstr "%s قطع شد"
 
 msgid "%s does not exist yet"
-msgstr ""
+msgstr "%s هنوز وجود ندارد"
 
 msgid "%s enabled"
-msgstr ""
+msgstr "%s فعال شد"
 
 msgid "%s is too large to be sent: raise httpmaxrequestsize"
-msgstr ""
+msgstr "%s برای ارسال خیلی بزرگ است: httpmaxrequestsize را افزایش دهید"
 
 msgid "%s restarted"
-msgstr ""
+msgstr "%s دوباره راه‌اندازی شد"
 
 msgid "%s was not saved. The previous version is in the backups."
-msgstr ""
+msgstr "%s ذخیره نشد. نسخه قبلی در پشتیبان‌ها است."
 
 msgid "%s, %d entries"
-msgstr ""
+msgstr "%s، %d مورد"
 
 msgid "%s: %d bytes, OK"
-msgstr ""
+msgstr "%s: %d بایت، درست"
 
 msgid "%s: length not accepted (%d digits), skipped"
-msgstr ""
+msgstr "%s: طول نامعتبر (%d رقم)، رد شد"
 
 msgid "%s: length not accepted by OSCam (%d digits)"
-msgstr ""
+msgstr "%s: طول مورد قبول OSCam نیست (%d رقم)"
 
 msgid "1. Readers and cards: the reader must be green, with Card OK."
 msgstr ""
@@ -88,13 +88,17 @@ msgstr ""
 msgid "2. Card entitlements: the package must be valid."
 msgstr ""
 
-msgid "3. Connected clients: with the channel on, dvbapi must be there. If it is missing, check the DVB-API section."
+msgid ""
+"3. Connected clients: with the channel on, dvbapi must be there. If it is "
+"missing, check the DVB-API section."
 msgstr ""
 
 msgid "4. Users and readers must have a group in common."
 msgstr ""
 
-msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
+msgid ""
+"5. Live log: not found means that no reader has this channel, timeout means "
+"that the reader did not answer in time."
 msgstr ""
 
 msgid "A file kept elsewhere: choose Whole receiver and open its folder."
@@ -103,350 +107,391 @@ msgstr ""
 msgid "A reader is a card slot, or an USB card reader."
 msgstr ""
 
-msgid "A template is a text file with values already filled in. Yours go in /etc/enigma2/oscammanager/templates and end with .template."
+msgid ""
+"A template is a text file with values already filled in. Yours go in "
+"/etc/enigma2/oscammanager/templates and end with .template."
 msgstr ""
 
-msgid "A user is who asks OSCam for a channel: this receiver (dvbapi) or another one of the house."
+msgid ""
+"A user is who asks OSCam for a channel: this receiver (dvbapi) or another "
+"one of the house."
 msgstr ""
 
 msgid "ATR, ECM and CW dumps"
-msgstr ""
+msgstr "خروجی‌های ATR، ECM و CW"
 
 msgid "About"
-msgstr ""
+msgstr "درباره"
 
 msgid "Active readers"
-msgstr ""
+msgstr "ریدرهای فعال"
 
 msgid "Add line"
-msgstr ""
+msgstr "افزودن خط"
 
 msgid "Address"
-msgstr ""
+msgstr "نشانی"
 
 msgid "Address unblocked"
-msgstr ""
+msgstr "نشانی آزاد شد"
 
 msgid "Address, user and password cannot contain spaces."
-msgstr ""
+msgstr "نشانی، کاربر و گذرواژه نمی‌توانند فاصله داشته باشند."
 
-msgid "Addresses that can open the web interface. Always keep 127.0.0.1, or this plugin stops working."
+msgid ""
+"Addresses that can open the web interface. Always keep 127.0.0.1, or this "
+"plugin stops working."
 msgstr ""
 
 msgid "Advanced"
-msgstr ""
+msgstr "پیشرفته"
 
 msgid "After this time, in milliseconds, the fallback readers are asked too."
 msgstr ""
 
 msgid "Allow changes"
-msgstr ""
+msgstr "اجازه تغییرات"
 
 msgid ""
 "An OSCam is already running on this receiver, but its web interface was not found.\n"
 "Its folder and the ports on which it listens:\n"
 "%s"
 msgstr ""
+"یک OSCam از قبل روی این گیرنده در حال اجرا است، اما رابط وب آن پیدا نشد.\n"
+"پوشه آن و درگاه‌هایی که گوش می‌دهد:\n"
+"%s"
 
-msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
 msgstr ""
+"یک OSCam دیگر در حال اجرا است. ابتدا آن را متوقف کنید: هر دو از یک کارت "
+"استفاده می‌کنند."
 
 msgid "Answer not understood: OSCam may be too old"
-msgstr ""
+msgstr "پاسخ قابل فهم نیست: شاید OSCam خیلی قدیمی باشد"
 
 msgid "Answered by"
-msgstr ""
+msgstr "پاسخ‌دهنده"
 
 msgid "Anti-cascading"
-msgstr ""
+msgstr "Anti-cascading"
 
 msgid "Apply a template"
-msgstr ""
+msgstr "اعمال الگو"
 
 msgid ""
 "Apply the template %s?\n"
 "It changes: %s"
 msgstr ""
+"الگوی %s اعمال شود؟\n"
+"تغییر می‌دهد: %s"
 
 msgid "Ask before commands"
-msgstr ""
+msgstr "پرسش پیش از فرمان‌ها"
 
 msgid "Author:"
 msgstr ""
 
 msgid "Back in a few seconds"
-msgstr ""
+msgstr "چند ثانیه دیگر برمی‌گردد"
 
-msgid "Before every save the old version goes to /etc/enigma2/oscammanager/backup. The last 5 are kept."
+msgid ""
+"Before every save the old version goes to /etc/enigma2/oscammanager/backup. "
+"The last 5 are kept."
 msgstr ""
 
 msgid "Blocked"
-msgstr ""
+msgstr "مسدود"
 
 msgid "CacheEX push / got / hit"
-msgstr ""
+msgstr "CacheEX push / got / hit"
 
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 msgid "Card %s"
-msgstr ""
+msgstr "کارت %s"
 
 msgid "Card entitlements"
-msgstr ""
+msgstr "اشتراک‌های کارت"
 
 msgid "Card error"
-msgstr ""
+msgstr "خطای کارت"
 
 msgid "Card reader"
-msgstr ""
+msgstr "کارت‌خوان"
 
 msgid "Card reader of the receiver, first slot"
-msgstr ""
+msgstr "کارت‌خوان گیرنده، شکاف اول"
 
 msgid "Card reader of the receiver, second slot"
-msgstr ""
+msgstr "کارت‌خوان گیرنده، شکاف دوم"
 
 msgid "Card system"
-msgstr ""
+msgstr "سیستم کارت"
 
 msgid "Changes are now allowed"
-msgstr ""
+msgstr "اکنون تغییرات مجاز است"
 
 msgid "Channel"
-msgstr ""
+msgstr "کانال"
 
 msgid "Choose a file"
-msgstr ""
+msgstr "انتخاب فایل"
 
 msgid "Choose which OSCam to start"
-msgstr ""
+msgstr "انتخاب OSCam برای شروع"
 
 msgid "Clear"
-msgstr ""
+msgstr "پاک کردن"
 
-msgid "Clear empties the screen and the log file, if there is one. The lines that come later appear again."
+msgid ""
+"Clear empties the screen and the log file, if there is one. The lines that "
+"come later appear again."
 msgstr ""
 
 msgid "Clear the log?"
-msgstr ""
+msgstr "گزارش پاک شود؟"
 
 msgid "Client ECM"
-msgstr ""
+msgstr "Client ECM"
 
 msgid "Client traffic"
-msgstr ""
+msgstr "ترافیک کلاینت‌ها"
 
 msgid "Close"
 msgstr ""
 
 msgid "Close without saving the changes?"
-msgstr ""
+msgstr "بدون ذخیره تغییرات بسته شود؟"
 
 msgid "Comments and options that the plugin does not know stay in the file."
 msgstr ""
 
 msgid "Connected"
-msgstr ""
+msgstr "متصل"
 
 msgid "Connected clients"
-msgstr ""
+msgstr "کلاینت‌های متصل"
 
 msgid "Connected, idle"
-msgstr ""
+msgstr "متصل، بیکار"
 
 msgid "Connection"
-msgstr ""
+msgstr "اتصال"
 
 msgid "Connection OK: OSCam %s"
-msgstr ""
+msgstr "اتصال درست است: OSCam %s"
 
-msgid "Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB stick."
+msgid ""
+"Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB "
+"stick."
 msgstr ""
 
 msgid "Copy them into the reader %s?"
-msgstr ""
+msgstr "در ریدر %s کپی شوند؟"
 
 msgid "Credits"
 msgstr ""
 
 msgid "Debug level"
-msgstr ""
+msgstr "سطح اشکال‌زدایی"
 
-msgid "Debug: leave it at 0. Raise it only to look for a problem, then put it back to 0."
+msgid ""
+"Debug: leave it at 0. Raise it only to look for a problem, then put it back "
+"to 0."
 msgstr ""
 
 msgid "Default"
-msgstr ""
+msgstr "پیش‌فرض"
 
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 msgid "Delete %s"
-msgstr ""
+msgstr "حذف %s"
 
 msgid "Delete line"
-msgstr ""
+msgstr "حذف خط"
 
 msgid "Delete reader"
-msgstr ""
+msgstr "حذف ریدر"
 
 msgid "Delete the group %s?"
-msgstr ""
+msgstr "گروه %s حذف شود؟"
 
 msgid "Delete the reader %s?"
-msgstr ""
+msgstr "ریدر %s حذف شود؟"
 
 msgid "Delete the template %s?"
-msgstr ""
+msgstr "الگوی %s حذف شود؟"
 
 msgid "Delete the user %s?"
-msgstr ""
+msgstr "کاربر %s حذف شود؟"
 
 msgid "Delete this server?"
-msgstr ""
+msgstr "این سرور حذف شود؟"
 
 msgid "Description"
-msgstr ""
+msgstr "توضیح"
 
 msgid "Detailed error messages"
-msgstr ""
+msgstr "پیام‌های خطای کامل"
 
 msgid "Disable"
-msgstr ""
+msgstr "غیرفعال کردن"
 
 msgid "Disable the reader %s?"
-msgstr ""
+msgstr "ریدر %s غیرفعال شود؟"
 
 msgid ""
 "Disable the user %s?\n"
 "It will be disconnected."
 msgstr ""
+"کاربر %s غیرفعال شود؟\n"
+"اتصال او قطع می‌شود."
 
 msgid "Disabled"
-msgstr ""
+msgstr "غیرفعال"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "قطع اتصال"
 
 msgid ""
 "Disconnect %s?\n"
 "The client may connect again by itself."
 msgstr ""
+"اتصال %s قطع شود؟\n"
+"ممکن است کلاینت خودش دوباره متصل شود."
 
 msgid "Distance from the edge"
-msgstr ""
+msgstr "فاصله از لبه"
 
 msgid "ECM filtered (header / length)"
-msgstr ""
+msgstr "ECM فیلترشده (سرآیند / طول)"
 
 msgid "ECM found"
-msgstr ""
+msgstr "ECM پیداشده"
 
 msgid "ECM not found"
-msgstr ""
+msgstr "ECM پیدانشده"
 
 msgid "ECM time"
-msgstr ""
+msgstr "زمان ECM"
 
 msgid "ECMs per minute"
-msgstr ""
+msgstr "ECM در دقیقه"
 
 msgid "Edit"
-msgstr ""
+msgstr "ویرایش"
 
 msgid "Empty reader"
-msgstr ""
+msgstr "ریدر خالی"
 
 msgid "Enable"
-msgstr ""
+msgstr "فعال کردن"
 
-msgid "Encryption systems the reader answers for. Empty: OSCam reads it from the card."
+msgid ""
+"Encryption systems the reader answers for. Empty: OSCam reads it from the "
+"card."
 msgstr ""
 
 msgid "Enter a name first"
-msgstr ""
+msgstr "ابتدا یک نام وارد کنید"
 
 msgid "Entitlements"
-msgstr ""
+msgstr "اشتراک‌ها"
 
 msgid "Errors"
-msgstr ""
+msgstr "خطاها"
 
-msgid "Every section of oscam.conf has its own form. HELP explains the selected option."
+msgid ""
+"Every section of oscam.conf has its own form. HELP explains the selected "
+"option."
 msgstr ""
 
 msgid "Everything"
-msgstr ""
+msgstr "همه"
 
 msgid "Example:"
 msgstr ""
 
 msgid "Expired"
-msgstr ""
+msgstr "منقضی"
 
 msgid "File in which the log is written. Empty: no file."
 msgstr ""
 
 msgid "Files"
-msgstr ""
+msgstr "فایل‌ها"
 
 msgid "Files and backups"
 msgstr ""
 
-msgid "Files shows them line by line. OK changes the line, red deletes it, green adds one, yellow loads a whole file, blue saves."
+msgid ""
+"Files shows them line by line. OK changes the line, red deletes it, green "
+"adds one, yellow loads a whole file, blue saves."
 msgstr ""
 
 msgid "Find"
-msgstr ""
+msgstr "جستجو"
 
 msgid "Find next \"%s\""
-msgstr ""
+msgstr "جستجوی \"%s\" بعدی"
 
 msgid "First steps"
 msgstr ""
 
 msgid "Folders of the receiver"
-msgstr ""
+msgstr "پوشه‌های گیرنده"
 
-msgid "For this receiver the user must be the same written in the DVB-API section, option user."
+msgid ""
+"For this receiver the user must be the same written in the DVB-API section, "
+"option user."
 msgstr ""
 
 msgid "Free memory"
-msgstr ""
+msgstr "حافظه آزاد"
 
 msgid "Free software, GNU GPL license. No warranty."
 msgstr ""
 
-msgid "From a reader, MENU, Save as template: makes one from a reader that works, without keys and passwords."
+msgid ""
+"From a reader, MENU, Save as template: makes one from a reader that works, "
+"without keys and passwords."
 msgstr ""
 
 msgid "From a template"
-msgstr ""
+msgstr "از الگو"
 
 msgid "From cache"
-msgstr ""
+msgstr "از حافظه نهان"
 
 msgid "From the OSCam manual:"
 msgstr ""
 
 msgid "From the next boot only one OSCam starts"
-msgstr ""
+msgstr "از بوت بعدی فقط یک OSCam شروع می‌شود"
 
 msgid "Full screen"
-msgstr ""
+msgstr "تمام صفحه"
 
 msgid "GitHub cannot be reached."
+msgstr "دسترسی به GitHub ممکن نیست."
+
+msgid ""
+"Green bar and Card OK: the card works. Needs init: the card is not read. "
+"Check that it is the right way round, then device, detect and mhz."
 msgstr ""
 
-msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
-msgstr ""
-
-msgid "Green: answered. Red: not found or timeout. OK shows the whole line, MENU filters by text."
+msgid ""
+"Green: answered. Red: not found or timeout. OK shows the whole line, MENU "
+"filters by text."
 msgstr ""
 
 msgid "Guide"
-msgstr ""
+msgstr "راهنما"
 
 msgid "HELP explains the screen. In a form it explains the selected option."
 msgstr ""
@@ -455,16 +500,18 @@ msgid "HELP opens the right page from every screen"
 msgstr ""
 
 msgid "Hide names and addresses"
-msgstr ""
+msgstr "پنهان کردن نام‌ها و نشانی‌ها"
 
 msgid "Highest number of connections of this user."
 msgstr ""
 
-msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
+msgid ""
+"How OSCam learns the channel from the receiver. 0 is right for almost all "
+"images."
 msgstr ""
 
 msgid "How is OSCam started?"
-msgstr ""
+msgstr "OSCam چگونه شروع می‌شود؟"
 
 msgid "How long OSCam looks for an answer, in milliseconds."
 msgstr ""
@@ -473,154 +520,175 @@ msgid "How the updates of the card are written. Common value: 1,3,2,0."
 msgstr ""
 
 msgid "Idle"
-msgstr ""
+msgstr "بیکار"
 
 msgid "Idle for"
-msgstr ""
+msgstr "بیکار به مدت"
 
 msgid "If a channel does not open"
 msgstr ""
 
-msgid "If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."
+msgid ""
+"If you read \"offline\": check that OSCam is running and that [webif] in "
+"oscam.conf has httpport and 127.0.0.1 in httpallowed."
 msgstr ""
 
 msgid "Ignored"
-msgstr ""
+msgstr "نادیده گرفته شد"
 
 msgid "Import"
-msgstr ""
+msgstr "درون‌ریزی"
 
 msgid "Import keys from a file"
-msgstr ""
+msgstr "درون‌ریزی کلیدها از فایل"
 
 msgid "Imported: %s"
-msgstr ""
+msgstr "درون‌ریزی شد: %s"
 
-msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
+msgid ""
+"In a form: left and right change a value, OK opens the keyboard or the list "
+"of values, green saves, red cancels, blue puts the default value back."
 msgstr ""
 
 msgid "Installing the update..."
-msgstr ""
+msgstr "در حال نصب به‌روزرسانی..."
 
 msgid "Internal card slot 1"
-msgstr ""
+msgstr "شکاف کارت داخلی 1"
 
 msgid "Internal card slot 2"
+msgstr "شکاف کارت داخلی 2"
+
+msgid ""
+"Internal slots: protocol internal, device /dev/sci0 for the first and "
+"/dev/sci1 for the second."
 msgstr ""
 
-msgid "Internal slots: protocol internal, device /dev/sci0 for the first and /dev/sci1 for the second."
+msgid ""
+"It may contain [reader], [account] or the sections of oscam.conf. An empty "
+"value changes nothing."
 msgstr ""
 
-msgid "It may contain [reader], [account] or the sections of oscam.conf. An empty value changes nothing."
+msgid ""
+"Key for some cards: 128 or 240 digits. Use Import keys from a file in the "
+"menu of the reader."
 msgstr ""
 
-msgid "Key for some cards: 128 or 240 digits. Use Import keys from a file in the menu of the reader."
-msgstr ""
-
-msgid "Key that ties the card to its receiver. Use Import keys from a file in the menu of the reader."
+msgid ""
+"Key that ties the card to its receiver. Use Import keys from a file in the "
+"menu of the reader."
 msgstr ""
 
 msgid "Keys and pairing"
-msgstr ""
+msgstr "کلیدها و جفت‌سازی"
 
 msgid "Last %d ECMs"
-msgstr ""
+msgstr "%d ECM آخر"
 
 msgid "Last ECM time"
-msgstr ""
+msgstr "زمان آخرین ECM"
 
 msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
 msgstr ""
 
 msgid "Leave both"
-msgstr ""
+msgstr "هر دو بمانند"
 
-msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
+msgid ""
+"Lets the card be updated through this user. 1: automatic. Or the label of "
+"one reader."
 msgstr ""
 
 msgid "Level %d, OK switches on or off"
-msgstr ""
+msgstr "سطح %d، دکمه OK روشن یا خاموش می‌کند"
 
 msgid "Limits"
-msgstr ""
+msgstr "محدودیت‌ها"
 
-msgid "Limits the same user connected more than once. 0: no limit. 1: one connection only."
+msgid ""
+"Limits the same user connected more than once. 0: no limit. 1: one "
+"connection only."
 msgstr ""
 
 msgid "Line %d"
-msgstr ""
+msgstr "خط %d"
 
 msgid "Lines kept in memory for the live log. 0: the live log stays empty."
 msgstr ""
 
 msgid "List emptied"
-msgstr ""
+msgstr "فهرست خالی شد"
 
 msgid "Live log"
-msgstr ""
+msgstr "گزارش زنده"
 
 msgid "Load 1 / 5 / 15 min"
-msgstr ""
+msgstr "بار 1 / 5 / 15 دقیقه"
 
 msgid "Loadbalancer weight"
-msgstr ""
+msgstr "وزن loadbalancer"
 
 msgid "Loaded. Press blue to save it."
-msgstr ""
+msgstr "بارگذاری شد. برای ذخیره آبی را بزنید."
 
 msgid "Log"
-msgstr ""
+msgstr "گزارش"
 
 msgid "Log cleared"
-msgstr ""
+msgstr "گزارش پاک شد"
 
-msgid "Long keys do not have to be typed. Write them in a text file, for example:"
+msgid ""
+"Long keys do not have to be typed. Write them in a text file, for example:"
 msgstr ""
 
 msgid "Look for updates"
-msgstr ""
+msgstr "جستجوی به‌روزرسانی"
 
 msgid "Look for updates when it opens"
-msgstr ""
+msgstr "جستجوی به‌روزرسانی هنگام باز شدن"
 
 msgid "Looking for updates..."
-msgstr ""
+msgstr "جستجوی به‌روزرسانی..."
 
 msgid "MENU: edit, template, import keys..."
-msgstr ""
+msgstr "MENU: ویرایش، الگو، درون‌ریزی کلیدها..."
 
 msgid "MENU: other commands"
-msgstr ""
+msgstr "MENU: فرمان‌های دیگر"
 
 msgid "MENU: settings, about   HELP: guide"
-msgstr ""
+msgstr "MENU: تنظیمات، درباره   HELP: راهنما"
 
 msgid "Main settings"
-msgstr ""
+msgstr "تنظیمات اصلی"
 
 msgid "Manages OSCam from the TV"
 msgstr ""
 
-msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
+msgid ""
+"Minimum for this receiver: section DVB-API with enabled = yes, boxtype and "
+"user. The template This receiver (DVB-API) fills them in."
 msgstr ""
 
-msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
+msgid ""
+"More than one OSCam on this receiver: the plugin follows the one that "
+"answers. Servers shows them all."
 msgstr ""
 
 msgid "Mouse USB reader"
-msgstr ""
+msgstr "ریدر USB نوع Mouse"
 
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 msgid "Name of the group"
-msgstr ""
+msgstr "نام گروه"
 
 msgid "Name of the reader. It must be unique."
 msgstr ""
 
 msgid "Name of the template"
-msgstr ""
+msgstr "نام الگو"
 
 msgid "Name of the user in oscam.user that this receiver uses."
 msgstr ""
@@ -629,90 +697,95 @@ msgid "Name of the user. It must be unique."
 msgstr ""
 
 msgid "Names and addresses are hidden, not in the forms to edit"
-msgstr ""
+msgstr "نام‌ها و نشانی‌ها پنهان هستند، به جز فرم‌های ویرایش"
 
 msgid "Names and addresses are shown"
-msgstr ""
+msgstr "نام‌ها و نشانی‌ها نمایش داده می‌شوند"
 
 msgid "Needs init"
-msgstr ""
+msgstr "نیاز به init"
 
 msgid "Network"
-msgstr ""
+msgstr "شبکه"
 
 msgid "New"
-msgstr ""
+msgstr "جدید"
 
 msgid "New line"
-msgstr ""
+msgstr "خط جدید"
 
 msgid "New reader"
-msgstr ""
+msgstr "ریدر جدید"
 
-msgid "New reader: Readers and cards, blue key, From a template. The template already has protocol, device and speed: usually it is enough to save."
+msgid ""
+"New reader: Readers and cards, blue key, From a template. The template "
+"already has protocol, device and speed: usually it is enough to save."
 msgstr ""
 
 msgid "New user"
-msgstr ""
+msgstr "کاربر جدید"
 
-msgid "New user: Users, blue key. Enter User and Password, then a Group: the user sees only the readers that have at least one group in common."
+msgid ""
+"New user: Users, blue key. Enter User and Password, then a Group: the user "
+"sees only the readers that have at least one group in common."
 msgstr ""
 
 msgid "Next part"
-msgstr ""
+msgstr "بخش بعدی"
 
 msgid "No ECM yet"
-msgstr ""
+msgstr "هنوز ECM نیست"
 
 msgid "No address is blocked"
-msgstr ""
+msgstr "هیچ نشانی مسدود نیست"
 
 msgid "No client is connected"
-msgstr ""
+msgstr "هیچ کلاینتی متصل نیست"
 
 msgid "No debug"
-msgstr ""
+msgstr "بدون اشکال‌زدایی"
 
 msgid "No entitlement on this card"
-msgstr ""
+msgstr "هیچ اشتراکی روی این کارت نیست"
 
 msgid "No key found in this file"
-msgstr ""
+msgstr "کلیدی در این فایل پیدا نشد"
 
 msgid "No reader has answered yet"
-msgstr ""
+msgstr "هنوز هیچ ریدری پاسخ نداده است"
 
 msgid "No service group"
-msgstr ""
+msgstr "بدون گروه سرویس"
 
 msgid "No statistics: the loadbalancer must be active"
-msgstr ""
+msgstr "آماری نیست: loadbalancer باید فعال باشد"
 
 msgid "No template"
-msgstr ""
+msgstr "بدون الگو"
 
 msgid "No user and no password"
-msgstr ""
+msgstr "بدون کاربر و بدون گذرواژه"
 
 msgid "Normal speed of the card. Almost always 357."
 msgstr ""
 
 msgid "Not found"
-msgstr ""
+msgstr "پیدا نشد"
 
 msgid "Not loaded"
-msgstr ""
+msgstr "بارگذاری نشده"
 
 msgid "Not updated: version %s stays."
-msgstr ""
+msgstr "به‌روزرسانی نشد: نسخه %s می‌ماند."
 
 msgid "Nothing"
-msgstr ""
+msgstr "هیچ‌کدام"
 
 msgid "Nothing to save"
-msgstr ""
+msgstr "چیزی برای ذخیره نیست"
 
-msgid "Numbers from 1 to 64. The user can use the readers with the same group."
+msgid ""
+"Numbers from 1 to 64. The user can use the readers with the same group."
 msgstr ""
 
 msgid "Numbers from 1 to 64. Users with the same group can use this reader."
@@ -722,37 +795,37 @@ msgid "OK opens the details. MENU shows the other commands of the screen."
 msgstr ""
 
 msgid "OK selects the server in use"
-msgstr ""
+msgstr "دکمه OK سرور مورد استفاده را انتخاب می‌کند"
 
 msgid "OK: edit   left / right: change   HELP: explanation"
-msgstr ""
+msgstr "OK: ویرایش   چپ / راست: تغییر   HELP: توضیح"
 
 msgid "OK: edit line   MENU: find, backups"
-msgstr ""
+msgstr "OK: ویرایش خط   MENU: جستجو، پشتیبان‌ها"
 
 msgid "OK: whole line   MENU: filter   HELP"
-msgstr ""
+msgstr "OK: کل خط   MENU: فیلتر   HELP"
 
 msgid "OSCam configuration"
-msgstr ""
+msgstr "پیکربندی OSCam"
 
 msgid "OSCam does not answer"
-msgstr ""
+msgstr "OSCam پاسخ نمی‌دهد"
 
 msgid "OSCam does not answer: red starts it"
-msgstr ""
+msgstr "OSCam پاسخ نمی‌دهد: قرمز آن را شروع می‌کند"
 
 msgid "OSCam does not disconnect the dvbapi client"
-msgstr ""
+msgstr "OSCam اتصال کلاینت dvbapi را قطع نمی‌کند"
 
 msgid "OSCam folder"
-msgstr ""
+msgstr "پوشه OSCam"
 
 msgid "OSCam folder (automatic)"
-msgstr ""
+msgstr "پوشه OSCam (خودکار)"
 
 msgid "OSCam folder (chosen by you)"
-msgstr ""
+msgstr "پوشه OSCam (انتخاب شما)"
 
 msgid ""
 "OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
@@ -761,14 +834,21 @@ msgid ""
 "\n"
 "Start it again?"
 msgstr ""
+"OSCam از قبل در حال اجرا است، اما بدون رابط وب. این زمانی رخ می‌دهد که درگاه هنگام شروع اشغال بوده، مثلا توسط OSCam دیگر.\n"
+"\n"
+"%s\n"
+"\n"
+"دوباره راه‌اندازی شود؟"
 
 msgid ""
 "OSCam is read only and refuses every change.\n"
 "On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
 msgstr ""
+"OSCam فقط خواندنی است و هر تغییری را رد می‌کند.\n"
+"در آن گیرنده httpreadonly = 0 را در بخش [webif] فایل oscam.conf بگذارید و OSCam را دوباره راه‌اندازی کنید."
 
 msgid "OSCam is read only: MENU, Allow changes"
-msgstr ""
+msgstr "OSCam فقط خواندنی است: MENU، اجازه تغییرات"
 
 msgid ""
 "OSCam is read only: httpreadonly = 1 in\n"
@@ -776,12 +856,16 @@ msgid ""
 "\n"
 "Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
 msgstr ""
+"OSCam فقط خواندنی است: httpreadonly = 1 در\n"
+"%s\n"
+"\n"
+"تغییرات مجاز شوند؟ افزونه 0 می‌نویسد و OSCam را دوباره راه‌اندازی می‌کند. ممکن است کانال چند ثانیه متوقف شود."
 
 msgid "OSCam is restarting"
-msgstr ""
+msgstr "OSCam در حال راه‌اندازی دوباره است"
 
 msgid "OSCam is running"
-msgstr ""
+msgstr "OSCam در حال اجرا است"
 
 msgid ""
 "OSCam is running read only, but this is not written in\n"
@@ -789,194 +873,219 @@ msgid ""
 "\n"
 "Restart OSCam, so it reads the file again?"
 msgstr ""
+"OSCam فقط خواندنی کار می‌کند، اما این در فایل زیر نوشته نشده\n"
+"%s\n"
+"\n"
+"OSCam دوباره راه‌اندازی شود تا فایل را دوباره بخواند؟"
 
 msgid "OSCam is running without web interface: red starts it again"
-msgstr ""
+msgstr "OSCam بدون رابط وب اجرا می‌شود: قرمز دوباره راه‌اندازی می‌کند"
 
 msgid "OSCam is shutting down"
-msgstr ""
+msgstr "OSCam در حال خاموش شدن است"
 
 msgid "OSCam is starting..."
-msgstr ""
+msgstr "OSCam در حال شروع است..."
 
 msgid ""
 "OSCam is still read only: it does not use the file\n"
 "%s"
 msgstr ""
+"OSCam هنوز فقط خواندنی است: از این فایل استفاده نمی‌کند\n"
+"%s"
 
 msgid "OSCam memory"
+msgstr "حافظه OSCam"
+
+msgid ""
+"OSCam on another receiver: menu Servers, green key, enter address, port, "
+"user and password of its web interface, then OK to use it."
 msgstr ""
 
-msgid "OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."
-msgstr ""
-
-msgid "OSCam reads oscam.conf only when it starts: after saving, the plugin asks if it has to restart it."
+msgid ""
+"OSCam reads oscam.conf only when it starts: after saving, the plugin asks if"
+" it has to restart it."
 msgstr ""
 
 msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam این نشانی را رد می‌کند: httpallowed را بررسی کنید"
+
+msgid ""
+"OSCam rewrites oscam.server and oscam.user when readers or users are "
+"switched on or off: options it does not know are lost."
 msgstr ""
 
-msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
+msgid ""
+"OSCam stopped: the red key of the main menu starts it, in the same way as "
+"the last time. If the plugin never saw it running, it shows the scripts and "
+"programs it finds and you choose."
 msgstr ""
 
-msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
 msgstr ""
-
-msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
-msgstr ""
+"OSCam شروع شد، اما رابط وب آن پاسخ نمی‌دهد. httpport را در oscam.conf بررسی "
+"کنید."
 
 msgid "OSCam, and the manual shown by the HELP key"
 msgstr ""
 
 msgid "OSCam: %s"
-msgstr ""
+msgstr "OSCam: %s"
 
 msgid "Off"
-msgstr ""
+msgstr "خاموش"
 
 msgid "Online for"
-msgstr ""
+msgstr "آنلاین به مدت"
 
 msgid "Only one active reader for each slot."
 msgstr ""
 
-msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
+msgid ""
+"Open the reader, MENU, Import keys from a file. The length is checked before"
+" saving: OSCam drops without a message the keys of the wrong length."
 msgstr ""
 
 msgid "OscamManager %s is available, you have %s."
-msgstr ""
+msgstr "OscamManager %s در دسترس است، نسخه شما %s است."
 
 msgid "OscamManager %s is installed. Restart the GUI now?"
-msgstr ""
+msgstr "OscamManager %s نصب شد. رابط کاربری اکنون دوباره راه‌اندازی شود؟"
 
 msgid "OscamManager %s is the latest version."
-msgstr ""
+msgstr "OscamManager %s آخرین نسخه است."
 
 msgid "OscamStatus, from which the server list format comes"
 msgstr ""
 
 msgid "Own card in slot 1. Keys are not included"
-msgstr ""
+msgstr "کارت خودتان در شکاف 1. کلیدها گنجانده نشده‌اند"
 
 msgid "Password (httppwd)"
-msgstr ""
+msgstr "گذرواژه (httppwd)"
 
 msgid "Password of the user."
 msgstr ""
 
 msgid "Password of the web interface"
-msgstr ""
+msgstr "گذرواژه رابط وب"
 
 msgid "Password of the web interface."
 msgstr ""
 
 msgid "Pause"
-msgstr ""
+msgstr "مکث"
 
 msgid "Paused"
-msgstr ""
+msgstr "متوقف موقت"
 
 msgid "Phoenix / mouse reader on a USB serial adapter"
-msgstr ""
+msgstr "ریدر Phoenix / mouse روی مبدل USB سریال"
 
-msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
+msgid ""
+"Pictures for a forum: MENU, Hide names and addresses. The forms to edit "
+"still show the real data."
 msgstr ""
 
 msgid "Plugin settings"
-msgstr ""
+msgstr "تنظیمات افزونه"
 
 msgid "Port"
-msgstr ""
+msgstr "درگاه"
 
-msgid "Port of the web interface. With + in front it uses SSL. If you change it, change it in the server profile too."
+msgid ""
+"Port of the web interface. With + in front it uses SSL. If you change it, "
+"change it in the server profile too."
 msgstr ""
 
 msgid "Previous part"
-msgstr ""
+msgstr "بخش قبلی"
 
 msgid "Processes"
-msgstr ""
+msgstr "پردازه‌ها"
 
 msgid "Protocol"
-msgstr ""
+msgstr "پروتکل"
 
 msgid "Provider"
-msgstr ""
+msgstr "ارائه‌دهنده"
 
 msgid "Providers the reader answers for, written as CAID:provider."
 msgstr ""
 
 msgid "Put your own .template files in the folder above"
-msgstr ""
+msgstr "فایل‌های .template خود را در پوشه بالا بگذارید"
 
 msgid "Read again"
-msgstr ""
+msgstr "خواندن دوباره"
 
 msgid "Read only   MENU: find"
-msgstr ""
+msgstr "فقط خواندنی   MENU: جستجو"
 
 msgid "Read the card again"
-msgstr ""
+msgstr "خواندن دوباره کارت"
 
 msgid "Reader"
-msgstr ""
+msgstr "ریدر"
 
 msgid "Reader device, I/O layer"
-msgstr ""
+msgstr "دستگاه ریدر، لایه I/O"
 
 msgid "Reader device, IFD layer"
-msgstr ""
+msgstr "دستگاه ریدر، لایه IFD"
 
 msgid "Reader statistics"
-msgstr ""
+msgstr "آمار ریدرها"
 
 msgid "Reader traffic"
-msgstr ""
+msgstr "ترافیک ریدرها"
 
 msgid "Readers"
-msgstr ""
+msgstr "ریدرها"
 
 msgid "Readers and cards"
-msgstr ""
+msgstr "ریدرها و کارت‌ها"
 
 msgid "Readers reloaded"
-msgstr ""
+msgstr "ریدرها دوباره بارگذاری شدند"
 
 msgid "Reading %s..."
-msgstr ""
+msgstr "خواندن %s..."
 
 msgid "Reading the card again"
-msgstr ""
+msgstr "کارت دوباره خوانده می‌شود"
 
 msgid "Reading..."
-msgstr ""
+msgstr "در حال خواندن..."
 
 msgid "Reads oscam.server again"
-msgstr ""
+msgstr "oscam.server را دوباره می‌خواند"
 
 msgid "Reads oscam.user again"
-msgstr ""
+msgstr "oscam.user را دوباره می‌خواند"
 
 msgid "Red disables the user without deleting it. MENU deletes it."
 msgstr ""
 
 msgid "Refresh"
-msgstr ""
+msgstr "تازه‌سازی"
 
 msgid "Refresh every 2 s"
-msgstr ""
+msgstr "تازه‌سازی هر 2 ثانیه"
 
 msgid "Reload readers"
-msgstr ""
+msgstr "بارگذاری دوباره ریدرها"
 
 msgid "Reload readers (oscam.server)"
-msgstr ""
+msgstr "بارگذاری دوباره ریدرها (oscam.server)"
 
 msgid "Reload users"
-msgstr ""
+msgstr "بارگذاری دوباره کاربران"
 
 msgid "Reload users (oscam.user)"
-msgstr ""
+msgstr "بارگذاری دوباره کاربران (oscam.user)"
 
 msgid "Remote control"
 msgstr ""
@@ -985,96 +1094,104 @@ msgid ""
 "Replace the content of %s with\n"
 "%s?"
 msgstr ""
+"محتوای %s جایگزین شود با\n"
+"%s؟"
 
 msgid "Reset stats"
-msgstr ""
+msgstr "صفر کردن آمار"
 
 msgid "Reset the statistics of %s?"
-msgstr ""
+msgstr "آمار %s صفر شود؟"
 
 msgid "Reset the statistics of all readers"
-msgstr ""
+msgstr "صفر کردن آمار همه ریدرها"
 
 msgid "Reset the statistics of all readers?"
-msgstr ""
+msgstr "آمار همه ریدرها صفر شود؟"
 
 msgid "Reset the statistics of all users"
-msgstr ""
+msgstr "صفر کردن آمار همه کاربران"
 
 msgid "Reset the statistics of all users and readers?"
-msgstr ""
+msgstr "آمار همه کاربران و ریدرها صفر شود؟"
 
 msgid "Reset the statistics of all users?"
-msgstr ""
+msgstr "آمار همه کاربران صفر شود؟"
 
 msgid "Restart"
-msgstr ""
+msgstr "شروع دوباره"
 
 msgid "Restart OSCam"
-msgstr ""
+msgstr "راه‌اندازی دوباره OSCam"
 
 msgid ""
 "Restart OSCam?\n"
 "All clients will be disconnected."
 msgstr ""
+"OSCam دوباره راه‌اندازی شود؟\n"
+"اتصال همه کلاینت‌ها قطع می‌شود."
 
 msgid "Restart and shutdown"
-msgstr ""
+msgstr "شروع دوباره و خاموش کردن"
 
 msgid "Restart the reader %s?"
-msgstr ""
+msgstr "ریدر %s دوباره راه‌اندازی شود؟"
 
 msgid "Restore backup of %s"
-msgstr ""
+msgstr "بازیابی پشتیبان %s"
 
 msgid "Resume"
-msgstr ""
+msgstr "ادامه"
 
 msgid "Save"
-msgstr ""
+msgstr "ذخیره"
 
 msgid ""
 "Save %s?\n"
 "The previous version is kept as a backup."
 msgstr ""
+"%s ذخیره شود؟\n"
+"نسخه قبلی به عنوان پشتیبان می‌ماند."
 
 msgid "Save as template (without keys)"
-msgstr ""
+msgstr "ذخیره به عنوان الگو (بدون کلید)"
 
 msgid "Saved"
-msgstr ""
+msgstr "ذخیره شد"
 
 msgid ""
 "Saved. The changes become active when OSCam restarts.\n"
 "Restart it now?"
 msgstr ""
+"ذخیره شد. تغییرات پس از راه‌اندازی دوباره OSCam فعال می‌شوند.\n"
+"اکنون دوباره راه‌اندازی شود؟"
 
 msgid "Saving..."
-msgstr ""
+msgstr "در حال ذخیره..."
 
 msgid "Seconds between ECMs"
-msgstr ""
+msgstr "ثانیه بین ECMها"
 
 msgid "Section"
-msgstr ""
+msgstr "بخش"
 
 msgid "Serial USB reader, change the device if needed"
-msgstr ""
+msgstr "ریدر USB سریال، در صورت نیاز دستگاه را تغییر دهید"
 
 msgid "Server"
-msgstr ""
+msgstr "سرور"
 
 msgid "Server profile"
-msgstr ""
+msgstr "نمایه سرور"
 
 msgid "Servers"
-msgstr ""
+msgstr "سرورها"
 
 msgid "Service group"
-msgstr ""
+msgstr "گروه سرویس"
 
 msgid "Service groups"
-msgstr ""
+msgstr "گروه‌های سرویس"
 
 msgid "Service groups allowed on this reader. With ! in front: forbidden."
 msgstr ""
@@ -1083,35 +1200,39 @@ msgid "Service groups allowed to this user. With ! in front: forbidden."
 msgstr ""
 
 msgid "Show expired"
-msgstr ""
+msgstr "نمایش منقضی‌ها"
 
 msgid "Show in the extensions menu"
-msgstr ""
+msgstr "نمایش در منوی افزونه‌ها"
 
 msgid "Show names and addresses"
-msgstr ""
+msgstr "نمایش نام‌ها و نشانی‌ها"
 
 msgid "Show only the lines with"
-msgstr ""
+msgstr "فقط نمایش خط‌های دارای"
 
 msgid "Show picons"
-msgstr ""
+msgstr "نمایش آرم‌ها"
 
 msgid "Shut down OSCam"
-msgstr ""
+msgstr "خاموش کردن OSCam"
 
 msgid ""
 "Shut down OSCam?\n"
 "All clients will be disconnected."
 msgstr ""
+"OSCam خاموش شود؟\n"
+"اتصال همه کلاینت‌ها قطع می‌شود."
 
 msgid ""
 "Shut down OSCam?\n"
 "All clients will be disconnected. To start it again use the softcam manager of the receiver."
 msgstr ""
+"OSCam خاموش شود؟\n"
+"اتصال همه کلاینت‌ها قطع می‌شود. برای شروع دوباره از مدیر softcam گیرنده استفاده کنید."
 
 msgid "Side of the panel"
-msgstr ""
+msgstr "سمت پنل"
 
 msgid "Signal that tells if the card is inserted. For internal slots: cd."
 msgstr ""
@@ -1120,108 +1241,128 @@ msgid "Size in KB at which the log file starts again."
 msgstr ""
 
 msgid "Skipped"
-msgstr ""
+msgstr "رد شد"
 
 msgid "Smaller"
-msgstr ""
+msgstr "کوچک‌تر"
 
 msgid "Smargo USB reader"
-msgstr ""
+msgstr "ریدر USB نوع Smargo"
 
 msgid "Softcam manager of the image: %s"
-msgstr ""
+msgstr "مدیر softcam ایمیج: %s"
 
-msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
+msgid ""
+"Speed of the reader. 357 is the normal value. Too high: the card answers "
+"badly."
 msgstr ""
 
 msgid "Start"
-msgstr ""
+msgstr "شروع"
 
 msgid "Start it again from the main menu, red key"
-msgstr ""
+msgstr "آن را دوباره از منوی اصلی با دکمه قرمز شروع کنید"
 
 msgid ""
 "Start the OSCam of\n"
 "%s?"
 msgstr ""
+"این OSCam شروع شود\n"
+"%s؟"
 
 msgid "Started"
-msgstr ""
+msgstr "شروع شد"
 
 msgid "Statistics by channel"
-msgstr ""
+msgstr "آمار بر اساس کانال"
 
 msgid "Statistics reset"
-msgstr ""
+msgstr "آمار صفر شد"
 
 msgid "Status"
-msgstr ""
+msgstr "وضعیت"
 
 msgid "Status and control of OSCam"
-msgstr ""
+msgstr "وضعیت و کنترل OSCam"
 
 msgid "System and statistics"
-msgstr ""
+msgstr "سیستم و آمار"
 
 msgid "Template applied"
-msgstr ""
+msgstr "الگو اعمال شد"
 
 msgid "Template saved"
-msgstr ""
+msgstr "الگو ذخیره شد"
 
 msgid "Templates"
-msgstr ""
+msgstr "الگوها"
 
 msgid "Test"
-msgstr ""
+msgstr "آزمایش"
 
 msgid "The OSCam manual says nothing about this option."
 msgstr ""
 
 msgid "The card does not list single packages"
-msgstr ""
+msgstr "کارت بسته‌ها را تک‌تک فهرست نمی‌کند"
 
-msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
 msgstr ""
+"گواهی GitHub قابل بررسی نیست. تاریخ گیرنده را بررسی کنید یا ca-certificates "
+"را نصب کنید."
 
 msgid "The client is no longer connected"
-msgstr ""
+msgstr "کلاینت دیگر متصل نیست"
 
-msgid "The colour keys act on the selected row. What they do is written at the bottom."
+msgid ""
+"The colour keys act on the selected row. What they do is written at the "
+"bottom."
 msgstr ""
 
 msgid "The downloaded package is not complete. Try again later."
-msgstr ""
+msgstr "بسته دانلودشده کامل نیست. بعدا دوباره امتحان کنید."
 
 msgid "The entry is no longer there: open the list again"
-msgstr ""
+msgstr "این مورد دیگر نیست: فهرست را دوباره باز کنید"
 
 msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
-msgstr ""
+msgstr "فایل %d رقم شانزده‌شانزدهی دارد: OSCam کلیدی با این طول ندارد."
 
-msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
+msgid ""
+"The files are always the ones OSCam is using: there is nothing to import. "
+"Their folder is written under OSCam configuration and Files. If the plugin "
+"does not find it, set it with MENU, Plugin settings."
 msgstr ""
 
 msgid "The files cannot be written. Look at the free space."
-msgstr ""
+msgstr "فایل‌ها قابل نوشتن نیستند. فضای آزاد را بررسی کنید."
 
 msgid "The name %s is already in use"
-msgstr ""
+msgstr "نام %s قبلا استفاده شده است"
 
 msgid "The plugin contains no keys."
 msgstr ""
 
-msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
 msgstr ""
+"افزونه نمی‌داند این OSCam چگونه شروع می‌شود. یک بار آن را از مدیر softcam "
+"گیرنده شروع کنید: سپس افزونه هم می‌تواند."
 
-msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
+msgid ""
+"The plugin talks to OSCam through its web interface. On this receiver the "
+"address, the port and the password are read from oscam.conf: there is "
+"nothing to set."
 msgstr ""
 
 msgid "The server in use cannot be deleted"
-msgstr ""
+msgstr "سرور در حال استفاده را نمی‌توان حذف کرد"
 
 msgid "The web interface answered with error %s"
-msgstr ""
+msgstr "رابط وب با خطای %s پاسخ داد"
 
 msgid ""
 "The web interface is off: httpport is missing in\n"
@@ -1229,231 +1370,258 @@ msgid ""
 "\n"
 "Set port 8888 and start OSCam again?"
 msgstr ""
+"رابط وب خاموش است: httpport وجود ندارد در\n"
+"%s/oscam.conf\n"
+"\n"
+"درگاه 8888 تنظیم و OSCam دوباره راه‌اندازی شود؟"
 
 msgid "The web interface is read only (httpreadonly)"
-msgstr ""
+msgstr "رابط وب فقط خواندنی است (httpreadonly)"
 
-msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
 msgstr ""
+"رابط وب بسته می‌ماند: در oscam.conf فقط یکی از httpuser و httppwd هست. چه "
+"می‌کنید؟"
 
 msgid "There is no oscam.conf in %s"
-msgstr ""
+msgstr "در %s فایل oscam.conf نیست"
 
 msgid "There is no template in this file"
-msgstr ""
+msgstr "در این فایل الگویی نیست"
 
 msgid "This OSCam does not manage the file %s"
-msgstr ""
+msgstr "این OSCam فایل %s را مدیریت نمی‌کند"
 
 msgid ""
 "This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
 "Another OSCam may already use that port: stop one of the two, or give them different httpport values."
 msgstr ""
+"این OSCam در حال اجرا است (PID %d) اما رابط وب آن روی درگاه %d پاسخ نمی‌دهد (گوش می‌دهد به: %s).\n"
+"شاید OSCam دیگری از آن درگاه استفاده می‌کند: یکی را متوقف کنید یا مقدارهای httpport متفاوت بدهید."
 
 msgid ""
 "This OSCam was built without web interface: the plugin needs another version of it.\n"
 "%s"
 msgstr ""
+"این OSCam بدون رابط وب ساخته شده است: افزونه به نسخه دیگری نیاز دارد.\n"
+"%s"
 
 msgid "This folder is empty"
-msgstr ""
+msgstr "این پوشه خالی است"
 
 msgid "This is not a text file that can be read"
-msgstr ""
+msgstr "این یک فایل متنی خوانا نیست"
 
 msgid "This reader is not in oscam.server"
-msgstr ""
+msgstr "این ریدر در oscam.server نیست"
 
 msgid "This receiver"
-msgstr ""
+msgstr "این گیرنده"
 
 msgid "This receiver (DVB-API)"
-msgstr ""
+msgstr "این گیرنده (DVB-API)"
 
 msgid "This receiver (automatic)"
-msgstr ""
+msgstr "این گیرنده (خودکار)"
 
 msgid "This user is not in oscam.user"
-msgstr ""
+msgstr "این کاربر در oscam.user نیست"
 
 msgid "Time on channel"
-msgstr ""
+msgstr "زمان روی کانال"
 
 msgid "Tivusat card"
-msgstr ""
+msgstr "کارت Tivusat"
 
-msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
+msgid ""
+"To change something the web interface must not be read only: httpreadonly = "
+"0. If it is, the plugin offers to change it."
 msgstr ""
 
 msgid "To go back: open the file, MENU, Restore backup, then blue to save."
 msgstr ""
 
 msgid "Two OSCam start at boot"
-msgstr ""
+msgstr "هنگام بوت دو OSCam شروع می‌شوند"
 
 msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
 msgstr ""
+"هنگام بوت دو OSCam شروع می‌شوند و مزاحم هم هستند. کدام را نگه می‌دارید؟"
 
-msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
+msgid ""
+"Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: "
+"USB readers."
 msgstr ""
 
 msgid "Type of receiver. For Enigma2: dreambox."
 msgstr ""
 
 msgid "Unblock"
-msgstr ""
+msgstr "رفع انسداد"
 
 msgid "Unblock all"
-msgstr ""
+msgstr "رفع انسداد همه"
 
 msgid "Unblock all addresses?"
-msgstr ""
+msgstr "همه نشانی‌ها آزاد شوند؟"
 
 msgid "Unknown"
-msgstr ""
+msgstr "ناشناخته"
 
 msgid "Update now?"
-msgstr ""
+msgstr "اکنون به‌روزرسانی شود؟"
 
 msgid "Updates"
-msgstr ""
+msgstr "به‌روزرسانی‌ها"
 
 msgid "Updates of the card while watching. 1: yes."
 msgstr ""
 
-msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
+msgid ""
+"Updates: the plugin looks for them on GitHub once a day and asks before "
+"installing. By hand: MENU, Look for updates."
 msgstr ""
 
 msgid "User"
-msgstr ""
+msgstr "کاربر"
 
 msgid "User (httpuser)"
-msgstr ""
+msgstr "کاربر (httpuser)"
 
 msgid "User of the web interface."
 msgstr ""
 
 msgid "User or password of the web interface not accepted"
-msgstr ""
+msgstr "کاربر یا گذرواژه رابط وب پذیرفته نشد"
 
 msgid "Users"
-msgstr ""
+msgstr "کاربران"
 
 msgid "Users online"
-msgstr ""
+msgstr "کاربران آنلاین"
 
 msgid "Users reloaded"
-msgstr ""
+msgstr "کاربران دوباره بارگذاری شدند"
 
 msgid "Uses the cards of this receiver before the others."
 msgstr ""
 
 msgid "Valid only"
-msgstr ""
+msgstr "فقط معتبر"
 
 msgid "What the user can see with a monitor program. 0: nothing."
 msgstr ""
 
-msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
+msgid ""
+"Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, "
+"/dev/ttyUSB0 for many USB readers."
 msgstr ""
 
 msgid "Whole receiver"
-msgstr ""
+msgstr "کل گیرنده"
 
 msgid "Write a password"
-msgstr ""
+msgstr "نوشتن گذرواژه"
 
 msgid "Written"
-msgstr ""
+msgstr "نوشته شد"
 
 msgid "You cannot start it again from here"
-msgstr ""
+msgstr "از اینجا نمی‌توان دوباره آن را شروع کرد"
 
 msgid "active"
-msgstr ""
+msgstr "فعال"
 
 msgid "clients"
-msgstr ""
+msgstr "کلاینت‌ها"
 
 msgid "dvbapi section and its local user"
-msgstr ""
+msgstr "بخش dvbapi و کاربر محلی آن"
 
 msgid "expired"
-msgstr ""
+msgstr "منقضی"
 
 msgid "expires in %d days"
-msgstr ""
+msgstr "%d روز دیگر منقضی می‌شود"
 
 msgid "in use"
-msgstr ""
+msgstr "در حال استفاده"
 
 msgid "left"
-msgstr ""
+msgstr "چپ"
 
 msgid "left / right: page"
 msgstr ""
 
 msgid "no web interface"
-msgstr ""
+msgstr "بدون رابط وب"
 
 msgid "not set"
-msgstr ""
+msgstr "تنظیم نشده"
 
 msgid "off"
-msgstr ""
+msgstr "خاموش"
 
 msgid "offline"
-msgstr ""
+msgstr "آفلاین"
 
 msgid "on"
-msgstr ""
+msgstr "روشن"
 
 msgid "online"
-msgstr ""
+msgstr "آنلاین"
 
-msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
 msgstr ""
+"oscam.conf آماده است، اما OSCam باید از مدیر softcam گیرنده دوباره "
+"راه‌اندازی شود."
 
 msgid "oscam.conf not found: MENU, Plugin settings"
-msgstr ""
+msgstr "oscam.conf پیدا نشد: MENU، تنظیمات افزونه"
 
 msgid "read only"
-msgstr ""
+msgstr "فقط خواندنی"
 
 msgid "reader"
-msgstr ""
+msgstr "ریدر"
 
 msgid "right"
-msgstr ""
+msgstr "راست"
 
 msgid "running"
-msgstr ""
+msgstr "در حال اجرا"
 
 msgid "services"
-msgstr ""
+msgstr "سرویس‌ها"
 
 msgid "stopped"
-msgstr ""
+msgstr "متوقف"
 
 msgid "the idea, and the picon lookup"
 msgstr ""
 
 msgid "to release"
-msgstr ""
+msgstr "تا آزاد شدن"
 
 msgid "unknown / global / shared / unique"
-msgstr ""
+msgstr "ناشناخته / سراسری / مشترک / یکتا"
 
 msgid "up / down: topic"
 msgstr ""
 
 msgid "user"
-msgstr ""
+msgstr "کاربر"
 
 msgid "valid"
-msgstr ""
+msgstr "معتبر"
 
-msgid "yes: OSCam opens the channels of this receiver. Without it the TV stays dark."
+msgid ""
+"yes: OSCam opens the channels of this receiver. Without it the TV stays "
+"dark."
 msgstr ""
 
 msgid "yes: nothing can be changed, not even with this plugin."
@@ -1469,4 +1637,4 @@ msgid "yes: the user cannot connect."
 msgstr ""
 
 msgid "yours"
-msgstr ""
+msgstr "مال شما"

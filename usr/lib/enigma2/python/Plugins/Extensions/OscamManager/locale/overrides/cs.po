@@ -1,0 +1,1224 @@
+#
+msgid ""
+msgstr ""
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   část %d z %d"
+
+msgid " with \"%s\""
+msgstr " s \"%s\""
+
+msgid "%d blocked addresses"
+msgstr "Blokované adresy: %d"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "Nalezeno bajtů: %d. Který je to klíč?"
+
+msgid "%d connected, %d watching"
+msgstr "připojeno: %d, sleduje: %d"
+
+msgid "%d expired entries not shown"
+msgstr "skryté prošlé položky: %d"
+
+msgid "%d lines"
+msgstr "řádků: %d"
+
+msgid "%d options"
+msgstr "voleb: %d"
+
+msgid "%d ready of %d"
+msgstr "připraveno %d z %d"
+
+msgid "%d users, %d online"
+msgstr "uživatelů: %d, online: %d"
+
+msgid "%s attempts, user %s"
+msgstr "pokusy: %s, uživatel %s"
+
+msgid "%s deleted"
+msgstr "%s smazáno"
+
+msgid "%s disabled"
+msgstr "%s vypnuto"
+
+msgid "%s disconnected"
+msgstr "%s odpojeno"
+
+msgid "%s does not exist yet"
+msgstr "%s zatím neexistuje"
+
+msgid "%s enabled"
+msgstr "%s zapnuto"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s je příliš velký k odeslání: zvyšte httpmaxrequestsize"
+
+msgid "%s restarted"
+msgstr "%s restartováno"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "%s nebyl uložen. Předchozí verze je v zálohách."
+
+msgid "%s, %d entries"
+msgstr "%s, položek: %d"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: bajtů %d, OK"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: nepřípustná délka (číslic: %d), přeskočeno"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: délku OSCam nepřijímá (číslic: %d)"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "Výpisy ATR, ECM a CW"
+
+msgid "About"
+msgstr "O aplikaci"
+
+msgid "Active readers"
+msgstr "Aktivní čtečky"
+
+msgid "Add line"
+msgstr "Přidat řádek"
+
+msgid "Address"
+msgstr "Adresa"
+
+msgid "Address unblocked"
+msgstr "Adresa odblokována"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "Adresa, uživatel a heslo nesmí obsahovat mezery."
+
+msgid "Advanced"
+msgstr "Pokročilé"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "Nesrozumitelná odpověď: OSCam je možná příliš starý"
+
+msgid "Answered by"
+msgstr "Odpověděl"
+
+msgid "Apply a template"
+msgstr "Použít šablonu"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"Použít šablonu %s?\n"
+"Změní: %s"
+
+msgid "Ask before commands"
+msgstr "Ptát se před příkazy"
+
+msgid "Back in a few seconds"
+msgstr "Za několik sekund zpět"
+
+msgid "Blocked"
+msgstr "Blokováno"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Card entitlements"
+msgstr "Oprávnění karty"
+
+msgid "Card error"
+msgstr "Chyba karty"
+
+msgid "Card reader"
+msgstr "Čtečka karet"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "Čtečka karet přijímače, první slot"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "Čtečka karet přijímače, druhý slot"
+
+msgid "Card system"
+msgstr "Systém karty"
+
+msgid "Channel"
+msgstr "Kanál"
+
+msgid "Choose a file"
+msgstr "Vyberte soubor"
+
+msgid "Clear"
+msgstr "Vymazat"
+
+msgid "Clear the log?"
+msgstr "Vymazat protokol?"
+
+msgid "Client traffic"
+msgstr "Provoz klientů"
+
+msgid "Close without saving the changes?"
+msgstr "Zavřít bez uložení změn?"
+
+msgid "Connected"
+msgstr "Připojeno"
+
+msgid "Connected clients"
+msgstr "Připojení klienti"
+
+msgid "Connected, idle"
+msgstr "Připojeno, nečinné"
+
+msgid "Connection"
+msgstr "Připojení"
+
+msgid "Connection OK: OSCam %s"
+msgstr "Připojení OK: OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "Zkopírovat do čtečky %s?"
+
+msgid "Debug level"
+msgstr "Úroveň ladění"
+
+msgid "Default"
+msgstr "Výchozí"
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Delete %s"
+msgstr "Smazat %s"
+
+msgid "Delete line"
+msgstr "Smazat řádek"
+
+msgid "Delete reader"
+msgstr "Smazat čtečku"
+
+msgid "Delete the group %s?"
+msgstr "Smazat skupinu %s?"
+
+msgid "Delete the reader %s?"
+msgstr "Smazat čtečku %s?"
+
+msgid "Delete the template %s?"
+msgstr "Smazat šablonu %s?"
+
+msgid "Delete the user %s?"
+msgstr "Smazat uživatele %s?"
+
+msgid "Delete this server?"
+msgstr "Smazat tento server?"
+
+msgid "Description"
+msgstr "Popis"
+
+msgid "Detailed error messages"
+msgstr "Podrobné chybové zprávy"
+
+msgid "Disable"
+msgstr "Vypnout"
+
+msgid "Disable the reader %s?"
+msgstr "Vypnout čtečku %s?"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"Vypnout uživatele %s?\n"
+"Bude odpojen."
+
+msgid "Disabled"
+msgstr "Vypnuto"
+
+msgid "Disconnect"
+msgstr "Odpojit"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"Odpojit %s?\n"
+"Klient se může sám znovu připojit."
+
+msgid "Distance from the edge"
+msgstr "Vzdálenost od okraje"
+
+msgid "ECM filtered (header / length)"
+msgstr "ECM filtrované (hlavička / délka)"
+
+msgid "ECM found"
+msgstr "ECM nalezené"
+
+msgid "ECM not found"
+msgstr "ECM nenalezené"
+
+msgid "ECM time"
+msgstr "Čas ECM"
+
+msgid "ECMs per minute"
+msgstr "ECM za minutu"
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Empty reader"
+msgstr "Prázdná čtečka"
+
+msgid "Enable"
+msgstr "Zapnout"
+
+msgid "Enter a name first"
+msgstr "Nejprve zadejte jméno"
+
+msgid "Entitlements"
+msgstr "Oprávnění"
+
+msgid "Errors"
+msgstr "Chyby"
+
+msgid "Everything"
+msgstr "Vše"
+
+msgid "Expired"
+msgstr "Prošlé"
+
+msgid "Files"
+msgstr "Soubory"
+
+msgid "Find"
+msgstr "Hledat"
+
+msgid "Find next \"%s\""
+msgstr "Hledat další \"%s\""
+
+msgid "Folders of the receiver"
+msgstr "Složky přijímače"
+
+msgid "Free memory"
+msgstr "Volná paměť"
+
+msgid "From a template"
+msgstr "Ze šablony"
+
+msgid "From cache"
+msgstr "Z mezipaměti"
+
+msgid "Full screen"
+msgstr "Celá obrazovka"
+
+msgid "Guide"
+msgstr "Průvodce"
+
+msgid "Idle"
+msgstr "Nečinný"
+
+msgid "Idle for"
+msgstr "Nečinný po dobu"
+
+msgid "Ignored"
+msgstr "Ignorováno"
+
+msgid "Import"
+msgstr "Importovat"
+
+msgid "Import keys from a file"
+msgstr "Importovat klíče ze souboru"
+
+msgid "Imported: %s"
+msgstr "Importováno: %s"
+
+msgid "Internal card slot 1"
+msgstr "Interní slot karty 1"
+
+msgid "Internal card slot 2"
+msgstr "Interní slot karty 2"
+
+msgid "Keys and pairing"
+msgstr "Klíče a párování"
+
+msgid "Last %d ECMs"
+msgstr "Posledních %d ECM"
+
+msgid "Last ECM time"
+msgstr "Čas posledního ECM"
+
+msgid "Level %d, OK switches on or off"
+msgstr "Úroveň %d, OK zapíná nebo vypíná"
+
+msgid "Limits"
+msgstr "Omezení"
+
+msgid "Line %d"
+msgstr "Řádek %d"
+
+msgid "List emptied"
+msgstr "Seznam vyprázdněn"
+
+msgid "Live log"
+msgstr "Živý protokol"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "Zátěž 1 / 5 / 15 min"
+
+msgid "Loadbalancer weight"
+msgstr "Váha loadbalanceru"
+
+msgid "Loaded. Press blue to save it."
+msgstr "Načteno. Uložíte modrým tlačítkem."
+
+msgid "Log"
+msgstr "Protokol"
+
+msgid "Log cleared"
+msgstr "Protokol vymazán"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: upravit, šablona, import klíčů..."
+
+msgid "MENU: other commands"
+msgstr "MENU: další příkazy"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: nastavení, o aplikaci   HELP: průvodce"
+
+msgid "Main settings"
+msgstr "Hlavní nastavení"
+
+msgid "Mouse USB reader"
+msgstr "USB čtečka Mouse"
+
+msgid "Name"
+msgstr "Jméno"
+
+msgid "Name of the group"
+msgstr "Název skupiny"
+
+msgid "Name of the template"
+msgstr "Název šablony"
+
+msgid "Needs init"
+msgstr "Vyžaduje init"
+
+msgid "Network"
+msgstr "Síť"
+
+msgid "New"
+msgstr "Nový"
+
+msgid "New line"
+msgstr "Nový řádek"
+
+msgid "New reader"
+msgstr "Nová čtečka"
+
+msgid "New user"
+msgstr "Nový uživatel"
+
+msgid "Next part"
+msgstr "Další část"
+
+msgid "No ECM yet"
+msgstr "Zatím žádné ECM"
+
+msgid "No address is blocked"
+msgstr "Žádná adresa není blokována"
+
+msgid "No client is connected"
+msgstr "Žádný klient není připojen"
+
+msgid "No debug"
+msgstr "Bez ladění"
+
+msgid "No entitlement on this card"
+msgstr "Na této kartě nejsou oprávnění"
+
+msgid "No key found in this file"
+msgstr "V tomto souboru není žádný klíč"
+
+msgid "No reader has answered yet"
+msgstr "Zatím žádná čtečka neodpověděla"
+
+msgid "No service group"
+msgstr "Žádná skupina služeb"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "Žádné statistiky: loadbalancer musí být aktivní"
+
+msgid "No template"
+msgstr "Žádná šablona"
+
+msgid "Not found"
+msgstr "Nenalezeno"
+
+msgid "Nothing to save"
+msgstr "Není co uložit"
+
+msgid "OK selects the server in use"
+msgstr "OK vybere používaný server"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: upravit   vlevo / vpravo: změnit   HELP: vysvětlení"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: upravit řádek   MENU: hledat, zálohy"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: celý řádek   MENU: filtr   HELP"
+
+msgid "OSCam configuration"
+msgstr "Konfigurace OSCam"
+
+msgid "OSCam does not answer"
+msgstr "OSCam neodpovídá"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "OSCam neodpojuje klienta dvbapi"
+
+msgid "OSCam folder"
+msgstr "Složka OSCam"
+
+msgid "OSCam folder (automatic)"
+msgstr "Složka OSCam (automatická)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "Složka OSCam (vybraná vámi)"
+
+msgid "OSCam is restarting"
+msgstr "OSCam se restartuje"
+
+msgid "OSCam is shutting down"
+msgstr "OSCam se vypíná"
+
+msgid "OSCam memory"
+msgstr "Paměť OSCam"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam odmítá tuto adresu: zkontrolujte httpallowed"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "Online for"
+msgstr "Online po dobu"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "Vlastní karta ve slotu 1. Klíče nejsou součástí"
+
+msgid "Password (httppwd)"
+msgstr "Heslo (httppwd)"
+
+msgid "Pause"
+msgstr "Pauza"
+
+msgid "Paused"
+msgstr "Pozastaveno"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "Čtečka Phoenix / mouse na adaptéru USB-serial"
+
+msgid "Plugin settings"
+msgstr "Nastavení pluginu"
+
+msgid "Previous part"
+msgstr "Předchozí část"
+
+msgid "Processes"
+msgstr "Procesy"
+
+msgid "Protocol"
+msgstr "Protokol"
+
+msgid "Provider"
+msgstr "Poskytovatel"
+
+msgid "Put your own .template files in the folder above"
+msgstr "Vlastní soubory .template vložte do složky výše"
+
+msgid "Read again"
+msgstr "Načíst znovu"
+
+msgid "Read the card again"
+msgstr "Načíst kartu znovu"
+
+msgid "Reader"
+msgstr "Čtečka"
+
+msgid "Reader device, I/O layer"
+msgstr "Zařízení čtečky, vrstva I/O"
+
+msgid "Reader device, IFD layer"
+msgstr "Zařízení čtečky, vrstva IFD"
+
+msgid "Reader statistics"
+msgstr "Statistiky čteček"
+
+msgid "Reader traffic"
+msgstr "Provoz čteček"
+
+msgid "Readers"
+msgstr "Čtečky"
+
+msgid "Readers and cards"
+msgstr "Čtečky a karty"
+
+msgid "Readers reloaded"
+msgstr "Čtečky znovu načteny"
+
+msgid "Reading %s..."
+msgstr "Čtení %s..."
+
+msgid "Reading the card again"
+msgstr "Karta se znovu načítá"
+
+msgid "Reading..."
+msgstr "Čtení..."
+
+msgid "Reads oscam.server again"
+msgstr "Znovu načte oscam.server"
+
+msgid "Reads oscam.user again"
+msgstr "Znovu načte oscam.user"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Refresh every 2 s"
+msgstr "Obnova každé 2 s"
+
+msgid "Reload readers"
+msgstr "Znovu načíst čtečky"
+
+msgid "Reload readers (oscam.server)"
+msgstr "Znovu načíst čtečky (oscam.server)"
+
+msgid "Reload users"
+msgstr "Znovu načíst uživatele"
+
+msgid "Reload users (oscam.user)"
+msgstr "Znovu načíst uživatele (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"Nahradit obsah %s obsahem\n"
+"%s?"
+
+msgid "Reset stats"
+msgstr "Vynulovat"
+
+msgid "Reset the statistics of %s?"
+msgstr "Vynulovat statistiky %s?"
+
+msgid "Reset the statistics of all readers"
+msgstr "Vynulovat statistiky všech čteček"
+
+msgid "Reset the statistics of all readers?"
+msgstr "Vynulovat statistiky všech čteček?"
+
+msgid "Reset the statistics of all users"
+msgstr "Vynulovat statistiky všech uživatelů"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "Vynulovat statistiky všech uživatelů a čteček?"
+
+msgid "Reset the statistics of all users?"
+msgstr "Vynulovat statistiky všech uživatelů?"
+
+msgid "Restart"
+msgstr "Restartovat"
+
+msgid "Restart OSCam"
+msgstr "Restartovat OSCam"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Restartovat OSCam?\n"
+"Všichni klienti budou odpojeni."
+
+msgid "Restart and shutdown"
+msgstr "Restart a vypnutí"
+
+msgid "Restart the reader %s?"
+msgstr "Restartovat čtečku %s?"
+
+msgid "Restore backup of %s"
+msgstr "Obnovit zálohu %s"
+
+msgid "Resume"
+msgstr "Pokračovat"
+
+msgid "Save"
+msgstr "Uložit"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"Uložit %s?\n"
+"Předchozí verze zůstane jako záloha."
+
+msgid "Save as template (without keys)"
+msgstr "Uložit jako šablonu (bez klíčů)"
+
+msgid "Saved"
+msgstr "Uloženo"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"Uloženo. Změny začnou platit po restartu OSCam.\n"
+"Restartovat nyní?"
+
+msgid "Saving..."
+msgstr "Ukládání..."
+
+msgid "Seconds between ECMs"
+msgstr "Sekundy mezi ECM"
+
+msgid "Section"
+msgstr "Sekce"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "Sériová USB čtečka, podle potřeby změňte zařízení"
+
+msgid "Server profile"
+msgstr "Profil serveru"
+
+msgid "Servers"
+msgstr "Servery"
+
+msgid "Service group"
+msgstr "Skupina služeb"
+
+msgid "Service groups"
+msgstr "Skupiny služeb"
+
+msgid "Show expired"
+msgstr "Zobrazit prošlé"
+
+msgid "Show in the extensions menu"
+msgstr "Zobrazit v nabídce rozšíření"
+
+msgid "Show only the lines with"
+msgstr "Zobrazit jen řádky s"
+
+msgid "Show picons"
+msgstr "Zobrazit picony"
+
+msgid "Shut down OSCam"
+msgstr "Vypnout OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"Vypnout OSCam?\n"
+"Všichni klienti budou odpojeni. Znovu ho spustíte ve správci softcam přijímače."
+
+msgid "Side of the panel"
+msgstr "Strana panelu"
+
+msgid "Skipped"
+msgstr "Přeskočeno"
+
+msgid "Smaller"
+msgstr "Menší"
+
+msgid "Smargo USB reader"
+msgstr "USB čtečka Smargo"
+
+msgid "Started"
+msgstr "Spuštěno"
+
+msgid "Statistics by channel"
+msgstr "Statistiky podle kanálu"
+
+msgid "Statistics reset"
+msgstr "Statistiky vynulovány"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "Status and control of OSCam"
+msgstr "Stav a ovládání OSCam"
+
+msgid "System and statistics"
+msgstr "Systém a statistiky"
+
+msgid "Template applied"
+msgstr "Šablona použita"
+
+msgid "Template saved"
+msgstr "Šablona uložena"
+
+msgid "Templates"
+msgstr "Šablony"
+
+msgid "The client is no longer connected"
+msgstr "Klient už není připojen"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "Položka už neexistuje: otevřete seznam znovu"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "Soubor má %d hexadecimálních číslic: OSCam nemá klíč této délky."
+
+msgid "The name %s is already in use"
+msgstr "Jméno %s se už používá"
+
+msgid "The server in use cannot be deleted"
+msgstr "Používaný server nelze smazat"
+
+msgid "The web interface answered with error %s"
+msgstr "Webové rozhraní odpovědělo chybou %s"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "Webové rozhraní je jen pro čtení (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "V %s není oscam.conf"
+
+msgid "There is no template in this file"
+msgstr "V tomto souboru není šablona"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "Tento OSCam nespravuje soubor %s"
+
+msgid "This folder is empty"
+msgstr "Tato složka je prázdná"
+
+msgid "This is not a text file that can be read"
+msgstr "Toto není čitelný textový soubor"
+
+msgid "This reader is not in oscam.server"
+msgstr "Tato čtečka není v oscam.server"
+
+msgid "This receiver"
+msgstr "Tento přijímač"
+
+msgid "This receiver (DVB-API)"
+msgstr "Tento přijímač (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "Tento přijímač (automaticky)"
+
+msgid "This user is not in oscam.user"
+msgstr "Tento uživatel není v oscam.user"
+
+msgid "Time on channel"
+msgstr "Čas na kanálu"
+
+msgid "Tivusat card"
+msgstr "Karta Tivusat"
+
+msgid "Unblock"
+msgstr "Odblokovat"
+
+msgid "Unblock all"
+msgstr "Odblokovat vše"
+
+msgid "Unblock all addresses?"
+msgstr "Odblokovat všechny adresy?"
+
+msgid "Unknown"
+msgstr "Neznámé"
+
+msgid "User"
+msgstr "Uživatel"
+
+msgid "User (httpuser)"
+msgstr "Uživatel (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Uživatel nebo heslo webového rozhraní nepřijaty"
+
+msgid "Users"
+msgstr "Uživatelé"
+
+msgid "Users online"
+msgstr "Uživatelé online"
+
+msgid "Users reloaded"
+msgstr "Uživatelé znovu načteni"
+
+msgid "Valid only"
+msgstr "Jen platné"
+
+msgid "Written"
+msgstr "Zapsáno"
+
+msgid "You cannot start it again from here"
+msgstr "Odsud ho nelze znovu spustit"
+
+msgid "active"
+msgstr "aktivní"
+
+msgid "clients"
+msgstr "klienti"
+
+msgid "dvbapi section and its local user"
+msgstr "sekce dvbapi a její místní uživatel"
+
+msgid "expired"
+msgstr "prošlé"
+
+msgid "expires in %d days"
+msgstr "vyprší za dní: %d"
+
+msgid "in use"
+msgstr "používá se"
+
+msgid "left"
+msgstr "vlevo"
+
+msgid "not set"
+msgstr "nenastaveno"
+
+msgid "off"
+msgstr "vyp."
+
+msgid "on"
+msgstr "zap."
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "oscam.conf nenalezen: MENU, Nastavení pluginu"
+
+msgid "read only"
+msgstr "jen pro čtení"
+
+msgid "reader"
+msgstr "čtečka"
+
+msgid "right"
+msgstr "vpravo"
+
+msgid "services"
+msgstr "služby"
+
+msgid "to release"
+msgstr "do uvolnění"
+
+msgid "unknown / global / shared / unique"
+msgstr "neznámé / globální / sdílené / jedinečné"
+
+msgid "user"
+msgstr "uživatel"
+
+msgid "valid"
+msgstr "platné"
+
+msgid "yours"
+msgstr "vaše"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam je stále jen pro čtení: nepoužívá soubor\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam je jen pro čtení a odmítá všechny změny.\n"
+"Na tom přijímači nastavte httpreadonly = 0 v sekci [webif] souboru oscam.conf a restartujte OSCam."
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam je jen pro čtení: httpreadonly = 1 v\n"
+"%s\n"
+"\n"
+"Povolit změny? Plugin zapíše 0 a restartuje OSCam. Kanál se může na několik sekund zastavit."
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam běží jen pro čtení, ale není to zapsáno v\n"
+"%s\n"
+"\n"
+"Restartovat OSCam, aby soubor znovu načetl?"
+
+msgid "Changes are now allowed"
+msgstr "Změny jsou nyní povoleny"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr ""
+"oscam.conf je připraven, ale OSCam je třeba restartovat ve správci softcam "
+"přijímače."
+
+msgid "Allow changes"
+msgstr "Povolit změny"
+
+msgid "Read only   MENU: find"
+msgstr "Jen pro čtení   MENU: hledat"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam je jen pro čtení: MENU, Povolit změny"
+
+msgid "Not loaded"
+msgstr "Nenačteno"
+
+msgid "The card does not list single packages"
+msgstr "Karta neuvádí jednotlivé balíčky"
+
+msgid "Card %s"
+msgstr "Karta %s"
+
+msgid "running"
+msgstr "běží"
+
+msgid "stopped"
+msgstr "zastaveno"
+
+msgid "no web interface"
+msgstr "bez webového rozhraní"
+
+msgid "Look for updates when it opens"
+msgstr "Hledat aktualizace při otevření"
+
+msgid "GitHub cannot be reached."
+msgstr "GitHub není dostupný."
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr ""
+"Certifikát GitHubu nelze ověřit. Zkontrolujte datum přijímače nebo "
+"nainstalujte ca-certificates."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "Stažený balíček není úplný. Zkuste to později."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "Soubory nelze zapsat. Zkontrolujte volné místo."
+
+msgid "Updates"
+msgstr "Aktualizace"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s je nejnovější verze."
+
+msgid "Looking for updates..."
+msgstr "Hledání aktualizací..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "OscamManager %s je k dispozici, máte %s."
+
+msgid "Update now?"
+msgstr "Aktualizovat nyní?"
+
+msgid "Not updated: version %s stays."
+msgstr "Neaktualizováno: zůstává verze %s."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "OscamManager %s je nainstalován. Restartovat GUI nyní?"
+
+msgid "Installing the update..."
+msgstr "Instalace aktualizace..."
+
+msgid "Look for updates"
+msgstr "Hledat aktualizace"
+
+msgid "Whole receiver"
+msgstr "Celý přijímač"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+"Plugin neví, jak tento OSCam spustit. Spusťte ho jednou ve správci softcam "
+"přijímače: potom to zvládne i plugin."
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr ""
+"OSCam byl spuštěn, ale webové rozhraní neodpovídá. Zkontrolujte httpport v "
+"oscam.conf."
+
+msgid "Start it again from the main menu, red key"
+msgstr "Znovu ho spusťte z hlavní nabídky, červené tlačítko"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Vypnout OSCam?\n"
+"Všichni klienti budou odpojeni."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam neodpovídá: červené ho spustí"
+
+msgid "OSCam is running"
+msgstr "OSCam běží"
+
+msgid "OSCam is starting..."
+msgstr "OSCam se spouští..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Jména a adresy jsou skryty, kromě formulářů"
+
+msgid "Names and addresses are shown"
+msgstr "Jména a adresy jsou zobrazeny"
+
+msgid "Start"
+msgstr "Spustit"
+
+msgid "Show names and addresses"
+msgstr "Zobrazit jména a adresy"
+
+msgid "Hide names and addresses"
+msgstr "Skrýt jména a adresy"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr "Běží jiný OSCam. Nejprve ho zastavte: oba by používaly stejnou kartu."
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Spustit OSCam ze složky\n"
+"%s?"
+
+msgid "How is OSCam started?"
+msgstr "Jak se OSCam spouští?"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"Na tomto přijímači už OSCam běží, ale jeho webové rozhraní nebylo nalezeno.\n"
+"Jeho složka a porty, na kterých naslouchá:\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Tento OSCam běží (PID %d), ale webové rozhraní neodpovídá na portu %d (naslouchá na: %s).\n"
+"Ten port možná používá jiný OSCam: zastavte jeden z nich nebo nastavte různé hodnoty httpport."
+
+msgid "Choose which OSCam to start"
+msgstr "Vybrat OSCam ke spuštění"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam běží bez webového rozhraní: červené ho restartuje"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam už běží, ale bez webového rozhraní. Stává se to, když byl port při startu obsazen, například jiným OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Restartovat?"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "Od příštího startu se spustí jen jeden OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "Při startu se spouštějí dva OSCam a ruší se. Který si necháte?"
+
+msgid "Softcam manager of the image: %s"
+msgstr "Správce softcam v image: %s"
+
+msgid "Leave both"
+msgstr "Nechat oba"
+
+msgid "Two OSCam start at boot"
+msgstr "Při startu se spouštějí dva OSCam"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Tento OSCam byl sestaven bez webového rozhraní: plugin potřebuje jinou verzi.\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr ""
+"Webové rozhraní zůstává zavřené: v oscam.conf je jen jedno z httpuser a "
+"httppwd. Co uděláte?"
+
+msgid "Write a password"
+msgstr "Zadat heslo"
+
+msgid "Password of the web interface"
+msgstr "Heslo webového rozhraní"
+
+msgid "No user and no password"
+msgstr "Bez uživatele a bez hesla"
+
+msgid "Nothing"
+msgstr "Nic"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"Webové rozhraní je vypnuté: chybí httpport v\n"
+"%s/oscam.conf\n"
+"\n"
+"Nastavit port 8888 a restartovat OSCam?"
+
+msgid "%dd %dh"
+msgstr "%dd %dh"
+
+msgid "%dd %s"
+msgstr "%dd %s"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX push / got / hit"
+
+msgid "Client ECM"
+msgstr "Client ECM"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "offline"
+msgstr "offline"
+
+msgid "online"
+msgstr "online"
+
+msgid "Server"
+msgstr "Server"

@@ -1,0 +1,1228 @@
+#
+msgid ""
+msgstr ""
+"Language: el\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   μέρος %d από %d"
+
+msgid " with \"%s\""
+msgstr " με \"%s\""
+
+msgid "%d blocked addresses"
+msgstr "%d αποκλεισμένες διευθύνσεις"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "Βρέθηκαν %d bytes. Ποιο κλειδί είναι;"
+
+msgid "%d connected, %d watching"
+msgstr "%d συνδεδεμένοι, %d βλέπουν"
+
+msgid "%d expired entries not shown"
+msgstr "%d ληγμένες εγγραφές δεν εμφανίζονται"
+
+msgid "%d lines"
+msgstr "%d γραμμές"
+
+msgid "%d options"
+msgstr "%d επιλογές"
+
+msgid "%d ready of %d"
+msgstr "%d έτοιμοι από %d"
+
+msgid "%d users, %d online"
+msgstr "%d χρήστες, %d online"
+
+msgid "%dd %dh"
+msgstr "%dη %dώ"
+
+msgid "%dd %s"
+msgstr "%dη %s"
+
+msgid "%s attempts, user %s"
+msgstr "%s προσπάθειες, χρήστης %s"
+
+msgid "%s deleted"
+msgstr "Διαγράφηκε: %s"
+
+msgid "%s disabled"
+msgstr "Απενεργοποιήθηκε: %s"
+
+msgid "%s disconnected"
+msgstr "Αποσυνδέθηκε: %s"
+
+msgid "%s does not exist yet"
+msgstr "Το %s δεν υπάρχει ακόμη"
+
+msgid "%s enabled"
+msgstr "Ενεργοποιήθηκε: %s"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "Το %s είναι πολύ μεγάλο για αποστολή: αυξήστε το httpmaxrequestsize"
+
+msgid "%s restarted"
+msgstr "Επανεκκινήθηκε: %s"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "Το %s δεν αποθηκεύτηκε. Η προηγούμενη έκδοση είναι στα αντίγραφα."
+
+msgid "%s, %d entries"
+msgstr "%s, %d εγγραφές"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: μη αποδεκτό μήκος (%d ψηφία), παραλείφθηκε"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: μήκος μη αποδεκτό από το OSCam (%d ψηφία)"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "Αποτυπώσεις ATR, ECM και CW"
+
+msgid "About"
+msgstr "Πληροφορίες"
+
+msgid "Active readers"
+msgstr "Ενεργοί αναγνώστες"
+
+msgid "Add line"
+msgstr "Προσθήκη γραμμής"
+
+msgid "Address"
+msgstr "Διεύθυνση"
+
+msgid "Address unblocked"
+msgstr "Η διεύθυνση ξεμπλοκαρίστηκε"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "Η διεύθυνση, ο χρήστης και ο κωδικός δεν μπορούν να περιέχουν κενά."
+
+msgid "Advanced"
+msgstr "Για προχωρημένους"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "Ακατανόητη απάντηση: ίσως το OSCam είναι πολύ παλιό"
+
+msgid "Answered by"
+msgstr "Απάντησε ο"
+
+msgid "Apply a template"
+msgstr "Εφαρμογή προτύπου"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"Εφαρμογή του προτύπου %s;\n"
+"Αλλάζει: %s"
+
+msgid "Ask before commands"
+msgstr "Ερώτηση πριν από τις εντολές"
+
+msgid "Back in a few seconds"
+msgstr "Επιστρέφει σε λίγα δευτερόλεπτα"
+
+msgid "Blocked"
+msgstr "Αποκλεισμένο"
+
+msgid "Cancel"
+msgstr "Άκυρο"
+
+msgid "Card entitlements"
+msgstr "Δικαιώματα της κάρτας"
+
+msgid "Card error"
+msgstr "Σφάλμα κάρτας"
+
+msgid "Card reader"
+msgstr "Αναγνώστης καρτών"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "Αναγνώστης καρτών του δέκτη, πρώτη υποδοχή"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "Αναγνώστης καρτών του δέκτη, δεύτερη υποδοχή"
+
+msgid "Card system"
+msgstr "Σύστημα κάρτας"
+
+msgid "Channel"
+msgstr "Κανάλι"
+
+msgid "Choose a file"
+msgstr "Επιλογή αρχείου"
+
+msgid "Clear"
+msgstr "Καθαρισμός"
+
+msgid "Clear the log?"
+msgstr "Καθαρισμός αρχείου καταγραφής;"
+
+msgid "Client ECM"
+msgstr "ECM πελατών"
+
+msgid "Client traffic"
+msgstr "Κίνηση πελατών"
+
+msgid "Close without saving the changes?"
+msgstr "Κλείσιμο χωρίς αποθήκευση των αλλαγών;"
+
+msgid "Connected"
+msgstr "Συνδεδεμένος"
+
+msgid "Connected clients"
+msgstr "Συνδεδεμένοι πελάτες"
+
+msgid "Connected, idle"
+msgstr "Συνδεδεμένος, αδρανής"
+
+msgid "Connection"
+msgstr "Σύνδεση"
+
+msgid "Connection OK: OSCam %s"
+msgstr "Σύνδεση OK: OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "Αντιγραφή στον αναγνώστη %s;"
+
+msgid "Debug level"
+msgstr "Επίπεδο αποσφαλμάτωσης"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Delete %s"
+msgstr "Διαγραφή %s"
+
+msgid "Delete line"
+msgstr "Διαγραφή γραμμής"
+
+msgid "Delete reader"
+msgstr "Διαγραφή αναγνώστη"
+
+msgid "Delete the group %s?"
+msgstr "Διαγραφή της ομάδας %s;"
+
+msgid "Delete the reader %s?"
+msgstr "Διαγραφή του αναγνώστη %s;"
+
+msgid "Delete the template %s?"
+msgstr "Διαγραφή του προτύπου %s;"
+
+msgid "Delete the user %s?"
+msgstr "Διαγραφή του χρήστη %s;"
+
+msgid "Delete this server?"
+msgstr "Διαγραφή αυτού του διακομιστή;"
+
+msgid "Description"
+msgstr "Περιγραφή"
+
+msgid "Detailed error messages"
+msgstr "Αναλυτικά μηνύματα σφάλματος"
+
+msgid "Disable"
+msgstr "Απενεργ."
+
+msgid "Disable the reader %s?"
+msgstr "Απενεργοποίηση του αναγνώστη %s;"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"Απενεργοποίηση του χρήστη %s;\n"
+"Θα αποσυνδεθεί."
+
+msgid "Disabled"
+msgstr "Απενεργοποιημένο"
+
+msgid "Disconnect"
+msgstr "Αποσύνδεση"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"Αποσύνδεση του %s;\n"
+"Ο πελάτης μπορεί να συνδεθεί ξανά μόνος του."
+
+msgid "Distance from the edge"
+msgstr "Απόσταση από την άκρη"
+
+msgid "ECM filtered (header / length)"
+msgstr "ECM που φιλτραρίστηκαν (κεφαλίδα / μήκος)"
+
+msgid "ECM found"
+msgstr "ECM που βρέθηκαν"
+
+msgid "ECM not found"
+msgstr "ECM που δεν βρέθηκαν"
+
+msgid "ECM time"
+msgstr "Χρόνος ECM"
+
+msgid "ECMs per minute"
+msgstr "ECM ανά λεπτό"
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Empty reader"
+msgstr "Κενός αναγνώστης"
+
+msgid "Enable"
+msgstr "Ενεργοπ."
+
+msgid "Enter a name first"
+msgstr "Γράψτε πρώτα ένα όνομα"
+
+msgid "Entitlements"
+msgstr "Δικαιώματα"
+
+msgid "Errors"
+msgstr "Σφάλματα"
+
+msgid "Everything"
+msgstr "Όλα"
+
+msgid "Expired"
+msgstr "Έληξε"
+
+msgid "Files"
+msgstr "Αρχεία"
+
+msgid "Find"
+msgstr "Εύρεση"
+
+msgid "Find next \"%s\""
+msgstr "Εύρεση επόμενου \"%s\""
+
+msgid "Folders of the receiver"
+msgstr "Φάκελοι του δέκτη"
+
+msgid "Free memory"
+msgstr "Ελεύθερη μνήμη"
+
+msgid "From a template"
+msgstr "Από πρότυπο"
+
+msgid "From cache"
+msgstr "Από την κρυφή μνήμη"
+
+msgid "Full screen"
+msgstr "Πλήρης οθόνη"
+
+msgid "Guide"
+msgstr "Οδηγός"
+
+msgid "Idle"
+msgstr "Αδρανής"
+
+msgid "Idle for"
+msgstr "Αδρανής για"
+
+msgid "Ignored"
+msgstr "Αγνοήθηκε"
+
+msgid "Import"
+msgstr "Εισαγωγή"
+
+msgid "Import keys from a file"
+msgstr "Εισαγωγή κλειδιών από αρχείο"
+
+msgid "Imported: %s"
+msgstr "Εισήχθη: %s"
+
+msgid "Internal card slot 1"
+msgstr "Εσωτερική υποδοχή κάρτας 1"
+
+msgid "Internal card slot 2"
+msgstr "Εσωτερική υποδοχή κάρτας 2"
+
+msgid "Keys and pairing"
+msgstr "Κλειδιά και σύζευξη"
+
+msgid "Last %d ECMs"
+msgstr "Τελευταία %d ECM"
+
+msgid "Last ECM time"
+msgstr "Χρόνος τελευταίου ECM"
+
+msgid "Level %d, OK switches on or off"
+msgstr "Επίπεδο %d, το OK ενεργοποιεί ή απενεργοποιεί"
+
+msgid "Limits"
+msgstr "Όρια"
+
+msgid "Line %d"
+msgstr "Γραμμή %d"
+
+msgid "List emptied"
+msgstr "Η λίστα άδειασε"
+
+msgid "Live log"
+msgstr "Ζωντανή καταγραφή"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "Φόρτος 1 / 5 / 15 λεπτά"
+
+msgid "Loadbalancer weight"
+msgstr "Βάρος loadbalancer"
+
+msgid "Loaded. Press blue to save it."
+msgstr "Φορτώθηκε. Πατήστε μπλε για αποθήκευση."
+
+msgid "Log"
+msgstr "Καταγραφή"
+
+msgid "Log cleared"
+msgstr "Η καταγραφή καθαρίστηκε"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: επεξεργασία, πρότυπο, εισαγωγή κλειδιών..."
+
+msgid "MENU: other commands"
+msgstr "MENU: άλλες εντολές"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: ρυθμίσεις, πληροφορίες   HELP: οδηγός"
+
+msgid "Main settings"
+msgstr "Κύριες ρυθμίσεις"
+
+msgid "Mouse USB reader"
+msgstr "Αναγνώστης USB Mouse"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Name of the group"
+msgstr "Όνομα της ομάδας"
+
+msgid "Name of the template"
+msgstr "Όνομα του προτύπου"
+
+msgid "Needs init"
+msgstr "Χρειάζεται init"
+
+msgid "Network"
+msgstr "Δίκτυο"
+
+msgid "New"
+msgstr "Νέο"
+
+msgid "New line"
+msgstr "Νέα γραμμή"
+
+msgid "New reader"
+msgstr "Νέος αναγνώστης"
+
+msgid "New user"
+msgstr "Νέος χρήστης"
+
+msgid "Next part"
+msgstr "Επόμενο μέρος"
+
+msgid "No ECM yet"
+msgstr "Κανένα ECM ακόμη"
+
+msgid "No address is blocked"
+msgstr "Καμία αποκλεισμένη διεύθυνση"
+
+msgid "No client is connected"
+msgstr "Κανένας συνδεδεμένος πελάτης"
+
+msgid "No debug"
+msgstr "Χωρίς αποσφαλμάτωση"
+
+msgid "No entitlement on this card"
+msgstr "Κανένα δικαίωμα σε αυτή την κάρτα"
+
+msgid "No key found in this file"
+msgstr "Δεν βρέθηκε κλειδί σε αυτό το αρχείο"
+
+msgid "No reader has answered yet"
+msgstr "Κανένας αναγνώστης δεν απάντησε ακόμη"
+
+msgid "No service group"
+msgstr "Καμία ομάδα υπηρεσιών"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "Χωρίς στατιστικά: ο loadbalancer πρέπει να είναι ενεργός"
+
+msgid "No template"
+msgstr "Κανένα πρότυπο"
+
+msgid "Not found"
+msgstr "Δεν βρέθηκε"
+
+msgid "Nothing to save"
+msgstr "Τίποτα για αποθήκευση"
+
+msgid "OK selects the server in use"
+msgstr "Το OK επιλέγει τον διακομιστή σε χρήση"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: επεξεργασία   αριστερά / δεξιά: αλλαγή   HELP: εξήγηση"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: επεξεργασία γραμμής   MENU: εύρεση, αντίγραφα"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: όλη η γραμμή   MENU: φίλτρο   HELP"
+
+msgid "OSCam configuration"
+msgstr "Ρύθμιση OSCam"
+
+msgid "OSCam does not answer"
+msgstr "Το OSCam δεν απαντά"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "Το OSCam δεν αποσυνδέει τον πελάτη dvbapi"
+
+msgid "OSCam folder"
+msgstr "Φάκελος OSCam"
+
+msgid "OSCam folder (automatic)"
+msgstr "Φάκελος OSCam (αυτόματα)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "Φάκελος OSCam (επιλεγμένος από εσάς)"
+
+msgid "OSCam is restarting"
+msgstr "Το OSCam επανεκκινείται"
+
+msgid "OSCam is shutting down"
+msgstr "Το OSCam τερματίζεται"
+
+msgid "OSCam memory"
+msgstr "Μνήμη OSCam"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "Το OSCam απορρίπτει αυτή τη διεύθυνση: ελέγξτε το httpallowed"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Online for"
+msgstr "Online για"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "Κάρτα στην υποδοχή 1. Τα κλειδιά δεν περιλαμβάνονται"
+
+msgid "Password (httppwd)"
+msgstr "Κωδικός (httppwd)"
+
+msgid "Pause"
+msgstr "Παύση"
+
+msgid "Paused"
+msgstr "Σε παύση"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "Αναγνώστης Phoenix / mouse σε προσαρμογέα USB-serial"
+
+msgid "Plugin settings"
+msgstr "Ρυθμίσεις του plugin"
+
+msgid "Port"
+msgstr "Θύρα"
+
+msgid "Previous part"
+msgstr "Προηγούμενο μέρος"
+
+msgid "Processes"
+msgstr "Διεργασίες"
+
+msgid "Protocol"
+msgstr "Πρωτόκολλο"
+
+msgid "Provider"
+msgstr "Πάροχος"
+
+msgid "Put your own .template files in the folder above"
+msgstr "Βάλτε τα δικά σας αρχεία .template στον παραπάνω φάκελο"
+
+msgid "Read again"
+msgstr "Ανάγνωση ξανά"
+
+msgid "Read the card again"
+msgstr "Ανάγνωση της κάρτας ξανά"
+
+msgid "Reader"
+msgstr "Αναγνώστης"
+
+msgid "Reader device, I/O layer"
+msgstr "Συσκευή αναγνώστη, επίπεδο I/O"
+
+msgid "Reader device, IFD layer"
+msgstr "Συσκευή αναγνώστη, επίπεδο IFD"
+
+msgid "Reader statistics"
+msgstr "Στατιστικά αναγνωστών"
+
+msgid "Reader traffic"
+msgstr "Κίνηση αναγνωστών"
+
+msgid "Readers"
+msgstr "Αναγνώστες"
+
+msgid "Readers and cards"
+msgstr "Αναγνώστες και κάρτες"
+
+msgid "Readers reloaded"
+msgstr "Οι αναγνώστες φορτώθηκαν ξανά"
+
+msgid "Reading %s..."
+msgstr "Ανάγνωση %s..."
+
+msgid "Reading the card again"
+msgstr "Η κάρτα διαβάζεται ξανά"
+
+msgid "Reading..."
+msgstr "Ανάγνωση..."
+
+msgid "Reads oscam.server again"
+msgstr "Διαβάζει ξανά το oscam.server"
+
+msgid "Reads oscam.user again"
+msgstr "Διαβάζει ξανά το oscam.user"
+
+msgid "Refresh"
+msgstr "Ανανέωση"
+
+msgid "Refresh every 2 s"
+msgstr "Ανανέωση κάθε 2 δ"
+
+msgid "Reload readers"
+msgstr "Επαναφόρτωση αναγνωστών"
+
+msgid "Reload readers (oscam.server)"
+msgstr "Επαναφόρτωση αναγνωστών (oscam.server)"
+
+msgid "Reload users"
+msgstr "Επαναφόρτωση χρηστών"
+
+msgid "Reload users (oscam.user)"
+msgstr "Επαναφόρτωση χρηστών (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"Αντικατάσταση του περιεχομένου του %s με\n"
+"%s;"
+
+msgid "Reset stats"
+msgstr "Μηδενισμός"
+
+msgid "Reset the statistics of %s?"
+msgstr "Μηδενισμός των στατιστικών του %s;"
+
+msgid "Reset the statistics of all readers"
+msgstr "Μηδενισμός στατιστικών όλων των αναγνωστών"
+
+msgid "Reset the statistics of all readers?"
+msgstr "Μηδενισμός στατιστικών όλων των αναγνωστών;"
+
+msgid "Reset the statistics of all users"
+msgstr "Μηδενισμός στατιστικών όλων των χρηστών"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "Μηδενισμός στατιστικών όλων των χρηστών και αναγνωστών;"
+
+msgid "Reset the statistics of all users?"
+msgstr "Μηδενισμός στατιστικών όλων των χρηστών;"
+
+msgid "Restart"
+msgstr "Επανεκκίνηση"
+
+msgid "Restart OSCam"
+msgstr "Επανεκκίνηση OSCam"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Επανεκκίνηση του OSCam;\n"
+"Όλοι οι πελάτες θα αποσυνδεθούν."
+
+msgid "Restart and shutdown"
+msgstr "Επανεκκίνηση και τερματισμός"
+
+msgid "Restart the reader %s?"
+msgstr "Επανεκκίνηση του αναγνώστη %s;"
+
+msgid "Restore backup of %s"
+msgstr "Επαναφορά αντιγράφου του %s"
+
+msgid "Resume"
+msgstr "Συνέχεια"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"Αποθήκευση του %s;\n"
+"Η προηγούμενη έκδοση κρατιέται ως αντίγραφο."
+
+msgid "Save as template (without keys)"
+msgstr "Αποθήκευση ως πρότυπο (χωρίς κλειδιά)"
+
+msgid "Saved"
+msgstr "Αποθηκεύτηκε"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"Αποθηκεύτηκε. Οι αλλαγές ισχύουν μετά την επανεκκίνηση του OSCam.\n"
+"Επανεκκίνηση τώρα;"
+
+msgid "Saving..."
+msgstr "Αποθήκευση..."
+
+msgid "Seconds between ECMs"
+msgstr "Δευτερόλεπτα μεταξύ ECM"
+
+msgid "Section"
+msgstr "Ενότητα"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "Σειριακός αναγνώστης USB, αλλάξτε τη συσκευή αν χρειάζεται"
+
+msgid "Server profile"
+msgstr "Προφίλ διακομιστή"
+
+msgid "Servers"
+msgstr "Διακομιστές"
+
+msgid "Service group"
+msgstr "Ομάδα υπηρεσιών"
+
+msgid "Service groups"
+msgstr "Ομάδες υπηρεσιών"
+
+msgid "Show expired"
+msgstr "Ληγμένα"
+
+msgid "Show in the extensions menu"
+msgstr "Εμφάνιση στο μενού επεκτάσεων"
+
+msgid "Show only the lines with"
+msgstr "Εμφάνιση μόνο των γραμμών με"
+
+msgid "Show picons"
+msgstr "Εμφάνιση picons"
+
+msgid "Shut down OSCam"
+msgstr "Τερματισμός OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"Τερματισμός του OSCam;\n"
+"Όλοι οι πελάτες θα αποσυνδεθούν. Για νέα εκκίνηση χρησιμοποιήστε τον διαχειριστή softcam του δέκτη."
+
+msgid "Side of the panel"
+msgstr "Πλευρά του πίνακα"
+
+msgid "Skipped"
+msgstr "Παραλείφθηκε"
+
+msgid "Smaller"
+msgstr "Μικρότερο"
+
+msgid "Smargo USB reader"
+msgstr "Αναγνώστης USB Smargo"
+
+msgid "Started"
+msgstr "Ξεκίνησε"
+
+msgid "Statistics by channel"
+msgstr "Στατιστικά ανά κανάλι"
+
+msgid "Statistics reset"
+msgstr "Τα στατιστικά μηδενίστηκαν"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Status and control of OSCam"
+msgstr "Κατάσταση και έλεγχος του OSCam"
+
+msgid "System and statistics"
+msgstr "Σύστημα και στατιστικά"
+
+msgid "Template applied"
+msgstr "Το πρότυπο εφαρμόστηκε"
+
+msgid "Template saved"
+msgstr "Το πρότυπο αποθηκεύτηκε"
+
+msgid "Templates"
+msgstr "Πρότυπα"
+
+msgid "Test"
+msgstr "Δοκιμή"
+
+msgid "The client is no longer connected"
+msgstr "Ο πελάτης δεν είναι πλέον συνδεδεμένος"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "Η εγγραφή δεν υπάρχει πια: ανοίξτε ξανά τη λίστα"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr ""
+"Το αρχείο έχει %d δεκαεξαδικά ψηφία: το OSCam δεν έχει κλειδί αυτού του "
+"μήκους."
+
+msgid "The name %s is already in use"
+msgstr "Το όνομα %s χρησιμοποιείται ήδη"
+
+msgid "The server in use cannot be deleted"
+msgstr "Ο διακομιστής σε χρήση δεν μπορεί να διαγραφεί"
+
+msgid "The web interface answered with error %s"
+msgstr "Το web interface απάντησε με σφάλμα %s"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "Το web interface είναι μόνο για ανάγνωση (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "Δεν υπάρχει oscam.conf στο %s"
+
+msgid "There is no template in this file"
+msgstr "Δεν υπάρχει πρότυπο σε αυτό το αρχείο"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "Αυτό το OSCam δεν διαχειρίζεται το αρχείο %s"
+
+msgid "This folder is empty"
+msgstr "Αυτός ο φάκελος είναι κενός"
+
+msgid "This is not a text file that can be read"
+msgstr "Δεν είναι αναγνώσιμο αρχείο κειμένου"
+
+msgid "This reader is not in oscam.server"
+msgstr "Αυτός ο αναγνώστης δεν είναι στο oscam.server"
+
+msgid "This receiver"
+msgstr "Αυτός ο δέκτης"
+
+msgid "This receiver (DVB-API)"
+msgstr "Αυτός ο δέκτης (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "Αυτός ο δέκτης (αυτόματα)"
+
+msgid "This user is not in oscam.user"
+msgstr "Αυτός ο χρήστης δεν είναι στο oscam.user"
+
+msgid "Time on channel"
+msgstr "Χρόνος στο κανάλι"
+
+msgid "Tivusat card"
+msgstr "Κάρτα Tivusat"
+
+msgid "Unblock"
+msgstr "Ξεμπλοκ."
+
+msgid "Unblock all"
+msgstr "Ξεμπλοκ. όλων"
+
+msgid "Unblock all addresses?"
+msgstr "Ξεμπλοκάρισμα όλων των διευθύνσεων;"
+
+msgid "Unknown"
+msgstr "Άγνωστο"
+
+msgid "User"
+msgstr "Χρήστης"
+
+msgid "User (httpuser)"
+msgstr "Χρήστης (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Ο χρήστης ή ο κωδικός του web interface δεν έγινε δεκτός"
+
+msgid "Users"
+msgstr "Χρήστες"
+
+msgid "Users online"
+msgstr "Χρήστες online"
+
+msgid "Users reloaded"
+msgstr "Οι χρήστες φορτώθηκαν ξανά"
+
+msgid "Valid only"
+msgstr "Μόνο έγκυρα"
+
+msgid "Written"
+msgstr "Γράφτηκε"
+
+msgid "You cannot start it again from here"
+msgstr "Δεν μπορεί να ξεκινήσει ξανά από εδώ"
+
+msgid "active"
+msgstr "ενεργό"
+
+msgid "clients"
+msgstr "πελάτες"
+
+msgid "dvbapi section and its local user"
+msgstr "ενότητα dvbapi και ο τοπικός της χρήστης"
+
+msgid "expired"
+msgstr "έληξε"
+
+msgid "expires in %d days"
+msgstr "λήγει σε %d ημέρες"
+
+msgid "in use"
+msgstr "σε χρήση"
+
+msgid "left"
+msgstr "αριστερά"
+
+msgid "not set"
+msgstr "δεν ορίστηκε"
+
+msgid "off"
+msgstr "ανενεργό"
+
+msgid "on"
+msgstr "ενεργό"
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "Δεν βρέθηκε oscam.conf: MENU, Ρυθμίσεις του plugin"
+
+msgid "read only"
+msgstr "μόνο ανάγνωση"
+
+msgid "reader"
+msgstr "αναγνώστης"
+
+msgid "right"
+msgstr "δεξιά"
+
+msgid "services"
+msgstr "υπηρεσίες"
+
+msgid "to release"
+msgstr "για απελευθέρωση"
+
+msgid "unknown / global / shared / unique"
+msgstr "άγνωστα / καθολικά / κοινόχρηστα / μοναδικά"
+
+msgid "user"
+msgstr "χρήστης"
+
+msgid "valid"
+msgstr "έγκυρο"
+
+msgid "yours"
+msgstr "δικά σας"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"Το OSCam είναι ακόμη μόνο για ανάγνωση: δεν χρησιμοποιεί το αρχείο\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"Το OSCam είναι μόνο για ανάγνωση και απορρίπτει κάθε αλλαγή.\n"
+"Σε εκείνον τον δέκτη βάλτε httpreadonly = 0 στην ενότητα [webif] του oscam.conf και επανεκκινήστε το OSCam."
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"Το OSCam είναι μόνο για ανάγνωση: httpreadonly = 1 στο\n"
+"%s\n"
+"\n"
+"Να επιτραπούν αλλαγές; Το plugin γράφει 0 και επανεκκινεί το OSCam. Το κανάλι μπορεί να σταματήσει για λίγα δευτερόλεπτα."
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"Το OSCam λειτουργεί μόνο για ανάγνωση, αλλά αυτό δεν γράφεται στο\n"
+"%s\n"
+"\n"
+"Επανεκκίνηση του OSCam για να διαβάσει ξανά το αρχείο;"
+
+msgid "Changes are now allowed"
+msgstr "Οι αλλαγές επιτρέπονται τώρα"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr ""
+"Το oscam.conf είναι έτοιμο, αλλά το OSCam πρέπει να επανεκκινηθεί από τον "
+"διαχειριστή softcam του δέκτη."
+
+msgid "Allow changes"
+msgstr "Να επιτρέπονται αλλαγές"
+
+msgid "Read only   MENU: find"
+msgstr "Μόνο ανάγνωση   MENU: εύρεση"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "Το OSCam είναι μόνο για ανάγνωση: MENU, Να επιτρέπονται αλλαγές"
+
+msgid "Not loaded"
+msgstr "Δεν φορτώθηκε"
+
+msgid "The card does not list single packages"
+msgstr "Η κάρτα δεν αναφέρει τα πακέτα ένα προς ένα"
+
+msgid "Card %s"
+msgstr "Κάρτα %s"
+
+msgid "running"
+msgstr "λειτουργεί"
+
+msgid "stopped"
+msgstr "σταματημένο"
+
+msgid "no web interface"
+msgstr "χωρίς web interface"
+
+msgid "Look for updates when it opens"
+msgstr "Αναζήτηση ενημερώσεων στο άνοιγμα"
+
+msgid "GitHub cannot be reached."
+msgstr "Το GitHub δεν είναι προσβάσιμο."
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr ""
+"Το πιστοποιητικό του GitHub δεν μπορεί να ελεγχθεί. Ελέγξτε την ημερομηνία "
+"του δέκτη ή εγκαταστήστε το ca-certificates."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "Το πακέτο που κατέβηκε δεν είναι πλήρες. Δοκιμάστε αργότερα."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "Τα αρχεία δεν μπορούν να γραφτούν. Ελέγξτε τον ελεύθερο χώρο."
+
+msgid "Updates"
+msgstr "Ενημερώσεις"
+
+msgid "OscamManager %s is the latest version."
+msgstr "Το OscamManager %s είναι η τελευταία έκδοση."
+
+msgid "Looking for updates..."
+msgstr "Αναζήτηση ενημερώσεων..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "Το OscamManager %s είναι διαθέσιμο, έχετε το %s."
+
+msgid "Update now?"
+msgstr "Ενημέρωση τώρα;"
+
+msgid "Not updated: version %s stays."
+msgstr "Δεν ενημερώθηκε: μένει η έκδοση %s."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "Το OscamManager %s εγκαταστάθηκε. Επανεκκίνηση του GUI τώρα;"
+
+msgid "Installing the update..."
+msgstr "Εγκατάσταση της ενημέρωσης..."
+
+msgid "Look for updates"
+msgstr "Αναζήτηση ενημερώσεων"
+
+msgid "Whole receiver"
+msgstr "Όλος ο δέκτης"
+
+msgid "Server"
+msgstr "Διακομιστής"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+"Το plugin δεν ξέρει πώς ξεκινά αυτό το OSCam. Ξεκινήστε το μία φορά από τον "
+"διαχειριστή softcam του δέκτη: μετά θα μπορεί και το plugin."
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr ""
+"Το OSCam ξεκίνησε, αλλά το web interface δεν απαντά. Ελέγξτε το httpport στο"
+" oscam.conf."
+
+msgid "Start it again from the main menu, red key"
+msgstr "Ξεκινήστε το ξανά από το κύριο μενού, κόκκινο πλήκτρο"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Τερματισμός του OSCam;\n"
+"Όλοι οι πελάτες θα αποσυνδεθούν."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "Το OSCam δεν απαντά: το κόκκινο το ξεκινά"
+
+msgid "OSCam is running"
+msgstr "Το OSCam λειτουργεί"
+
+msgid "OSCam is starting..."
+msgstr "Το OSCam ξεκινά..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Ονόματα και διευθύνσεις κρυφά, εκτός από τις φόρμες"
+
+msgid "Names and addresses are shown"
+msgstr "Ονόματα και διευθύνσεις ορατά"
+
+msgid "Start"
+msgstr "Εκκίνηση"
+
+msgid "Show names and addresses"
+msgstr "Εμφάνιση ονομάτων και διευθύνσεων"
+
+msgid "Hide names and addresses"
+msgstr "Απόκρυψη ονομάτων, διευθύνσεων"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr ""
+"Λειτουργεί άλλο OSCam. Σταματήστε το πρώτα: και τα δύο θα χρησιμοποιούσαν "
+"την ίδια κάρτα."
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Εκκίνηση του OSCam από\n"
+"%s;"
+
+msgid "How is OSCam started?"
+msgstr "Πώς ξεκινά το OSCam;"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"Σε αυτόν τον δέκτη λειτουργεί ήδη ένα OSCam, αλλά δεν βρέθηκε το web interface του.\n"
+"Ο φάκελός του και οι θύρες στις οποίες ακούει:\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Αυτό το OSCam λειτουργεί (PID %d) αλλά το web interface δεν απαντά στη θύρα %d (ακούει σε: %s).\n"
+"Ίσως άλλο OSCam χρησιμοποιεί αυτή τη θύρα: σταματήστε το ένα ή δώστε διαφορετικές τιμές httpport."
+
+msgid "Choose which OSCam to start"
+msgstr "Επιλογή του OSCam που θα ξεκινήσει"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam χωρίς web interface: το κόκκινο το επανεκκινεί"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"Το OSCam λειτουργεί ήδη, αλλά χωρίς web interface. Συμβαίνει όταν η θύρα ήταν πιασμένη στην εκκίνηση, για παράδειγμα από άλλο OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Επανεκκίνηση;"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "Από την επόμενη εκκίνηση ξεκινά μόνο ένα OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "Στην εκκίνηση ξεκινούν δύο OSCam και ενοχλούνται. Ποιο κρατάτε;"
+
+msgid "Softcam manager of the image: %s"
+msgstr "Διαχειριστής softcam του image: %s"
+
+msgid "Leave both"
+msgstr "Να μείνουν και τα δύο"
+
+msgid "Two OSCam start at boot"
+msgstr "Στην εκκίνηση ξεκινούν δύο OSCam"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Αυτό το OSCam φτιάχτηκε χωρίς web interface: το plugin χρειάζεται άλλη έκδοση.\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr ""
+"Το web interface μένει κλειστό: στο oscam.conf υπάρχει μόνο ένα από τα "
+"httpuser και httppwd. Τι κάνετε;"
+
+msgid "Write a password"
+msgstr "Πληκτρολόγηση κωδικού"
+
+msgid "Password of the web interface"
+msgstr "Κωδικός του web interface"
+
+msgid "No user and no password"
+msgstr "Χωρίς χρήστη και χωρίς κωδικό"
+
+msgid "Nothing"
+msgstr "Τίποτα"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"Το web interface είναι ανενεργό: λείπει το httpport στο\n"
+"%s/oscam.conf\n"
+"\n"
+"Ορισμός θύρας 8888 και επανεκκίνηση του OSCam;"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: %d bytes, OK"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX push / got / hit"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"
+
+msgid "offline"
+msgstr "offline"
+
+msgid "online"
+msgstr "online"
