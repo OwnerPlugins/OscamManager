@@ -97,6 +97,9 @@ msgstr "4. Utenti e lettori devono avere un gruppo in comune."
 msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
 msgstr "5. Log in diretta: not found vuol dire che nessun lettore ha quel canale, timeout che il lettore non ha risposto in tempo."
 
+msgid "A file kept elsewhere: choose Whole receiver and open its folder."
+msgstr "Un file che sta altrove: scegli Tutto il decoder e apri la sua cartella."
+
 msgid "A reader is a card slot, or an USB card reader."
 msgstr "Un lettore è uno slot per card, oppure un lettore di card USB."
 
@@ -135,6 +138,21 @@ msgstr "Avanzate"
 
 msgid "After this time, in milliseconds, the fallback readers are asked too."
 msgstr "Dopo questo tempo, in millisecondi, vengono interrogati anche i lettori di riserva."
+
+msgid "Allow changes"
+msgstr "Consenti modifiche"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"Su questo decoder è già acceso un OSCam, ma non trovo la sua webif.\n"
+"La sua cartella e le porte su cui ascolta:\n"
+"%s"
+
+msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgstr "Un altro OSCam è acceso. Prima fermalo: in due userebbero la stessa card."
 
 msgid "Answer not understood: OSCam may be too old"
 msgstr "Risposta non riconosciuta: OSCam forse è troppo vecchio"
@@ -176,6 +194,9 @@ msgstr "CacheEX push / got / hit"
 msgid "Cancel"
 msgstr "Annulla"
 
+msgid "Card %s"
+msgstr "Card %s"
+
 msgid "Card entitlements"
 msgstr "Diritti della card"
 
@@ -194,11 +215,17 @@ msgstr "Lettore del decoder, secondo slot"
 msgid "Card system"
 msgstr "Sistema della card"
 
+msgid "Changes are now allowed"
+msgstr "Ora le modifiche sono consentite"
+
 msgid "Channel"
 msgstr "Canale"
 
 msgid "Choose a file"
 msgstr "Scegli un file"
+
+msgid "Choose which OSCam to start"
+msgstr "Scegli quale OSCam avviare"
 
 msgid "Clear"
 msgstr "Svuota"
@@ -412,8 +439,14 @@ msgstr "Da cache"
 msgid "From the OSCam manual:"
 msgstr "Dal manuale di OSCam:"
 
+msgid "From the next boot only one OSCam starts"
+msgstr "Dal prossimo avvio parte un solo OSCam"
+
 msgid "Full screen"
 msgstr "Schermo intero"
+
+msgid "GitHub cannot be reached."
+msgstr "GitHub non è raggiungibile."
 
 msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
 msgstr "Barra verde e Card OK: la card funziona. Da inizializzare: la card non viene letta. Controlla che sia inserita nel verso giusto, poi device, detect e mhz."
@@ -430,11 +463,17 @@ msgstr "HELP spiega la schermata. In un modulo spiega l'opzione selezionata."
 msgid "HELP opens the right page from every screen"
 msgstr "HELP apre la pagina giusta da ogni schermata"
 
+msgid "Hide names and addresses"
+msgstr "Nascondi nomi e indirizzi"
+
 msgid "Highest number of connections of this user."
 msgstr "Numero massimo di connessioni di questo utente."
 
 msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
 msgstr "Come OSCam riceve il canale dal decoder. 0 va bene per quasi tutte le immagini."
+
+msgid "How is OSCam started?"
+msgstr "Come si avvia OSCam?"
 
 msgid "How long OSCam looks for an answer, in milliseconds."
 msgstr "Per quanto tempo OSCam cerca una risposta, in millisecondi."
@@ -469,6 +508,9 @@ msgstr "Importate: %s"
 msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
 msgstr "In un modulo: sinistra e destra cambiano il valore, OK apre la tastiera o l'elenco dei valori, verde salva, rosso annulla, blu rimette il valore predefinito."
 
+msgid "Installing the update..."
+msgstr "Installo l'aggiornamento..."
+
 msgid "Internal card slot 1"
 msgstr "Slot card interno 1"
 
@@ -498,6 +540,9 @@ msgstr "Ultimo tempo ECM"
 
 msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
 msgstr "Ultimo giorno in cui l'utente è valido, come AAAA-MM-GG. Vuoto: nessuna scadenza."
+
+msgid "Leave both"
+msgstr "Lascia tutti e due"
 
 msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
 msgstr "Permette di aggiornare la card tramite questo utente. 1: automatico. Oppure il nome di un lettore."
@@ -541,11 +586,17 @@ msgstr "Log svuotato"
 msgid "Long keys do not have to be typed. Write them in a text file, for example:"
 msgstr "Le chiavi lunghe non vanno scritte a mano. Mettile in un file di testo, per esempio:"
 
+msgid "Look for updates"
+msgstr "Cerca aggiornamenti"
+
+msgid "Look for updates when it opens"
+msgstr "Cerca aggiornamenti all'apertura"
+
+msgid "Looking for updates..."
+msgstr "Cerco aggiornamenti..."
+
 msgid "MENU: edit, template, import keys..."
 msgstr "MENU: modifica, template, importa chiavi..."
-
-msgid "MENU: find"
-msgstr "MENU: cerca"
 
 msgid "MENU: other commands"
 msgstr "MENU: altri comandi"
@@ -561,6 +612,9 @@ msgstr "Gestisce OSCam dalla TV"
 
 msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
 msgstr "Minimo per questo decoder: sezione DVB-API con enabled = sì, boxtype e user. Il template Questo decoder (DVB-API) li compila."
+
+msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
+msgstr "Più OSCam su questo decoder: il plugin segue quello che risponde. Server li mostra tutti."
 
 msgid "Mouse USB reader"
 msgstr "Lettore USB Mouse"
@@ -582,6 +636,12 @@ msgstr "Nome dell'utente in oscam.user usato da questo decoder."
 
 msgid "Name of the user. It must be unique."
 msgstr "Nome dell'utente. Deve essere unico."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Nomi e indirizzi nascosti, ma non nei moduli di modifica"
+
+msgid "Names and addresses are shown"
+msgstr "Nomi e indirizzi visibili"
 
 msgid "Needs init"
 msgstr "Da inizializzare"
@@ -640,11 +700,23 @@ msgstr "Nessuna statistica: serve il loadbalancer attivo"
 msgid "No template"
 msgstr "Nessun template"
 
+msgid "No user and no password"
+msgstr "Nessun utente e nessuna password"
+
 msgid "Normal speed of the card. Almost always 357."
 msgstr "Velocità normale della card. Quasi sempre 357."
 
 msgid "Not found"
 msgstr "Non trovato"
+
+msgid "Not loaded"
+msgstr "Non caricato"
+
+msgid "Not updated: version %s stays."
+msgstr "Non aggiornato: resta la versione %s."
+
+msgid "Nothing"
+msgstr "Niente"
 
 msgid "Nothing to save"
 msgstr "Niente da salvare"
@@ -676,6 +748,9 @@ msgstr "Configurazione OSCam"
 msgid "OSCam does not answer"
 msgstr "OSCam non risponde"
 
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam non risponde: il rosso lo avvia"
+
 msgid "OSCam does not disconnect the dvbapi client"
 msgstr "OSCam non scollega il client dvbapi"
 
@@ -688,11 +763,72 @@ msgstr "Cartella OSCam (automatica)"
 msgid "OSCam folder (chosen by you)"
 msgstr "Cartella OSCam (scelta da te)"
 
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam è già acceso, ma senza webif. Succede quando la sua porta era occupata mentre partiva, per esempio da un altro OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Lo riavvio?"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam è in sola lettura e rifiuta ogni modifica.\n"
+"Su quel decoder metti httpreadonly = 0 nella sezione [webif] di oscam.conf, poi riavvia OSCam."
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam in sola lettura: MENU, Consenti modifiche"
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam è in sola lettura: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Consentire le modifiche? Il plugin scrive 0 e riavvia OSCam. Il canale può fermarsi per qualche secondo."
+
 msgid "OSCam is restarting"
 msgstr "OSCam si sta riavviando"
 
+msgid "OSCam is running"
+msgstr "OSCam è acceso"
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam lavora in sola lettura, ma questo non è scritto in\n"
+"%s\n"
+"\n"
+"Riavviare OSCam, così rilegge il file?"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam acceso ma senza webif: il rosso lo riavvia"
+
 msgid "OSCam is shutting down"
 msgstr "OSCam si sta arrestando"
+
+msgid "OSCam is starting..."
+msgstr "OSCam si sta avviando..."
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam è ancora in sola lettura: non usa il file\n"
+"%s"
 
 msgid "OSCam memory"
 msgstr "Memoria OSCam"
@@ -708,6 +844,12 @@ msgstr "OSCam rifiuta questo indirizzo: controlla httpallowed"
 
 msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
 msgstr "OSCam riscrive oscam.server e oscam.user quando attivi o disattivi lettori e utenti: le opzioni che non conosce si perdono."
+
+msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Se il plugin non l'ha mai visto acceso, mostra gli script e i programmi che trova e scegli tu."
+
+msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
+msgstr "OSCam è stato avviato, ma la sua webif non risponde. Controlla httpport in oscam.conf."
 
 msgid "OSCam, and the manual shown by the HELP key"
 msgstr "OSCam e il manuale mostrato dal tasto HELP"
@@ -727,6 +869,15 @@ msgstr "Un solo lettore attivo per ogni slot."
 msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
 msgstr "Apri il lettore, MENU, Importa chiavi da file. La lunghezza viene controllata prima di salvare: OSCam scarta senza avvisare le chiavi di lunghezza sbagliata."
 
+msgid "OscamManager %s is available, you have %s."
+msgstr "È disponibile OscamManager %s, tu hai la %s."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "OscamManager %s è installato. Riavviare la GUI adesso?"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s è l'ultima versione."
+
 msgid "OscamStatus, from which the server list format comes"
 msgstr "OscamStatus, da cui viene il formato della lista server"
 
@@ -739,6 +890,9 @@ msgstr "Password (httppwd)"
 msgid "Password of the user."
 msgstr "Password dell'utente."
 
+msgid "Password of the web interface"
+msgstr "Password della webif"
+
 msgid "Password of the web interface."
 msgstr "Password della webif."
 
@@ -750,6 +904,9 @@ msgstr "In pausa"
 
 msgid "Phoenix / mouse reader on a USB serial adapter"
 msgstr "Lettore Phoenix / mouse su adattatore USB seriale"
+
+msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
+msgstr "Foto per un forum: MENU, Nascondi nomi e indirizzi. I moduli di modifica mostrano comunque i dati veri."
 
 msgid "Plugin settings"
 msgstr "Impostazioni plugin"
@@ -780,6 +937,9 @@ msgstr "Metti i tuoi file .template nella cartella qui sopra"
 
 msgid "Read again"
 msgstr "Rileggi"
+
+msgid "Read only   MENU: find"
+msgstr "Sola lettura   MENU: cerca"
 
 msgid "Read the card again"
 msgstr "Rileggi la card"
@@ -935,6 +1095,9 @@ msgstr "Sezione"
 msgid "Serial USB reader, change the device if needed"
 msgstr "Lettore USB seriale, cambia il device se serve"
 
+msgid "Server"
+msgstr "Server"
+
 msgid "Server profile"
 msgstr "Profilo server"
 
@@ -959,6 +1122,9 @@ msgstr "Anche scaduti"
 msgid "Show in the extensions menu"
 msgstr "Mostra nel menu estensioni"
 
+msgid "Show names and addresses"
+msgstr "Mostra nomi e indirizzi"
+
 msgid "Show only the lines with"
 msgstr "Mostra solo le righe con"
 
@@ -967,6 +1133,13 @@ msgstr "Mostra picon"
 
 msgid "Shut down OSCam"
 msgstr "Arresta OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Spegnere OSCam?\n"
+"Tutti i client verranno disconnessi."
 
 msgid ""
 "Shut down OSCam?\n"
@@ -993,8 +1166,24 @@ msgstr "Riduci"
 msgid "Smargo USB reader"
 msgstr "Lettore USB Smargo"
 
+msgid "Softcam manager of the image: %s"
+msgstr "Gestore softcam dell'immagine: %s"
+
 msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
 msgstr "Velocità del lettore. 357 è il valore normale. Troppo alta: la card risponde male."
+
+msgid "Start"
+msgstr "Avvia"
+
+msgid "Start it again from the main menu, red key"
+msgstr "Si riavvia dal menu principale, tasto rosso"
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Avviare l'OSCam di\n"
+"%s?"
 
 msgid "Started"
 msgstr "Avviato"
@@ -1029,11 +1218,20 @@ msgstr "Prova"
 msgid "The OSCam manual says nothing about this option."
 msgstr "Il manuale di OSCam non dice niente su questa opzione."
 
+msgid "The card does not list single packages"
+msgstr "La card non elenca singoli pacchetti"
+
+msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgstr "Il certificato di GitHub non si può verificare. Controlla la data del decoder, oppure installa ca-certificates."
+
 msgid "The client is no longer connected"
 msgstr "Il client non è più collegato"
 
 msgid "The colour keys act on the selected row. What they do is written at the bottom."
 msgstr "I tasti colorati agiscono sulla riga selezionata. In basso è scritto cosa fanno."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "Il pacchetto scaricato non è completo. Riprova più tardi."
 
 msgid "The entry is no longer there: open the list again"
 msgstr "La voce non c'è più: riapri l'elenco"
@@ -1044,11 +1242,17 @@ msgstr "Il file ha %d cifre esadecimali: OSCam non ha chiavi di questa lunghezza
 msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
 msgstr "I file sono sempre quelli che OSCam sta usando: non c'è niente da importare. La loro cartella è scritta sotto Configurazione OSCam e File. Se il plugin non la trova, impostala con MENU, Impostazioni plugin."
 
+msgid "The files cannot be written. Look at the free space."
+msgstr "Impossibile scrivere i file. Controlla lo spazio libero."
+
 msgid "The name %s is already in use"
 msgstr "Il nome %s è già in uso"
 
 msgid "The plugin contains no keys."
 msgstr "Il plugin non contiene chiavi."
+
+msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
+msgstr "Il plugin non sa come avviare questo OSCam. Avvialo una volta dal gestore softcam del decoder: poi potrà farlo anche il plugin."
 
 msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
 msgstr "Il plugin parla con OSCam attraverso la sua webif. Su questo decoder indirizzo, porta e password vengono letti da oscam.conf: non c'è niente da impostare."
@@ -1059,8 +1263,22 @@ msgstr "Il server in uso non si può eliminare"
 msgid "The web interface answered with error %s"
 msgstr "La webif ha risposto con l'errore %s"
 
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"La webif è spenta: manca httpport in\n"
+"%s/oscam.conf\n"
+"\n"
+"Imposto la porta 8888 e riavvio OSCam?"
+
 msgid "The web interface is read only (httpreadonly)"
 msgstr "La webif è in sola lettura (httpreadonly)"
+
+msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
+msgstr "La webif resta chiusa: in oscam.conf c'è solo uno tra httpuser e httppwd. Cosa fai?"
 
 msgid "There is no oscam.conf in %s"
 msgstr "In %s non c'è oscam.conf"
@@ -1070,6 +1288,20 @@ msgstr "In questo file non c'è un template"
 
 msgid "This OSCam does not manage the file %s"
 msgstr "Questo OSCam non gestisce il file %s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Questo OSCam è acceso (PID %d) ma la sua webif non risponde sulla porta %d (ascolta su: %s).\n"
+"Forse quella porta la usa già un altro OSCam: fermane uno dei due, oppure dai due valori httpport diversi."
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Questo OSCam è stato compilato senza webif: al plugin serve un'altra versione.\n"
+"%s"
 
 msgid "This folder is empty"
 msgstr "La cartella è vuota"
@@ -1098,11 +1330,17 @@ msgstr "Tempo sul canale"
 msgid "Tivusat card"
 msgstr "Card Tivùsat"
 
-msgid "To change something the web interface must not be read only: httpreadonly = 0."
-msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpreadonly = 0."
+msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
+msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpreadonly = 0. Se lo è, il plugin propone di cambiarlo."
 
 msgid "To go back: open the file, MENU, Restore backup, then blue to save."
 msgstr "Per tornare indietro: apri il file, MENU, Ripristina il backup, poi blu per salvare."
+
+msgid "Two OSCam start at boot"
+msgstr "All'accensione partono due OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "All'accensione partono due OSCam e si disturbano. Quale tieni?"
 
 msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
 msgstr "Tipo di lettore. internal: slot del decoder. smargo, smartreader, mouse: lettori USB."
@@ -1122,8 +1360,17 @@ msgstr "Sbloccare tutti gli indirizzi?"
 msgid "Unknown"
 msgstr "Sconosciuto"
 
+msgid "Update now?"
+msgstr "Aggiornare adesso?"
+
+msgid "Updates"
+msgstr "Aggiornamenti"
+
 msgid "Updates of the card while watching. 1: yes."
 msgstr "Aggiornamento della card mentre guardi. 1: sì."
+
+msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
+msgstr "Aggiornamenti: il plugin li cerca su GitHub una volta al giorno e chiede prima di installare. A mano: MENU, Cerca aggiornamenti."
 
 msgid "User"
 msgstr "Utente"
@@ -1158,6 +1405,12 @@ msgstr "Cosa può vedere l'utente con un programma monitor. 0: niente."
 msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
 msgstr "Dove si trova il lettore: /dev/sci0 e /dev/sci1 per gli slot interni, /dev/ttyUSB0 per molti lettori USB."
 
+msgid "Whole receiver"
+msgstr "Tutto il decoder"
+
+msgid "Write a password"
+msgstr "Scrivi una password"
+
 msgid "Written"
 msgstr "Scritti"
 
@@ -1188,6 +1441,9 @@ msgstr "sinistra"
 msgid "left / right: page"
 msgstr "sinistra / destra: pagina"
 
+msgid "no web interface"
+msgstr "senza webif"
+
 msgid "not set"
 msgstr "non impostato"
 
@@ -1203,6 +1459,9 @@ msgstr "attivo"
 msgid "online"
 msgstr "online"
 
+msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgstr "oscam.conf è pronto, ma OSCam va riavviato dal gestore softcam del decoder."
+
 msgid "oscam.conf not found: MENU, Plugin settings"
 msgstr "oscam.conf non trovato: MENU, Impostazioni plugin"
 
@@ -1215,8 +1474,14 @@ msgstr "lettore"
 msgid "right"
 msgstr "destra"
 
+msgid "running"
+msgstr "in funzione"
+
 msgid "services"
 msgstr "servizi"
+
+msgid "stopped"
+msgstr "fermo"
 
 msgid "the idea, and the picon lookup"
 msgstr "l'idea e la ricerca dei picon"
@@ -1254,305 +1519,25 @@ msgstr "sì: l'utente non può collegarsi."
 msgid "yours"
 msgstr "tuo"
 
-#, python-format
-msgid ""
-"OSCam is still read only: it does not use the file\n"
-"%s"
-msgstr ""
-"OSCam è ancora in sola lettura: non usa il file\n"
-"%s"
+#~ msgid "MENU: find"
+#~ msgstr "MENU: cerca"
 
-msgid ""
-"OSCam is read only and refuses every change.\n"
-"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
-msgstr ""
-"OSCam è in sola lettura e rifiuta ogni modifica.\n"
-"Su quel decoder metti httpreadonly = 0 nella sezione [webif] di oscam.conf, poi riavvia OSCam."
+#~ msgid "To change something the web interface must not be read only: httpreadonly = 0."
+#~ msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpreadonly = 0."
+
+#~ msgid "Not running: start it from the softcam manager of the receiver"
+#~ msgstr "È fermo: avvialo dal gestore softcam del decoder"
 
 #, python-format
-msgid ""
-"OSCam is read only: httpreadonly = 1 in\n"
-"%s\n"
-"\n"
-"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
-msgstr ""
-"OSCam è in sola lettura: httpreadonly = 1 in\n"
-"%s\n"
-"\n"
-"Consentire le modifiche? Il plugin scrive 0 e riavvia OSCam. Il canale può fermarsi per qualche secondo."
-
-#, python-format
-msgid ""
-"OSCam is running read only, but this is not written in\n"
-"%s\n"
-"\n"
-"Restart OSCam, so it reads the file again?"
-msgstr ""
-"OSCam lavora in sola lettura, ma questo non è scritto in\n"
-"%s\n"
-"\n"
-"Riavviare OSCam, così rilegge il file?"
-
-msgid "Changes are now allowed"
-msgstr "Ora le modifiche sono consentite"
-
-msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
-msgstr "oscam.conf è pronto, ma OSCam va riavviato dal gestore softcam del decoder."
-
-msgid "Allow changes"
-msgstr "Consenti modifiche"
-
-msgid "Read only   MENU: find"
-msgstr "Sola lettura   MENU: cerca"
-
-msgid "OSCam is read only: MENU, Allow changes"
-msgstr "OSCam in sola lettura: MENU, Consenti modifiche"
-
-msgid "Not loaded"
-msgstr "Non caricato"
-
-msgid "The card does not list single packages"
-msgstr "La card non elenca singoli pacchetti"
-
-#, python-format
-msgid "Card %s"
-msgstr "Card %s"
-
-msgid "running"
-msgstr "in funzione"
-
-msgid "stopped"
-msgstr "fermo"
-
-msgid "Not running: start it from the softcam manager of the receiver"
-msgstr "È fermo: avvialo dal gestore softcam del decoder"
-
-msgid "no web interface"
-msgstr "senza webif"
-
-#, python-format
-msgid ""
-"This OSCam is running (PID %d) but its web interface does not answer on port %d.\n"
-"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
-msgstr ""
-"Questo OSCam è acceso (PID %d) ma la sua webif non risponde sulla porta %d.\n"
-"Forse la porta è già usata da un altro OSCam: fermane uno, oppure metti valori diversi in httpport."
-
-msgid "Look for updates when it opens"
-msgstr "Cerca aggiornamenti all'apertura"
-
-msgid "GitHub cannot be reached."
-msgstr "GitHub non è raggiungibile."
-
-msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
-msgstr "Il certificato di GitHub non si può verificare. Controlla la data del decoder, oppure installa ca-certificates."
-
-msgid "The downloaded package is not complete. Try again later."
-msgstr "Il pacchetto scaricato non è completo. Riprova più tardi."
-
-msgid "The files cannot be written. Look at the free space."
-msgstr "Impossibile scrivere i file. Controlla lo spazio libero."
-
-msgid "Updates"
-msgstr "Aggiornamenti"
-
-#, python-format
-msgid "OscamManager %s is the latest version."
-msgstr "OscamManager %s è l'ultima versione."
-
-msgid "Looking for updates..."
-msgstr "Cerco aggiornamenti..."
-
-#, python-format
-msgid "OscamManager %s is available, you have %s."
-msgstr "È disponibile OscamManager %s, tu hai la %s."
-
-msgid "Update now?"
-msgstr "Aggiornare adesso?"
-
-#, python-format
-msgid "Not updated: version %s stays."
-msgstr "Non aggiornato: resta la versione %s."
-
-#, python-format
-msgid "OscamManager %s is installed. Restart the GUI now?"
-msgstr "OscamManager %s è installato. Riavviare la GUI adesso?"
-
-msgid "Installing the update..."
-msgstr "Installo l'aggiornamento..."
-
-msgid "Look for updates"
-msgstr "Cerca aggiornamenti"
-
-msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
-msgstr "Aggiornamenti: il plugin li cerca su GitHub una volta al giorno e chiede prima di installare. A mano: MENU, Cerca aggiornamenti."
-
-msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
-msgstr "Per modificare qualcosa la webif non deve essere in sola lettura: httpreadonly = 0. Se lo è, il plugin propone di cambiarlo."
-
-msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
-msgstr "Più OSCam su questo decoder: il plugin segue quello che risponde. Server li mostra tutti."
-
-msgid "Whole receiver"
-msgstr "Tutto il decoder"
-
-msgid "A file kept elsewhere: choose Whole receiver and open its folder."
-msgstr "Un file che sta altrove: scegli Tutto il decoder e apri la sua cartella."
-
-msgid "Server"
-msgstr "Server"
-
-msgid "An OSCam is already running on this receiver, but its web interface does not answer here. Look at Servers, or stop it from the softcam manager."
-msgstr "Su questo decoder è già acceso un OSCam, ma la sua webif non risponde qui. Guarda in Server, oppure fermalo dal gestore softcam."
-
-msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
-msgstr "Il plugin non sa come avviare questo OSCam. Avvialo una volta dal gestore softcam del decoder: poi potrà farlo anche il plugin."
-
-msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
-msgstr "OSCam è stato avviato, ma la sua webif non risponde. Controlla httpport in oscam.conf."
-
-msgid "Start it again from the main menu, red key"
-msgstr "Si riavvia dal menu principale, tasto rosso"
-
-msgid ""
-"Shut down OSCam?\n"
-"All clients will be disconnected."
-msgstr ""
-"Spegnere OSCam?\n"
-"Tutti i client verranno disconnessi."
-
-msgid "OSCam does not answer: red starts it"
-msgstr "OSCam non risponde: il rosso lo avvia"
-
-msgid "OSCam is running"
-msgstr "OSCam è acceso"
-
-msgid "OSCam is starting..."
-msgstr "OSCam si sta avviando..."
-
-msgid "Names and addresses are hidden, not in the forms to edit"
-msgstr "Nomi e indirizzi nascosti, ma non nei moduli di modifica"
-
-msgid "Names and addresses are shown"
-msgstr "Nomi e indirizzi visibili"
-
-msgid "Start"
-msgstr "Avvia"
-
-msgid "Show names and addresses"
-msgstr "Mostra nomi e indirizzi"
-
-msgid "Hide names and addresses"
-msgstr "Nascondi nomi e indirizzi"
-
-msgid "Another OSCam is running. Stop it first: two of them would use the same card."
-msgstr "Un altro OSCam è acceso. Prima fermalo: in due userebbero la stessa card."
-
-#, python-format
-msgid ""
-"Start the OSCam of\n"
-"%s?"
-msgstr ""
-"Avviare l'OSCam di\n"
-"%s?"
-
-msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. The plugin must have seen it running once."
-msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Il plugin deve averlo visto acceso almeno una volta."
-
-msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
-msgstr "Foto per un forum: MENU, Nascondi nomi e indirizzi. I moduli di modifica mostrano comunque i dati veri."
-
-msgid "How is OSCam started?"
-msgstr "Come si avvia OSCam?"
-
-msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
-msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Se il plugin non l'ha mai visto acceso, mostra gli script e i programmi che trova e scegli tu."
-
-#, python-format
-msgid ""
-"An OSCam is already running on this receiver, but its web interface was not found.\n"
-"Its folder and the ports on which it listens:\n"
-"%s"
-msgstr ""
-"Su questo decoder è già acceso un OSCam, ma non trovo la sua webif.\n"
-"La sua cartella e le porte su cui ascolta:\n"
-"%s"
-
-#, python-format
-msgid ""
-"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
-"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
-msgstr ""
-"Questo OSCam è acceso (PID %d) ma la sua webif non risponde sulla porta %d (ascolta su: %s).\n"
-"Forse quella porta la usa già un altro OSCam: fermane uno dei due, oppure dai due valori httpport diversi."
-
-msgid "Choose which OSCam to start"
-msgstr "Scegli quale OSCam avviare"
-
-msgid "OSCam is running without web interface: red starts it again"
-msgstr "OSCam acceso ma senza webif: il rosso lo riavvia"
-
-#, python-format
-msgid ""
-"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
-"\n"
-"%s\n"
-"\n"
-"Start it again?"
-msgstr ""
-"OSCam è già acceso, ma senza webif. Succede quando la sua porta era occupata mentre partiva, per esempio da un altro OSCam.\n"
-"\n"
-"%s\n"
-"\n"
-"Lo riavvio?"
-
-msgid "From the next boot only one OSCam starts"
-msgstr "Dal prossimo avvio parte un solo OSCam"
-
-msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
-msgstr "All'accensione partono due OSCam e si disturbano. Quale tieni?"
-
-#, python-format
-msgid "Softcam manager of the image: %s"
-msgstr "Gestore softcam dell'immagine: %s"
-
-msgid "Leave both"
-msgstr "Lascia tutti e due"
-
-msgid "Two OSCam start at boot"
-msgstr "All'accensione partono due OSCam"
-
-#, python-format
-msgid ""
-"This OSCam was built without web interface: the plugin needs another version of it.\n"
-"%s"
-msgstr ""
-"Questo OSCam è stato compilato senza webif: al plugin serve un'altra versione.\n"
-"%s"
-
-msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
-msgstr "La webif resta chiusa: in oscam.conf c'è solo uno tra httpuser e httppwd. Cosa fai?"
-
-msgid "Write a password"
-msgstr "Scrivi una password"
-
-msgid "Password of the web interface"
-msgstr "Password della webif"
-
-msgid "No user and no password"
-msgstr "Nessun utente e nessuna password"
-
-msgid "Nothing"
-msgstr "Niente"
-
-#, python-format
-msgid ""
-"The web interface is off: httpport is missing in\n"
-"%s/oscam.conf\n"
-"\n"
-"Set port 8888 and start OSCam again?"
-msgstr ""
-"La webif è spenta: manca httpport in\n"
-"%s/oscam.conf\n"
-"\n"
-"Imposto la porta 8888 e riavvio OSCam?"
+#~ msgid ""
+#~ "This OSCam is running (PID %d) but its web interface does not answer on port %d.\n"
+#~ "Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+#~ msgstr ""
+#~ "Questo OSCam è acceso (PID %d) ma la sua webif non risponde sulla porta %d.\n"
+#~ "Forse la porta è già usata da un altro OSCam: fermane uno, oppure metti valori diversi in httpport."
+
+#~ msgid "An OSCam is already running on this receiver, but its web interface does not answer here. Look at Servers, or stop it from the softcam manager."
+#~ msgstr "Su questo decoder è già acceso un OSCam, ma la sua webif non risponde qui. Guarda in Server, oppure fermalo dal gestore softcam."
+
+#~ msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. The plugin must have seen it running once."
+#~ msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Il plugin deve averlo visto acceso almeno una volta."

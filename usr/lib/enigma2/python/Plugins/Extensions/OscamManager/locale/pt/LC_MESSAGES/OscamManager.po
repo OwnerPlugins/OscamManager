@@ -97,6 +97,9 @@ msgstr ""
 msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
 msgstr ""
 
+msgid "A file kept elsewhere: choose Whole receiver and open its folder."
+msgstr ""
+
 msgid "A reader is a card slot, or an USB card reader."
 msgstr ""
 
@@ -136,6 +139,18 @@ msgstr ""
 msgid "After this time, in milliseconds, the fallback readers are asked too."
 msgstr ""
 
+msgid "Allow changes"
+msgstr ""
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+
+msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgstr ""
+
 msgid "Answer not understood: OSCam may be too old"
 msgstr ""
 
@@ -148,7 +163,9 @@ msgstr ""
 msgid "Apply a template"
 msgstr ""
 
-msgid "Apply the template %s?\nIt changes: %s"
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
 msgstr ""
 
 msgid "Ask before commands"
@@ -172,6 +189,9 @@ msgstr ""
 msgid "Cancel"
 msgstr "Cancelar"
 
+msgid "Card %s"
+msgstr ""
+
 msgid "Card entitlements"
 msgstr ""
 
@@ -190,10 +210,16 @@ msgstr ""
 msgid "Card system"
 msgstr ""
 
+msgid "Changes are now allowed"
+msgstr ""
+
 msgid "Channel"
 msgstr ""
 
 msgid "Choose a file"
+msgstr ""
+
+msgid "Choose which OSCam to start"
 msgstr ""
 
 msgid "Clear"
@@ -292,7 +318,9 @@ msgstr ""
 msgid "Disable the reader %s?"
 msgstr ""
 
-msgid "Disable the user %s?\nIt will be disconnected."
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
 msgstr ""
 
 msgid "Disabled"
@@ -301,7 +329,9 @@ msgstr ""
 msgid "Disconnect"
 msgstr ""
 
-msgid "Disconnect %s?\nThe client may connect again by itself."
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
 msgstr ""
 
 msgid "Distance from the edge"
@@ -400,7 +430,13 @@ msgstr ""
 msgid "From the OSCam manual:"
 msgstr ""
 
+msgid "From the next boot only one OSCam starts"
+msgstr ""
+
 msgid "Full screen"
+msgstr ""
+
+msgid "GitHub cannot be reached."
 msgstr ""
 
 msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
@@ -418,10 +454,16 @@ msgstr ""
 msgid "HELP opens the right page from every screen"
 msgstr ""
 
+msgid "Hide names and addresses"
+msgstr ""
+
 msgid "Highest number of connections of this user."
 msgstr ""
 
 msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
+msgstr ""
+
+msgid "How is OSCam started?"
 msgstr ""
 
 msgid "How long OSCam looks for an answer, in milliseconds."
@@ -457,6 +499,9 @@ msgstr ""
 msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
 msgstr ""
 
+msgid "Installing the update..."
+msgstr ""
+
 msgid "Internal card slot 1"
 msgstr ""
 
@@ -485,6 +530,9 @@ msgid "Last ECM time"
 msgstr ""
 
 msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
+msgstr ""
+
+msgid "Leave both"
 msgstr ""
 
 msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
@@ -529,10 +577,16 @@ msgstr ""
 msgid "Long keys do not have to be typed. Write them in a text file, for example:"
 msgstr ""
 
-msgid "MENU: edit, template, import keys..."
+msgid "Look for updates"
 msgstr ""
 
-msgid "MENU: find"
+msgid "Look for updates when it opens"
+msgstr ""
+
+msgid "Looking for updates..."
+msgstr ""
+
+msgid "MENU: edit, template, import keys..."
 msgstr ""
 
 msgid "MENU: other commands"
@@ -548,6 +602,9 @@ msgid "Manages OSCam from the TV"
 msgstr ""
 
 msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
+msgstr ""
+
+msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
 msgstr ""
 
 msgid "Mouse USB reader"
@@ -569,6 +626,12 @@ msgid "Name of the user in oscam.user that this receiver uses."
 msgstr ""
 
 msgid "Name of the user. It must be unique."
+msgstr ""
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr ""
+
+msgid "Names and addresses are shown"
 msgstr ""
 
 msgid "Needs init"
@@ -628,10 +691,22 @@ msgstr ""
 msgid "No template"
 msgstr ""
 
+msgid "No user and no password"
+msgstr ""
+
 msgid "Normal speed of the card. Almost always 357."
 msgstr ""
 
 msgid "Not found"
+msgstr ""
+
+msgid "Not loaded"
+msgstr ""
+
+msgid "Not updated: version %s stays."
+msgstr ""
+
+msgid "Nothing"
 msgstr ""
 
 msgid "Nothing to save"
@@ -664,6 +739,9 @@ msgstr ""
 msgid "OSCam does not answer"
 msgstr ""
 
+msgid "OSCam does not answer: red starts it"
+msgstr ""
+
 msgid "OSCam does not disconnect the dvbapi client"
 msgstr ""
 
@@ -676,10 +754,54 @@ msgstr ""
 msgid "OSCam folder (chosen by you)"
 msgstr ""
 
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr ""
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+
 msgid "OSCam is restarting"
 msgstr ""
 
+msgid "OSCam is running"
+msgstr ""
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr ""
+
 msgid "OSCam is shutting down"
+msgstr ""
+
+msgid "OSCam is starting..."
+msgstr ""
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
 msgstr ""
 
 msgid "OSCam memory"
@@ -695,6 +817,12 @@ msgid "OSCam refuses this address: check httpallowed"
 msgstr ""
 
 msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
+msgstr ""
+
+msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgstr ""
+
+msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
 msgstr ""
 
 msgid "OSCam, and the manual shown by the HELP key"
@@ -715,6 +843,15 @@ msgstr ""
 msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
 msgstr ""
 
+msgid "OscamManager %s is available, you have %s."
+msgstr ""
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr ""
+
+msgid "OscamManager %s is the latest version."
+msgstr ""
+
 msgid "OscamStatus, from which the server list format comes"
 msgstr ""
 
@@ -727,6 +864,9 @@ msgstr ""
 msgid "Password of the user."
 msgstr ""
 
+msgid "Password of the web interface"
+msgstr ""
+
 msgid "Password of the web interface."
 msgstr ""
 
@@ -737,6 +877,9 @@ msgid "Paused"
 msgstr ""
 
 msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr ""
+
+msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
 msgstr ""
 
 msgid "Plugin settings"
@@ -767,6 +910,9 @@ msgid "Put your own .template files in the folder above"
 msgstr ""
 
 msgid "Read again"
+msgstr ""
+
+msgid "Read only   MENU: find"
 msgstr ""
 
 msgid "Read the card again"
@@ -835,7 +981,9 @@ msgstr ""
 msgid "Remote control"
 msgstr ""
 
-msgid "Replace the content of %s with\n%s?"
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
 msgstr ""
 
 msgid "Reset stats"
@@ -865,7 +1013,9 @@ msgstr "Reiniciar"
 msgid "Restart OSCam"
 msgstr ""
 
-msgid "Restart OSCam?\nAll clients will be disconnected."
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
 msgstr ""
 
 msgid "Restart and shutdown"
@@ -883,7 +1033,9 @@ msgstr ""
 msgid "Save"
 msgstr "Guardar"
 
-msgid "Save %s?\nThe previous version is kept as a backup."
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
 msgstr ""
 
 msgid "Save as template (without keys)"
@@ -892,7 +1044,9 @@ msgstr ""
 msgid "Saved"
 msgstr ""
 
-msgid "Saved. The changes become active when OSCam restarts.\nRestart it now?"
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
 msgstr ""
 
 msgid "Saving..."
@@ -905,6 +1059,9 @@ msgid "Section"
 msgstr ""
 
 msgid "Serial USB reader, change the device if needed"
+msgstr ""
+
+msgid "Server"
 msgstr ""
 
 msgid "Server profile"
@@ -931,6 +1088,9 @@ msgstr ""
 msgid "Show in the extensions menu"
 msgstr ""
 
+msgid "Show names and addresses"
+msgstr ""
+
 msgid "Show only the lines with"
 msgstr ""
 
@@ -940,7 +1100,14 @@ msgstr ""
 msgid "Shut down OSCam"
 msgstr ""
 
-msgid "Shut down OSCam?\nAll clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
 msgstr ""
 
 msgid "Side of the panel"
@@ -961,7 +1128,21 @@ msgstr ""
 msgid "Smargo USB reader"
 msgstr ""
 
+msgid "Softcam manager of the image: %s"
+msgstr ""
+
 msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Start it again from the main menu, red key"
+msgstr ""
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
 msgstr ""
 
 msgid "Started"
@@ -997,10 +1178,19 @@ msgstr ""
 msgid "The OSCam manual says nothing about this option."
 msgstr ""
 
+msgid "The card does not list single packages"
+msgstr ""
+
+msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgstr ""
+
 msgid "The client is no longer connected"
 msgstr ""
 
 msgid "The colour keys act on the selected row. What they do is written at the bottom."
+msgstr ""
+
+msgid "The downloaded package is not complete. Try again later."
 msgstr ""
 
 msgid "The entry is no longer there: open the list again"
@@ -1012,10 +1202,16 @@ msgstr ""
 msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
 msgstr ""
 
+msgid "The files cannot be written. Look at the free space."
+msgstr ""
+
 msgid "The name %s is already in use"
 msgstr ""
 
 msgid "The plugin contains no keys."
+msgstr ""
+
+msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
 msgstr ""
 
 msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
@@ -1027,7 +1223,17 @@ msgstr ""
 msgid "The web interface answered with error %s"
 msgstr ""
 
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+
 msgid "The web interface is read only (httpreadonly)"
+msgstr ""
+
+msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
 msgstr ""
 
 msgid "There is no oscam.conf in %s"
@@ -1037,6 +1243,16 @@ msgid "There is no template in this file"
 msgstr ""
 
 msgid "This OSCam does not manage the file %s"
+msgstr ""
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
 msgstr ""
 
 msgid "This folder is empty"
@@ -1066,10 +1282,16 @@ msgstr ""
 msgid "Tivusat card"
 msgstr ""
 
-msgid "To change something the web interface must not be read only: httpreadonly = 0."
+msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
 msgstr ""
 
 msgid "To go back: open the file, MENU, Restore backup, then blue to save."
+msgstr ""
+
+msgid "Two OSCam start at boot"
+msgstr ""
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
 msgstr ""
 
 msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
@@ -1090,7 +1312,16 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
+msgid "Update now?"
+msgstr ""
+
+msgid "Updates"
+msgstr ""
+
 msgid "Updates of the card while watching. 1: yes."
+msgstr ""
+
+msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
 msgstr ""
 
 msgid "User"
@@ -1126,6 +1357,12 @@ msgstr ""
 msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
 msgstr ""
 
+msgid "Whole receiver"
+msgstr ""
+
+msgid "Write a password"
+msgstr ""
+
 msgid "Written"
 msgstr ""
 
@@ -1156,6 +1393,9 @@ msgstr ""
 msgid "left / right: page"
 msgstr ""
 
+msgid "no web interface"
+msgstr ""
+
 msgid "not set"
 msgstr ""
 
@@ -1171,6 +1411,9 @@ msgstr ""
 msgid "online"
 msgstr ""
 
+msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgstr ""
+
 msgid "oscam.conf not found: MENU, Plugin settings"
 msgstr ""
 
@@ -1183,7 +1426,13 @@ msgstr ""
 msgid "right"
 msgstr ""
 
+msgid "running"
+msgstr ""
+
 msgid "services"
+msgstr ""
+
+msgid "stopped"
 msgstr ""
 
 msgid "the idea, and the picon lookup"
@@ -1221,4 +1470,3 @@ msgstr ""
 
 msgid "yours"
 msgstr ""
-
