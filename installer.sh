@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/OscamManager/main/installer.sh -O - | /bin/sh
 
-version='1.2'
-changelog='Files can be chosen from any folder of the receiver, new pictures in the readme'
+version='1.3'
+changelog='Starts OSCam when it is stopped, hides names and addresses for pictures'
 TMPPATH=/tmp/oscammanager-install
 FILEPATH=/tmp/oscammanager-main.tar.gz
 

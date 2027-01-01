@@ -20,10 +20,10 @@ from Screens.MessageBox import MessageBox
 from Screens.Standby import TryQuitMainloop
 
 from .__init__ import _
-from .settings import AUTODETECTED, EXTMENU, UPDATES, activeServer, sameServer, serverTitle
+from .settings import AUTODETECTED, EXTMENU, HIDENAMES, UPDATES, activeServer, hideNames, sameServer, serverTitle
 from .editors import ConfigMenu, Servers, Settings
 from .guide import Guide, openTopic
-from .oscamapi import OscamClient, OscamError, configDir, num, plain
+from .oscamapi import OscamClient, OscamError, configDir, num, plain, rememberCommands, startCommand, ways
 from .status import Clients, Entitlements, Failban, Power, Readers, System, Users, openLog, share, shortSpan
 from .ui import Panel, errorText
 
@@ -144,6 +144,9 @@ class OscamManager(Panel):
             if not sameServer(server, self.client.server):
                 self.client = OscamClient(server)
         data, clients = self.client.status()
+        self.client.learnNames()
+        if self.client.isLocal():
+            rememberCommands()
         return data, clients, len(self.client.failban())
 
     def display(self, data):
@@ -202,10 +205,42 @@ class OscamManager(Panel):
         if text == errorText(
                 OscamError("offline")) and self.client.isLocal() and not configDir():
             text = _("oscam.conf not found: MENU, Plugin settings")
+        elif text == errorText(OscamError("offline")) and self.client.isLocal():
+            text = _("OSCam does not answer: red starts it")
         Panel.setHint(self, text)
+
+    def stateChanged(self, online):
+        before = self.online
+        Panel.stateChanged(self, online)
+        if before != online:
+            self.updateKeys()
+
+    def startOscam(self):
+        def done(unused):
+            self.toast(_("OSCam is running"))
+            self.refresh()
+
+        def go(command):
+            self.toastTimer.stop()
+            self.setHint(_("OSCam is starting..."))
+            self.background(lambda: self.client.start(command=command), done)
+        folder = getattr(self.client.server, "folder", None) or configDir()
+        command = startCommand(folder)
+        found = [] if command else ways(folder)
+        if found:
+            self.choose(_("How is OSCam started?"), [(text, lambda x=x: go(x)) for text, x in found])
+        else:
+            go(command)
+
+    def switchNames(self):
+        hideNames(not HIDENAMES.value)
+        self.toast(_("Names and addresses are hidden, not in the forms to edit") if HIDENAMES.value
+                   else _("Names and addresses are shown"))
+        self.refresh()
 
     def updateKeys(self):
         self.setKeys(
+            (_("Start"), self.startOscam) if self.online is False and self.client.isLocal() else
             (_("Restart"), lambda: self.session.open(
                 Power, self.client)), (_("Log"), lambda: openLog(
                     self.session, self.client)), (_("Readers"), lambda: self.session.open(
@@ -226,7 +261,8 @@ class OscamManager(Panel):
             "OscamManager", ([(_("Allow changes"), self.unlock)] if self.client.readonly else []) + [
                 (_("Plugin settings"), lambda: self.session.openWithCallback(
                     closed, Settings)), (_("Guide"), lambda: self.session.open(
-                        Guide, self.client)), (_("Look for updates"), self.lookForUpdates), (_("About"), lambda: openTopic(
+                        Guide, self.client)), (_("Show names and addresses") if HIDENAMES.value else _(
+                            "Hide names and addresses"), self.switchNames), (_("Look for updates"), self.lookForUpdates), (_("About"), lambda: openTopic(
                             self.session, "about")), ])
 
 

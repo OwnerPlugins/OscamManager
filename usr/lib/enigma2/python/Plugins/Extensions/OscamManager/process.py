@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-# Stops and starts the OSCam that runs on this receiver. Needed only when its
-# web interface is read only and therefore refuses to restart it.
+# Finds, stops and starts the OSCam of this receiver. Stopping is needed only when
+# its web interface is read only and therefore refuses to restart it.
 # No enigma2 imports here, so it can be tested alone.
 
 import io
@@ -122,6 +122,13 @@ def ports(pids):
     return result if known and readable else None
 
 
+def launch(path, args):
+    """through a shell, so it does not stay a child of enigma2"""
+    with io.open(os.devnull, "r+b") as null:
+        subprocess.call(["/bin/sh", "-c", 'cd /; p="$0"; "$p" "$@" &', path] + args,
+                        stdin=null, stdout=null, stderr=null, close_fds=True, start_new_session=True)
+
+
 def restart(main, wait=20):
     """main is the first process of one OSCam: the others are not touched.
     True when it is running again with the same command line"""
@@ -144,9 +151,6 @@ def restart(main, wait=20):
             break
     time.sleep(1.5)
     if args not in running().values():  # some images start it again by themselves
-        # through a shell, so it does not stay a child of enigma2
-        with io.open(os.devnull, "r+b") as null:
-            subprocess.call(["/bin/sh", "-c", 'cd /; p="$0"; "$p" "$@" &', path] + args[1:],
-                            stdin=null, stdout=null, stderr=null, close_fds=True, start_new_session=True)
+        launch(path, args[1:])
         time.sleep(1.5)
     return any(x[1:] == args[1:] for x in running().values())
