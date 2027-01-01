@@ -14,7 +14,7 @@ import gettext
 from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 
-__version__ = "1.3"
+__version__ = "1.2"
 HOMEPAGE = "https://github.com/OwnerPlugins/OscamManager"
 PluginLanguageDomain = "OscamManager"
 PluginLanguagePath = "Extensions/OscamManager/locale"
