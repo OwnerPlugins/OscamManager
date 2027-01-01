@@ -8,79 +8,79 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "   part %d of %d"
-msgstr ""
+msgstr "   bölüm %d / %d"
 
 msgid " with \"%s\""
-msgstr ""
+msgstr " \"%s\" içeren"
 
 msgid "%d blocked addresses"
-msgstr ""
+msgstr "%d engelli adres"
 
 msgid "%d bytes found. Which key is it?"
-msgstr ""
+msgstr "%d bayt bulundu. Hangi anahtar?"
 
 msgid "%d connected, %d watching"
-msgstr ""
+msgstr "%d bağlı, %d izliyor"
 
 msgid "%d expired entries not shown"
-msgstr ""
+msgstr "süresi dolan %d kayıt gösterilmiyor"
 
 msgid "%d lines"
-msgstr ""
+msgstr "%d satır"
 
 msgid "%d options"
-msgstr ""
+msgstr "%d seçenek"
 
 msgid "%d ready of %d"
-msgstr ""
+msgstr "hazır: %d / %d"
 
 msgid "%d users, %d online"
-msgstr ""
+msgstr "%d kullanıcı, %d çevrimiçi"
 
 msgid "%dd %dh"
-msgstr ""
+msgstr "%dg %ds"
 
 msgid "%dd %s"
-msgstr ""
+msgstr "%dg %s"
 
 msgid "%s attempts, user %s"
-msgstr ""
+msgstr "%s deneme, kullanıcı %s"
 
 msgid "%s deleted"
-msgstr ""
+msgstr "%s silindi"
 
 msgid "%s disabled"
-msgstr ""
+msgstr "%s devre dışı"
 
 msgid "%s disconnected"
-msgstr ""
+msgstr "%s bağlantısı kesildi"
 
 msgid "%s does not exist yet"
-msgstr ""
+msgstr "%s henüz yok"
 
 msgid "%s enabled"
-msgstr ""
+msgstr "%s etkin"
 
 msgid "%s is too large to be sent: raise httpmaxrequestsize"
-msgstr ""
+msgstr "%s gönderilemeyecek kadar büyük: httpmaxrequestsize değerini artırın"
 
 msgid "%s restarted"
-msgstr ""
+msgstr "%s yeniden başlatıldı"
 
 msgid "%s was not saved. The previous version is in the backups."
-msgstr ""
+msgstr "%s kaydedilmedi. Önceki sürüm yedeklerde."
 
 msgid "%s, %d entries"
-msgstr ""
+msgstr "%s, %d kayıt"
 
 msgid "%s: %d bytes, OK"
-msgstr ""
+msgstr "%s: %d bayt, tamam"
 
 msgid "%s: length not accepted (%d digits), skipped"
-msgstr ""
+msgstr "%s: geçersiz uzunluk (%d hane), atlandı"
 
 msgid "%s: length not accepted by OSCam (%d digits)"
-msgstr ""
+msgstr "%s: uzunluk OSCam tarafından kabul edilmedi (%d hane)"
 
 msgid "1. Readers and cards: the reader must be green, with Card OK."
 msgstr ""
@@ -88,13 +88,17 @@ msgstr ""
 msgid "2. Card entitlements: the package must be valid."
 msgstr ""
 
-msgid "3. Connected clients: with the channel on, dvbapi must be there. If it is missing, check the DVB-API section."
+msgid ""
+"3. Connected clients: with the channel on, dvbapi must be there. If it is "
+"missing, check the DVB-API section."
 msgstr ""
 
 msgid "4. Users and readers must have a group in common."
 msgstr ""
 
-msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
+msgid ""
+"5. Live log: not found means that no reader has this channel, timeout means "
+"that the reader did not answer in time."
 msgstr ""
 
 msgid "A file kept elsewhere: choose Whole receiver and open its folder."
@@ -103,350 +107,390 @@ msgstr ""
 msgid "A reader is a card slot, or an USB card reader."
 msgstr ""
 
-msgid "A template is a text file with values already filled in. Yours go in /etc/enigma2/oscammanager/templates and end with .template."
+msgid ""
+"A template is a text file with values already filled in. Yours go in "
+"/etc/enigma2/oscammanager/templates and end with .template."
 msgstr ""
 
-msgid "A user is who asks OSCam for a channel: this receiver (dvbapi) or another one of the house."
+msgid ""
+"A user is who asks OSCam for a channel: this receiver (dvbapi) or another "
+"one of the house."
 msgstr ""
 
 msgid "ATR, ECM and CW dumps"
-msgstr ""
+msgstr "ATR, ECM ve CW dökümleri"
 
 msgid "About"
 msgstr "Hakkında"
 
 msgid "Active readers"
-msgstr ""
+msgstr "Etkin okuyucular"
 
 msgid "Add line"
-msgstr ""
+msgstr "Satır ekle"
 
 msgid "Address"
-msgstr ""
+msgstr "Adres"
 
 msgid "Address unblocked"
-msgstr ""
+msgstr "Adres engeli kaldırıldı"
 
 msgid "Address, user and password cannot contain spaces."
-msgstr ""
+msgstr "Adres, kullanıcı ve parola boşluk içeremez."
 
-msgid "Addresses that can open the web interface. Always keep 127.0.0.1, or this plugin stops working."
+msgid ""
+"Addresses that can open the web interface. Always keep 127.0.0.1, or this "
+"plugin stops working."
 msgstr ""
 
 msgid "Advanced"
-msgstr ""
+msgstr "Gelişmiş"
 
 msgid "After this time, in milliseconds, the fallback readers are asked too."
 msgstr ""
 
 msgid "Allow changes"
-msgstr ""
+msgstr "Değişikliklere izin ver"
 
 msgid ""
 "An OSCam is already running on this receiver, but its web interface was not found.\n"
 "Its folder and the ports on which it listens:\n"
 "%s"
 msgstr ""
+"Bu alıcıda zaten bir OSCam çalışıyor ama web arayüzü bulunamadı.\n"
+"Klasörü ve dinlediği portlar:\n"
+"%s"
 
-msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
 msgstr ""
+"Başka bir OSCam çalışıyor. Önce onu durdurun: ikisi aynı kartı kullanır."
 
 msgid "Answer not understood: OSCam may be too old"
-msgstr ""
+msgstr "Yanıt anlaşılamadı: OSCam çok eski olabilir"
 
 msgid "Answered by"
-msgstr ""
+msgstr "Yanıtlayan"
 
 msgid "Anti-cascading"
-msgstr ""
+msgstr "Anti-cascading"
 
 msgid "Apply a template"
-msgstr ""
+msgstr "Şablon uygula"
 
 msgid ""
 "Apply the template %s?\n"
 "It changes: %s"
 msgstr ""
+"%s şablonu uygulansın mı?\n"
+"Değişecekler: %s"
 
 msgid "Ask before commands"
-msgstr ""
+msgstr "Komutlardan önce sor"
 
 msgid "Author:"
 msgstr ""
 
 msgid "Back in a few seconds"
-msgstr ""
+msgstr "Birkaç saniye içinde döner"
 
-msgid "Before every save the old version goes to /etc/enigma2/oscammanager/backup. The last 5 are kept."
+msgid ""
+"Before every save the old version goes to /etc/enigma2/oscammanager/backup. "
+"The last 5 are kept."
 msgstr ""
 
 msgid "Blocked"
-msgstr ""
+msgstr "Engelli"
 
 msgid "CacheEX push / got / hit"
-msgstr ""
+msgstr "CacheEX push / got / hit"
 
 msgid "Cancel"
 msgstr "İptal"
 
 msgid "Card %s"
-msgstr ""
+msgstr "Kart %s"
 
 msgid "Card entitlements"
-msgstr ""
+msgstr "Kart yetkileri"
 
 msgid "Card error"
-msgstr ""
+msgstr "Kart hatası"
 
 msgid "Card reader"
-msgstr ""
+msgstr "Kart okuyucu"
 
 msgid "Card reader of the receiver, first slot"
-msgstr ""
+msgstr "Alıcının kart okuyucusu, birinci yuva"
 
 msgid "Card reader of the receiver, second slot"
-msgstr ""
+msgstr "Alıcının kart okuyucusu, ikinci yuva"
 
 msgid "Card system"
-msgstr ""
+msgstr "Kart sistemi"
 
 msgid "Changes are now allowed"
-msgstr ""
+msgstr "Değişikliklere artık izin veriliyor"
 
 msgid "Channel"
-msgstr ""
+msgstr "Kanal"
 
 msgid "Choose a file"
-msgstr ""
+msgstr "Dosya seç"
 
 msgid "Choose which OSCam to start"
-msgstr ""
+msgstr "Başlatılacak OSCam'ı seç"
 
 msgid "Clear"
-msgstr ""
+msgstr "Temizle"
 
-msgid "Clear empties the screen and the log file, if there is one. The lines that come later appear again."
+msgid ""
+"Clear empties the screen and the log file, if there is one. The lines that "
+"come later appear again."
 msgstr ""
 
 msgid "Clear the log?"
-msgstr ""
+msgstr "Günlük temizlensin mi?"
 
 msgid "Client ECM"
-msgstr ""
+msgstr "Client ECM"
 
 msgid "Client traffic"
-msgstr ""
+msgstr "İstemci trafiği"
 
 msgid "Close"
 msgstr "Kapat"
 
 msgid "Close without saving the changes?"
-msgstr ""
+msgstr "Değişiklikler kaydedilmeden kapatılsın mı?"
 
 msgid "Comments and options that the plugin does not know stay in the file."
 msgstr ""
 
 msgid "Connected"
-msgstr ""
+msgstr "Bağlı"
 
 msgid "Connected clients"
-msgstr ""
+msgstr "Bağlı istemciler"
 
 msgid "Connected, idle"
-msgstr ""
+msgstr "Bağlı, boşta"
 
 msgid "Connection"
-msgstr ""
+msgstr "Bağlantı"
 
 msgid "Connection OK: OSCam %s"
-msgstr ""
+msgstr "Bağlantı tamam: OSCam %s"
 
-msgid "Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB stick."
+msgid ""
+"Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB "
+"stick."
 msgstr ""
 
 msgid "Copy them into the reader %s?"
-msgstr ""
+msgstr "%s okuyucusuna kopyalansın mı?"
 
 msgid "Credits"
 msgstr ""
 
 msgid "Debug level"
-msgstr ""
+msgstr "Hata ayıklama düzeyi"
 
-msgid "Debug: leave it at 0. Raise it only to look for a problem, then put it back to 0."
+msgid ""
+"Debug: leave it at 0. Raise it only to look for a problem, then put it back "
+"to 0."
 msgstr ""
 
 msgid "Default"
-msgstr ""
+msgstr "Varsayılan"
 
 msgid "Delete"
 msgstr "Sil"
 
 msgid "Delete %s"
-msgstr ""
+msgstr "Sil: %s"
 
 msgid "Delete line"
-msgstr ""
+msgstr "Satırı sil"
 
 msgid "Delete reader"
-msgstr ""
+msgstr "Okuyucuyu sil"
 
 msgid "Delete the group %s?"
-msgstr ""
+msgstr "%s grubu silinsin mi?"
 
 msgid "Delete the reader %s?"
-msgstr ""
+msgstr "%s okuyucusu silinsin mi?"
 
 msgid "Delete the template %s?"
-msgstr ""
+msgstr "%s şablonu silinsin mi?"
 
 msgid "Delete the user %s?"
-msgstr ""
+msgstr "%s kullanıcısı silinsin mi?"
 
 msgid "Delete this server?"
-msgstr ""
+msgstr "Bu sunucu silinsin mi?"
 
 msgid "Description"
-msgstr ""
+msgstr "Açıklama"
 
 msgid "Detailed error messages"
-msgstr ""
+msgstr "Ayrıntılı hata iletileri"
 
 msgid "Disable"
-msgstr ""
+msgstr "Devre dışı bırak"
 
 msgid "Disable the reader %s?"
-msgstr ""
+msgstr "%s okuyucusu devre dışı bırakılsın mı?"
 
 msgid ""
 "Disable the user %s?\n"
 "It will be disconnected."
 msgstr ""
+"%s kullanıcısı devre dışı bırakılsın mı?\n"
+"Bağlantısı kesilecek."
 
 msgid "Disabled"
-msgstr ""
+msgstr "Devre dışı"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Bağlantıyı kes"
 
 msgid ""
 "Disconnect %s?\n"
 "The client may connect again by itself."
 msgstr ""
+"%s bağlantısı kesilsin mi?\n"
+"İstemci kendiliğinden yeniden bağlanabilir."
 
 msgid "Distance from the edge"
-msgstr ""
+msgstr "Kenardan uzaklık"
 
 msgid "ECM filtered (header / length)"
-msgstr ""
+msgstr "Süzülen ECM (başlık / uzunluk)"
 
 msgid "ECM found"
-msgstr ""
+msgstr "Bulunan ECM"
 
 msgid "ECM not found"
-msgstr ""
+msgstr "Bulunamayan ECM"
 
 msgid "ECM time"
-msgstr ""
+msgstr "ECM süresi"
 
 msgid "ECMs per minute"
-msgstr ""
+msgstr "Dakikadaki ECM"
 
 msgid "Edit"
 msgstr "Düzenle"
 
 msgid "Empty reader"
-msgstr ""
+msgstr "Boş okuyucu"
 
 msgid "Enable"
-msgstr ""
+msgstr "Etkinleştir"
 
-msgid "Encryption systems the reader answers for. Empty: OSCam reads it from the card."
+msgid ""
+"Encryption systems the reader answers for. Empty: OSCam reads it from the "
+"card."
 msgstr ""
 
 msgid "Enter a name first"
-msgstr ""
+msgstr "Önce bir ad girin"
 
 msgid "Entitlements"
-msgstr ""
+msgstr "Yetkiler"
 
 msgid "Errors"
-msgstr ""
+msgstr "Hatalar"
 
-msgid "Every section of oscam.conf has its own form. HELP explains the selected option."
+msgid ""
+"Every section of oscam.conf has its own form. HELP explains the selected "
+"option."
 msgstr ""
 
 msgid "Everything"
-msgstr ""
+msgstr "Tümü"
 
 msgid "Example:"
 msgstr ""
 
 msgid "Expired"
-msgstr ""
+msgstr "Süresi doldu"
 
 msgid "File in which the log is written. Empty: no file."
 msgstr ""
 
 msgid "Files"
-msgstr ""
+msgstr "Dosyalar"
 
 msgid "Files and backups"
 msgstr ""
 
-msgid "Files shows them line by line. OK changes the line, red deletes it, green adds one, yellow loads a whole file, blue saves."
+msgid ""
+"Files shows them line by line. OK changes the line, red deletes it, green "
+"adds one, yellow loads a whole file, blue saves."
 msgstr ""
 
 msgid "Find"
-msgstr ""
+msgstr "Bul"
 
 msgid "Find next \"%s\""
-msgstr ""
+msgstr "Sonraki \"%s\" öğesini bul"
 
 msgid "First steps"
 msgstr ""
 
 msgid "Folders of the receiver"
-msgstr ""
+msgstr "Alıcının klasörleri"
 
-msgid "For this receiver the user must be the same written in the DVB-API section, option user."
+msgid ""
+"For this receiver the user must be the same written in the DVB-API section, "
+"option user."
 msgstr ""
 
 msgid "Free memory"
-msgstr ""
+msgstr "Boş bellek"
 
 msgid "Free software, GNU GPL license. No warranty."
 msgstr ""
 
-msgid "From a reader, MENU, Save as template: makes one from a reader that works, without keys and passwords."
+msgid ""
+"From a reader, MENU, Save as template: makes one from a reader that works, "
+"without keys and passwords."
 msgstr ""
 
 msgid "From a template"
-msgstr ""
+msgstr "Şablondan"
 
 msgid "From cache"
-msgstr ""
+msgstr "Önbellekten"
 
 msgid "From the OSCam manual:"
 msgstr ""
 
 msgid "From the next boot only one OSCam starts"
-msgstr ""
+msgstr "Sonraki açılıştan itibaren tek OSCam başlar"
 
 msgid "Full screen"
-msgstr ""
+msgstr "Tam ekran"
 
 msgid "GitHub cannot be reached."
+msgstr "GitHub'a ulaşılamıyor."
+
+msgid ""
+"Green bar and Card OK: the card works. Needs init: the card is not read. "
+"Check that it is the right way round, then device, detect and mhz."
 msgstr ""
 
-msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
-msgstr ""
-
-msgid "Green: answered. Red: not found or timeout. OK shows the whole line, MENU filters by text."
+msgid ""
+"Green: answered. Red: not found or timeout. OK shows the whole line, MENU "
+"filters by text."
 msgstr ""
 
 msgid "Guide"
-msgstr ""
+msgstr "Kılavuz"
 
 msgid "HELP explains the screen. In a form it explains the selected option."
 msgstr ""
@@ -455,16 +499,18 @@ msgid "HELP opens the right page from every screen"
 msgstr ""
 
 msgid "Hide names and addresses"
-msgstr ""
+msgstr "Adları ve adresleri gizle"
 
 msgid "Highest number of connections of this user."
 msgstr ""
 
-msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
+msgid ""
+"How OSCam learns the channel from the receiver. 0 is right for almost all "
+"images."
 msgstr ""
 
 msgid "How is OSCam started?"
-msgstr ""
+msgstr "OSCam nasıl başlatılıyor?"
 
 msgid "How long OSCam looks for an answer, in milliseconds."
 msgstr ""
@@ -473,154 +519,175 @@ msgid "How the updates of the card are written. Common value: 1,3,2,0."
 msgstr ""
 
 msgid "Idle"
-msgstr ""
+msgstr "Boşta"
 
 msgid "Idle for"
-msgstr ""
+msgstr "Boşta süresi"
 
 msgid "If a channel does not open"
 msgstr ""
 
-msgid "If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."
+msgid ""
+"If you read \"offline\": check that OSCam is running and that [webif] in "
+"oscam.conf has httpport and 127.0.0.1 in httpallowed."
 msgstr ""
 
 msgid "Ignored"
-msgstr ""
+msgstr "Yok sayıldı"
 
 msgid "Import"
-msgstr ""
+msgstr "İçe aktar"
 
 msgid "Import keys from a file"
-msgstr ""
+msgstr "Dosyadan anahtar içe aktar"
 
 msgid "Imported: %s"
-msgstr ""
+msgstr "İçe aktarıldı: %s"
 
-msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
+msgid ""
+"In a form: left and right change a value, OK opens the keyboard or the list "
+"of values, green saves, red cancels, blue puts the default value back."
 msgstr ""
 
 msgid "Installing the update..."
-msgstr ""
+msgstr "Güncelleme kuruluyor..."
 
 msgid "Internal card slot 1"
-msgstr ""
+msgstr "Dahili kart yuvası 1"
 
 msgid "Internal card slot 2"
+msgstr "Dahili kart yuvası 2"
+
+msgid ""
+"Internal slots: protocol internal, device /dev/sci0 for the first and "
+"/dev/sci1 for the second."
 msgstr ""
 
-msgid "Internal slots: protocol internal, device /dev/sci0 for the first and /dev/sci1 for the second."
+msgid ""
+"It may contain [reader], [account] or the sections of oscam.conf. An empty "
+"value changes nothing."
 msgstr ""
 
-msgid "It may contain [reader], [account] or the sections of oscam.conf. An empty value changes nothing."
+msgid ""
+"Key for some cards: 128 or 240 digits. Use Import keys from a file in the "
+"menu of the reader."
 msgstr ""
 
-msgid "Key for some cards: 128 or 240 digits. Use Import keys from a file in the menu of the reader."
-msgstr ""
-
-msgid "Key that ties the card to its receiver. Use Import keys from a file in the menu of the reader."
+msgid ""
+"Key that ties the card to its receiver. Use Import keys from a file in the "
+"menu of the reader."
 msgstr ""
 
 msgid "Keys and pairing"
-msgstr ""
+msgstr "Anahtarlar ve eşleştirme"
 
 msgid "Last %d ECMs"
-msgstr ""
+msgstr "Son %d ECM"
 
 msgid "Last ECM time"
-msgstr ""
+msgstr "Son ECM süresi"
 
 msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
 msgstr ""
 
 msgid "Leave both"
-msgstr ""
+msgstr "İkisi de kalsın"
 
-msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
+msgid ""
+"Lets the card be updated through this user. 1: automatic. Or the label of "
+"one reader."
 msgstr ""
 
 msgid "Level %d, OK switches on or off"
-msgstr ""
+msgstr "Düzey %d, OK açar veya kapatır"
 
 msgid "Limits"
-msgstr ""
+msgstr "Sınırlar"
 
-msgid "Limits the same user connected more than once. 0: no limit. 1: one connection only."
+msgid ""
+"Limits the same user connected more than once. 0: no limit. 1: one "
+"connection only."
 msgstr ""
 
 msgid "Line %d"
-msgstr ""
+msgstr "Satır %d"
 
 msgid "Lines kept in memory for the live log. 0: the live log stays empty."
 msgstr ""
 
 msgid "List emptied"
-msgstr ""
+msgstr "Liste boşaltıldı"
 
 msgid "Live log"
-msgstr ""
+msgstr "Canlı günlük"
 
 msgid "Load 1 / 5 / 15 min"
-msgstr ""
+msgstr "Yük 1 / 5 / 15 dk"
 
 msgid "Loadbalancer weight"
-msgstr ""
+msgstr "Loadbalancer ağırlığı"
 
 msgid "Loaded. Press blue to save it."
-msgstr ""
+msgstr "Yüklendi. Kaydetmek için maviye basın."
 
 msgid "Log"
 msgstr "Günlük"
 
 msgid "Log cleared"
-msgstr ""
+msgstr "Günlük temizlendi"
 
-msgid "Long keys do not have to be typed. Write them in a text file, for example:"
+msgid ""
+"Long keys do not have to be typed. Write them in a text file, for example:"
 msgstr ""
 
 msgid "Look for updates"
-msgstr ""
+msgstr "Güncelleme ara"
 
 msgid "Look for updates when it opens"
-msgstr ""
+msgstr "Açılışta güncelleme ara"
 
 msgid "Looking for updates..."
-msgstr ""
+msgstr "Güncellemeler aranıyor..."
 
 msgid "MENU: edit, template, import keys..."
-msgstr ""
+msgstr "MENU: düzenle, şablon, anahtar içe aktar..."
 
 msgid "MENU: other commands"
-msgstr ""
+msgstr "MENU: diğer komutlar"
 
 msgid "MENU: settings, about   HELP: guide"
-msgstr ""
+msgstr "MENU: ayarlar, hakkında   HELP: kılavuz"
 
 msgid "Main settings"
-msgstr ""
+msgstr "Ana ayarlar"
 
 msgid "Manages OSCam from the TV"
 msgstr ""
 
-msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
+msgid ""
+"Minimum for this receiver: section DVB-API with enabled = yes, boxtype and "
+"user. The template This receiver (DVB-API) fills them in."
 msgstr ""
 
-msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
+msgid ""
+"More than one OSCam on this receiver: the plugin follows the one that "
+"answers. Servers shows them all."
 msgstr ""
 
 msgid "Mouse USB reader"
-msgstr ""
+msgstr "Mouse USB okuyucu"
 
 msgid "Name"
-msgstr ""
+msgstr "Ad"
 
 msgid "Name of the group"
-msgstr ""
+msgstr "Grup adı"
 
 msgid "Name of the reader. It must be unique."
 msgstr ""
 
 msgid "Name of the template"
-msgstr ""
+msgstr "Şablon adı"
 
 msgid "Name of the user in oscam.user that this receiver uses."
 msgstr ""
@@ -629,90 +696,95 @@ msgid "Name of the user. It must be unique."
 msgstr ""
 
 msgid "Names and addresses are hidden, not in the forms to edit"
-msgstr ""
+msgstr "Adlar ve adresler gizli, düzenleme formları hariç"
 
 msgid "Names and addresses are shown"
-msgstr ""
+msgstr "Adlar ve adresler gösteriliyor"
 
 msgid "Needs init"
-msgstr ""
+msgstr "Init gerekli"
 
 msgid "Network"
-msgstr ""
+msgstr "Ağ"
 
 msgid "New"
-msgstr ""
+msgstr "Yeni"
 
 msgid "New line"
-msgstr ""
+msgstr "Yeni satır"
 
 msgid "New reader"
-msgstr ""
+msgstr "Yeni okuyucu"
 
-msgid "New reader: Readers and cards, blue key, From a template. The template already has protocol, device and speed: usually it is enough to save."
+msgid ""
+"New reader: Readers and cards, blue key, From a template. The template "
+"already has protocol, device and speed: usually it is enough to save."
 msgstr ""
 
 msgid "New user"
-msgstr ""
+msgstr "Yeni kullanıcı"
 
-msgid "New user: Users, blue key. Enter User and Password, then a Group: the user sees only the readers that have at least one group in common."
+msgid ""
+"New user: Users, blue key. Enter User and Password, then a Group: the user "
+"sees only the readers that have at least one group in common."
 msgstr ""
 
 msgid "Next part"
-msgstr ""
+msgstr "Sonraki bölüm"
 
 msgid "No ECM yet"
-msgstr ""
+msgstr "Henüz ECM yok"
 
 msgid "No address is blocked"
-msgstr ""
+msgstr "Engelli adres yok"
 
 msgid "No client is connected"
-msgstr ""
+msgstr "Bağlı istemci yok"
 
 msgid "No debug"
-msgstr ""
+msgstr "Hata ayıklama yok"
 
 msgid "No entitlement on this card"
-msgstr ""
+msgstr "Bu kartta yetki yok"
 
 msgid "No key found in this file"
-msgstr ""
+msgstr "Bu dosyada anahtar bulunamadı"
 
 msgid "No reader has answered yet"
-msgstr ""
+msgstr "Henüz hiçbir okuyucu yanıt vermedi"
 
 msgid "No service group"
-msgstr ""
+msgstr "Servis grubu yok"
 
 msgid "No statistics: the loadbalancer must be active"
-msgstr ""
+msgstr "İstatistik yok: loadbalancer etkin olmalı"
 
 msgid "No template"
-msgstr ""
+msgstr "Şablon yok"
 
 msgid "No user and no password"
-msgstr ""
+msgstr "Kullanıcı ve parola olmasın"
 
 msgid "Normal speed of the card. Almost always 357."
 msgstr ""
 
 msgid "Not found"
-msgstr ""
+msgstr "Bulunamadı"
 
 msgid "Not loaded"
-msgstr ""
+msgstr "Yüklenmedi"
 
 msgid "Not updated: version %s stays."
-msgstr ""
+msgstr "Güncellenmedi: %s sürümü kalıyor."
 
 msgid "Nothing"
-msgstr ""
+msgstr "Hiçbir şey"
 
 msgid "Nothing to save"
-msgstr ""
+msgstr "Kaydedilecek bir şey yok"
 
-msgid "Numbers from 1 to 64. The user can use the readers with the same group."
+msgid ""
+"Numbers from 1 to 64. The user can use the readers with the same group."
 msgstr ""
 
 msgid "Numbers from 1 to 64. Users with the same group can use this reader."
@@ -722,37 +794,37 @@ msgid "OK opens the details. MENU shows the other commands of the screen."
 msgstr ""
 
 msgid "OK selects the server in use"
-msgstr ""
+msgstr "OK kullanılan sunucuyu seçer"
 
 msgid "OK: edit   left / right: change   HELP: explanation"
-msgstr ""
+msgstr "OK: düzenle   sol / sağ: değiştir   HELP: açıklama"
 
 msgid "OK: edit line   MENU: find, backups"
-msgstr ""
+msgstr "OK: satırı düzenle   MENU: bul, yedekler"
 
 msgid "OK: whole line   MENU: filter   HELP"
-msgstr ""
+msgstr "OK: tüm satır   MENU: süzgeç   HELP"
 
 msgid "OSCam configuration"
-msgstr ""
+msgstr "OSCam yapılandırması"
 
 msgid "OSCam does not answer"
-msgstr ""
+msgstr "OSCam yanıt vermiyor"
 
 msgid "OSCam does not answer: red starts it"
-msgstr ""
+msgstr "OSCam yanıt vermiyor: kırmızı başlatır"
 
 msgid "OSCam does not disconnect the dvbapi client"
-msgstr ""
+msgstr "OSCam dvbapi istemcisinin bağlantısını kesmez"
 
 msgid "OSCam folder"
-msgstr ""
+msgstr "OSCam klasörü"
 
 msgid "OSCam folder (automatic)"
-msgstr ""
+msgstr "OSCam klasörü (otomatik)"
 
 msgid "OSCam folder (chosen by you)"
-msgstr ""
+msgstr "OSCam klasörü (sizin seçtiğiniz)"
 
 msgid ""
 "OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
@@ -761,14 +833,21 @@ msgid ""
 "\n"
 "Start it again?"
 msgstr ""
+"OSCam zaten çalışıyor ama web arayüzü yok. Başlarken portu doluysa olur, örneğin başka bir OSCam yüzünden.\n"
+"\n"
+"%s\n"
+"\n"
+"Yeniden başlatılsın mı?"
 
 msgid ""
 "OSCam is read only and refuses every change.\n"
 "On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
 msgstr ""
+"OSCam salt okunur ve tüm değişiklikleri reddediyor.\n"
+"O alıcıda oscam.conf dosyasının [webif] bölümünde httpreadonly = 0 yapın ve OSCam'ı yeniden başlatın."
 
 msgid "OSCam is read only: MENU, Allow changes"
-msgstr ""
+msgstr "OSCam salt okunur: MENU, Değişikliklere izin ver"
 
 msgid ""
 "OSCam is read only: httpreadonly = 1 in\n"
@@ -776,12 +855,16 @@ msgid ""
 "\n"
 "Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
 msgstr ""
+"OSCam salt okunur: httpreadonly = 1, dosya\n"
+"%s\n"
+"\n"
+"Değişikliklere izin verilsin mi? Eklenti 0 yazar ve OSCam'ı yeniden başlatır. Kanal birkaç saniye durabilir."
 
 msgid "OSCam is restarting"
-msgstr ""
+msgstr "OSCam yeniden başlatılıyor"
 
 msgid "OSCam is running"
-msgstr ""
+msgstr "OSCam çalışıyor"
 
 msgid ""
 "OSCam is running read only, but this is not written in\n"
@@ -789,194 +872,219 @@ msgid ""
 "\n"
 "Restart OSCam, so it reads the file again?"
 msgstr ""
+"OSCam salt okunur çalışıyor ama bu şu dosyada yazmıyor\n"
+"%s\n"
+"\n"
+"Dosyayı yeniden okuması için OSCam yeniden başlatılsın mı?"
 
 msgid "OSCam is running without web interface: red starts it again"
-msgstr ""
+msgstr "OSCam web arayüzü olmadan çalışıyor: kırmızı yeniden başlatır"
 
 msgid "OSCam is shutting down"
-msgstr ""
+msgstr "OSCam kapatılıyor"
 
 msgid "OSCam is starting..."
-msgstr ""
+msgstr "OSCam başlatılıyor..."
 
 msgid ""
 "OSCam is still read only: it does not use the file\n"
 "%s"
 msgstr ""
+"OSCam hâlâ salt okunur: şu dosyayı kullanmıyor\n"
+"%s"
 
 msgid "OSCam memory"
+msgstr "OSCam belleği"
+
+msgid ""
+"OSCam on another receiver: menu Servers, green key, enter address, port, "
+"user and password of its web interface, then OK to use it."
 msgstr ""
 
-msgid "OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."
-msgstr ""
-
-msgid "OSCam reads oscam.conf only when it starts: after saving, the plugin asks if it has to restart it."
+msgid ""
+"OSCam reads oscam.conf only when it starts: after saving, the plugin asks if"
+" it has to restart it."
 msgstr ""
 
 msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam bu adresi reddediyor: httpallowed değerini denetleyin"
+
+msgid ""
+"OSCam rewrites oscam.server and oscam.user when readers or users are "
+"switched on or off: options it does not know are lost."
 msgstr ""
 
-msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
+msgid ""
+"OSCam stopped: the red key of the main menu starts it, in the same way as "
+"the last time. If the plugin never saw it running, it shows the scripts and "
+"programs it finds and you choose."
 msgstr ""
 
-msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
 msgstr ""
-
-msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
-msgstr ""
+"OSCam başlatıldı ama web arayüzü yanıt vermiyor. oscam.conf içindeki "
+"httpport değerine bakın."
 
 msgid "OSCam, and the manual shown by the HELP key"
 msgstr ""
 
 msgid "OSCam: %s"
-msgstr ""
+msgstr "OSCam: %s"
 
 msgid "Off"
-msgstr ""
+msgstr "Kapalı"
 
 msgid "Online for"
-msgstr ""
+msgstr "Çevrimiçi süresi"
 
 msgid "Only one active reader for each slot."
 msgstr ""
 
-msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
+msgid ""
+"Open the reader, MENU, Import keys from a file. The length is checked before"
+" saving: OSCam drops without a message the keys of the wrong length."
 msgstr ""
 
 msgid "OscamManager %s is available, you have %s."
-msgstr ""
+msgstr "OscamManager %s hazır, sizdeki sürüm %s."
 
 msgid "OscamManager %s is installed. Restart the GUI now?"
-msgstr ""
+msgstr "OscamManager %s kuruldu. Arayüz şimdi yeniden başlatılsın mı?"
 
 msgid "OscamManager %s is the latest version."
-msgstr ""
+msgstr "OscamManager %s en son sürüm."
 
 msgid "OscamStatus, from which the server list format comes"
 msgstr ""
 
 msgid "Own card in slot 1. Keys are not included"
-msgstr ""
+msgstr "Yuva 1'deki kendi kartınız. Anahtarlar dahil değildir"
 
 msgid "Password (httppwd)"
-msgstr ""
+msgstr "Parola (httppwd)"
 
 msgid "Password of the user."
 msgstr ""
 
 msgid "Password of the web interface"
-msgstr ""
+msgstr "Web arayüzü parolası"
 
 msgid "Password of the web interface."
 msgstr ""
 
 msgid "Pause"
-msgstr ""
+msgstr "Duraklat"
 
 msgid "Paused"
-msgstr ""
+msgstr "Duraklatıldı"
 
 msgid "Phoenix / mouse reader on a USB serial adapter"
-msgstr ""
+msgstr "USB seri bağdaştırıcıda Phoenix / mouse okuyucu"
 
-msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
+msgid ""
+"Pictures for a forum: MENU, Hide names and addresses. The forms to edit "
+"still show the real data."
 msgstr ""
 
 msgid "Plugin settings"
-msgstr ""
+msgstr "Eklenti ayarları"
 
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
-msgid "Port of the web interface. With + in front it uses SSL. If you change it, change it in the server profile too."
+msgid ""
+"Port of the web interface. With + in front it uses SSL. If you change it, "
+"change it in the server profile too."
 msgstr ""
 
 msgid "Previous part"
-msgstr ""
+msgstr "Önceki bölüm"
 
 msgid "Processes"
-msgstr ""
+msgstr "İşlemler"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 msgid "Provider"
-msgstr ""
+msgstr "Sağlayıcı"
 
 msgid "Providers the reader answers for, written as CAID:provider."
 msgstr ""
 
 msgid "Put your own .template files in the folder above"
-msgstr ""
+msgstr "Kendi .template dosyalarınızı yukarıdaki klasöre koyun"
 
 msgid "Read again"
-msgstr ""
+msgstr "Yeniden oku"
 
 msgid "Read only   MENU: find"
-msgstr ""
+msgstr "Salt okunur   MENU: bul"
 
 msgid "Read the card again"
-msgstr ""
+msgstr "Kartı yeniden oku"
 
 msgid "Reader"
-msgstr ""
+msgstr "Okuyucu"
 
 msgid "Reader device, I/O layer"
-msgstr ""
+msgstr "Okuyucu aygıtı, G/Ç katmanı"
 
 msgid "Reader device, IFD layer"
-msgstr ""
+msgstr "Okuyucu aygıtı, IFD katmanı"
 
 msgid "Reader statistics"
-msgstr ""
+msgstr "Okuyucu istatistikleri"
 
 msgid "Reader traffic"
-msgstr ""
+msgstr "Okuyucu trafiği"
 
 msgid "Readers"
-msgstr ""
+msgstr "Okuyucular"
 
 msgid "Readers and cards"
-msgstr ""
+msgstr "Okuyucular ve kartlar"
 
 msgid "Readers reloaded"
-msgstr ""
+msgstr "Okuyucular yeniden yüklendi"
 
 msgid "Reading %s..."
-msgstr ""
+msgstr "%s okunuyor..."
 
 msgid "Reading the card again"
-msgstr ""
+msgstr "Kart yeniden okunuyor"
 
 msgid "Reading..."
-msgstr ""
+msgstr "Okunuyor..."
 
 msgid "Reads oscam.server again"
-msgstr ""
+msgstr "oscam.server dosyasını yeniden okur"
 
 msgid "Reads oscam.user again"
-msgstr ""
+msgstr "oscam.user dosyasını yeniden okur"
 
 msgid "Red disables the user without deleting it. MENU deletes it."
 msgstr ""
 
 msgid "Refresh"
-msgstr ""
+msgstr "Yenile"
 
 msgid "Refresh every 2 s"
-msgstr ""
+msgstr "Her 2 sn'de yenilenir"
 
 msgid "Reload readers"
-msgstr ""
+msgstr "Okuyucuları yeniden yükle"
 
 msgid "Reload readers (oscam.server)"
-msgstr ""
+msgstr "Okuyucuları yeniden yükle (oscam.server)"
 
 msgid "Reload users"
-msgstr ""
+msgstr "Kullanıcıları yeniden yükle"
 
 msgid "Reload users (oscam.user)"
-msgstr ""
+msgstr "Kullanıcıları yeniden yükle (oscam.user)"
 
 msgid "Remote control"
 msgstr ""
@@ -985,50 +1093,54 @@ msgid ""
 "Replace the content of %s with\n"
 "%s?"
 msgstr ""
+"%s içeriği şununla değiştirilsin mi:\n"
+"%s?"
 
 msgid "Reset stats"
-msgstr ""
+msgstr "Sıfırla"
 
 msgid "Reset the statistics of %s?"
-msgstr ""
+msgstr "%s istatistikleri sıfırlansın mı?"
 
 msgid "Reset the statistics of all readers"
-msgstr ""
+msgstr "Tüm okuyucuların istatistiklerini sıfırla"
 
 msgid "Reset the statistics of all readers?"
-msgstr ""
+msgstr "Tüm okuyucuların istatistikleri sıfırlansın mı?"
 
 msgid "Reset the statistics of all users"
-msgstr ""
+msgstr "Tüm kullanıcıların istatistiklerini sıfırla"
 
 msgid "Reset the statistics of all users and readers?"
-msgstr ""
+msgstr "Tüm kullanıcı ve okuyucuların istatistikleri sıfırlansın mı?"
 
 msgid "Reset the statistics of all users?"
-msgstr ""
+msgstr "Tüm kullanıcıların istatistikleri sıfırlansın mı?"
 
 msgid "Restart"
 msgstr "Yeniden başlat"
 
 msgid "Restart OSCam"
-msgstr ""
+msgstr "OSCam'ı yeniden başlat"
 
 msgid ""
 "Restart OSCam?\n"
 "All clients will be disconnected."
 msgstr ""
+"OSCam yeniden başlatılsın mı?\n"
+"Tüm istemcilerin bağlantısı kesilecek."
 
 msgid "Restart and shutdown"
-msgstr ""
+msgstr "Yeniden başlatma ve kapatma"
 
 msgid "Restart the reader %s?"
-msgstr ""
+msgstr "%s okuyucusu yeniden başlatılsın mı?"
 
 msgid "Restore backup of %s"
-msgstr ""
+msgstr "%s yedeğini geri yükle"
 
 msgid "Resume"
-msgstr ""
+msgstr "Sürdür"
 
 msgid "Save"
 msgstr "Kaydet"
@@ -1037,44 +1149,48 @@ msgid ""
 "Save %s?\n"
 "The previous version is kept as a backup."
 msgstr ""
+"%s kaydedilsin mi?\n"
+"Önceki sürüm yedek olarak saklanır."
 
 msgid "Save as template (without keys)"
-msgstr ""
+msgstr "Şablon olarak kaydet (anahtarsız)"
 
 msgid "Saved"
-msgstr ""
+msgstr "Kaydedildi"
 
 msgid ""
 "Saved. The changes become active when OSCam restarts.\n"
 "Restart it now?"
 msgstr ""
+"Kaydedildi. Değişiklikler OSCam yeniden başlayınca etkin olur.\n"
+"Şimdi yeniden başlatılsın mı?"
 
 msgid "Saving..."
-msgstr ""
+msgstr "Kaydediliyor..."
 
 msgid "Seconds between ECMs"
-msgstr ""
+msgstr "ECM'ler arası saniye"
 
 msgid "Section"
-msgstr ""
+msgstr "Bölüm"
 
 msgid "Serial USB reader, change the device if needed"
-msgstr ""
+msgstr "Seri USB okuyucu, gerekirse aygıtı değiştirin"
 
 msgid "Server"
-msgstr ""
+msgstr "Sunucu"
 
 msgid "Server profile"
-msgstr ""
+msgstr "Sunucu profili"
 
 msgid "Servers"
-msgstr ""
+msgstr "Sunucular"
 
 msgid "Service group"
-msgstr ""
+msgstr "Servis grubu"
 
 msgid "Service groups"
-msgstr ""
+msgstr "Servis grupları"
 
 msgid "Service groups allowed on this reader. With ! in front: forbidden."
 msgstr ""
@@ -1083,35 +1199,39 @@ msgid "Service groups allowed to this user. With ! in front: forbidden."
 msgstr ""
 
 msgid "Show expired"
-msgstr ""
+msgstr "Süresi dolan"
 
 msgid "Show in the extensions menu"
-msgstr ""
+msgstr "Uzantılar menüsünde göster"
 
 msgid "Show names and addresses"
-msgstr ""
+msgstr "Adları ve adresleri göster"
 
 msgid "Show only the lines with"
-msgstr ""
+msgstr "Yalnızca şunu içeren satırlar"
 
 msgid "Show picons"
-msgstr ""
+msgstr "Piconları göster"
 
 msgid "Shut down OSCam"
-msgstr ""
+msgstr "OSCam'ı kapat"
 
 msgid ""
 "Shut down OSCam?\n"
 "All clients will be disconnected."
 msgstr ""
+"OSCam kapatılsın mı?\n"
+"Tüm istemcilerin bağlantısı kesilecek."
 
 msgid ""
 "Shut down OSCam?\n"
 "All clients will be disconnected. To start it again use the softcam manager of the receiver."
 msgstr ""
+"OSCam kapatılsın mı?\n"
+"Tüm istemcilerin bağlantısı kesilecek. Yeniden başlatmak için alıcının softcam yöneticisini kullanın."
 
 msgid "Side of the panel"
-msgstr ""
+msgstr "Panelin tarafı"
 
 msgid "Signal that tells if the card is inserted. For internal slots: cd."
 msgstr ""
@@ -1120,108 +1240,128 @@ msgid "Size in KB at which the log file starts again."
 msgstr ""
 
 msgid "Skipped"
-msgstr ""
+msgstr "Atlandı"
 
 msgid "Smaller"
-msgstr ""
+msgstr "Daha küçük"
 
 msgid "Smargo USB reader"
-msgstr ""
+msgstr "Smargo USB okuyucu"
 
 msgid "Softcam manager of the image: %s"
-msgstr ""
+msgstr "İmajın softcam yöneticisi: %s"
 
-msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
+msgid ""
+"Speed of the reader. 357 is the normal value. Too high: the card answers "
+"badly."
 msgstr ""
 
 msgid "Start"
-msgstr ""
+msgstr "Başlat"
 
 msgid "Start it again from the main menu, red key"
-msgstr ""
+msgstr "Ana menüden kırmızı tuşla yeniden başlatın"
 
 msgid ""
 "Start the OSCam of\n"
 "%s?"
 msgstr ""
+"Şu OSCam başlatılsın mı:\n"
+"%s?"
 
 msgid "Started"
-msgstr ""
+msgstr "Başladı"
 
 msgid "Statistics by channel"
-msgstr ""
+msgstr "Kanala göre istatistikler"
 
 msgid "Statistics reset"
-msgstr ""
+msgstr "İstatistikler sıfırlandı"
 
 msgid "Status"
-msgstr ""
+msgstr "Durum"
 
 msgid "Status and control of OSCam"
-msgstr ""
+msgstr "OSCam durumu ve denetimi"
 
 msgid "System and statistics"
-msgstr ""
+msgstr "Sistem ve istatistikler"
 
 msgid "Template applied"
-msgstr ""
+msgstr "Şablon uygulandı"
 
 msgid "Template saved"
-msgstr ""
+msgstr "Şablon kaydedildi"
 
 msgid "Templates"
-msgstr ""
+msgstr "Şablonlar"
 
 msgid "Test"
-msgstr ""
+msgstr "Sına"
 
 msgid "The OSCam manual says nothing about this option."
 msgstr ""
 
 msgid "The card does not list single packages"
-msgstr ""
+msgstr "Kart paketleri tek tek listelemiyor"
 
-msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
 msgstr ""
+"GitHub sertifikası denetlenemiyor. Alıcının tarihine bakın veya ca-"
+"certificates kurun."
 
 msgid "The client is no longer connected"
-msgstr ""
+msgstr "İstemci artık bağlı değil"
 
-msgid "The colour keys act on the selected row. What they do is written at the bottom."
+msgid ""
+"The colour keys act on the selected row. What they do is written at the "
+"bottom."
 msgstr ""
 
 msgid "The downloaded package is not complete. Try again later."
-msgstr ""
+msgstr "İndirilen paket eksik. Daha sonra yeniden deneyin."
 
 msgid "The entry is no longer there: open the list again"
-msgstr ""
+msgstr "Kayıt artık yok: listeyi yeniden açın"
 
 msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
-msgstr ""
+msgstr "Dosyada %d onaltılık hane var: OSCam'da bu uzunlukta anahtar yok."
 
-msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
+msgid ""
+"The files are always the ones OSCam is using: there is nothing to import. "
+"Their folder is written under OSCam configuration and Files. If the plugin "
+"does not find it, set it with MENU, Plugin settings."
 msgstr ""
 
 msgid "The files cannot be written. Look at the free space."
-msgstr ""
+msgstr "Dosyalar yazılamıyor. Boş alanı denetleyin."
 
 msgid "The name %s is already in use"
-msgstr ""
+msgstr "%s adı zaten kullanılıyor"
 
 msgid "The plugin contains no keys."
 msgstr ""
 
-msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
 msgstr ""
+"Eklenti bu OSCam'ın nasıl başlatılacağını bilmiyor. Alıcının softcam "
+"yöneticisinden bir kez başlatın: sonra eklenti de yapabilir."
 
-msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
+msgid ""
+"The plugin talks to OSCam through its web interface. On this receiver the "
+"address, the port and the password are read from oscam.conf: there is "
+"nothing to set."
 msgstr ""
 
 msgid "The server in use cannot be deleted"
-msgstr ""
+msgstr "Kullanılan sunucu silinemez"
 
 msgid "The web interface answered with error %s"
-msgstr ""
+msgstr "Web arayüzü %s hatasıyla yanıt verdi"
 
 msgid ""
 "The web interface is off: httpport is missing in\n"
@@ -1229,231 +1369,257 @@ msgid ""
 "\n"
 "Set port 8888 and start OSCam again?"
 msgstr ""
+"Web arayüzü kapalı: httpport eksik, dosya\n"
+"%s/oscam.conf\n"
+"\n"
+"Port 8888 yapılıp OSCam yeniden başlatılsın mı?"
 
 msgid "The web interface is read only (httpreadonly)"
-msgstr ""
+msgstr "Web arayüzü salt okunur (httpreadonly)"
 
-msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
 msgstr ""
+"Web arayüzü kapalı kalıyor: oscam.conf içinde httpuser ve httppwd'den "
+"yalnızca biri var. Ne yapılsın?"
 
 msgid "There is no oscam.conf in %s"
-msgstr ""
+msgstr "%s içinde oscam.conf yok"
 
 msgid "There is no template in this file"
-msgstr ""
+msgstr "Bu dosyada şablon yok"
 
 msgid "This OSCam does not manage the file %s"
-msgstr ""
+msgstr "Bu OSCam %s dosyasını yönetmiyor"
 
 msgid ""
 "This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
 "Another OSCam may already use that port: stop one of the two, or give them different httpport values."
 msgstr ""
+"Bu OSCam çalışıyor (PID %d) ama web arayüzü %d portunda yanıt vermiyor (dinlediği: %s).\n"
+"Bu portu başka bir OSCam kullanıyor olabilir: birini durdurun veya farklı httpport değerleri verin."
 
 msgid ""
 "This OSCam was built without web interface: the plugin needs another version of it.\n"
 "%s"
 msgstr ""
+"Bu OSCam web arayüzü olmadan derlenmiş: eklentiye başka bir sürüm gerekli.\n"
+"%s"
 
 msgid "This folder is empty"
-msgstr ""
+msgstr "Bu klasör boş"
 
 msgid "This is not a text file that can be read"
-msgstr ""
+msgstr "Bu, okunabilir bir metin dosyası değil"
 
 msgid "This reader is not in oscam.server"
-msgstr ""
+msgstr "Bu okuyucu oscam.server içinde yok"
 
 msgid "This receiver"
-msgstr ""
+msgstr "Bu alıcı"
 
 msgid "This receiver (DVB-API)"
-msgstr ""
+msgstr "Bu alıcı (DVB-API)"
 
 msgid "This receiver (automatic)"
-msgstr ""
+msgstr "Bu alıcı (otomatik)"
 
 msgid "This user is not in oscam.user"
-msgstr ""
+msgstr "Bu kullanıcı oscam.user içinde yok"
 
 msgid "Time on channel"
-msgstr ""
+msgstr "Kanaldaki süre"
 
 msgid "Tivusat card"
-msgstr ""
+msgstr "Tivusat kartı"
 
-msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
+msgid ""
+"To change something the web interface must not be read only: httpreadonly = "
+"0. If it is, the plugin offers to change it."
 msgstr ""
 
 msgid "To go back: open the file, MENU, Restore backup, then blue to save."
 msgstr ""
 
 msgid "Two OSCam start at boot"
-msgstr ""
+msgstr "Açılışta iki OSCam başlıyor"
 
 msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
-msgstr ""
+msgstr "Açılışta iki OSCam başlıyor ve birbirini bozuyor. Hangisi kalsın?"
 
-msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
+msgid ""
+"Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: "
+"USB readers."
 msgstr ""
 
 msgid "Type of receiver. For Enigma2: dreambox."
 msgstr ""
 
 msgid "Unblock"
-msgstr ""
+msgstr "Engeli kaldır"
 
 msgid "Unblock all"
-msgstr ""
+msgstr "Tümünü aç"
 
 msgid "Unblock all addresses?"
-msgstr ""
+msgstr "Tüm adreslerin engeli kaldırılsın mı?"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Bilinmiyor"
 
 msgid "Update now?"
-msgstr ""
+msgstr "Şimdi güncellensin mi?"
 
 msgid "Updates"
-msgstr ""
+msgstr "Güncellemeler"
 
 msgid "Updates of the card while watching. 1: yes."
 msgstr ""
 
-msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
+msgid ""
+"Updates: the plugin looks for them on GitHub once a day and asks before "
+"installing. By hand: MENU, Look for updates."
 msgstr ""
 
 msgid "User"
-msgstr ""
+msgstr "Kullanıcı"
 
 msgid "User (httpuser)"
-msgstr ""
+msgstr "Kullanıcı (httpuser)"
 
 msgid "User of the web interface."
 msgstr ""
 
 msgid "User or password of the web interface not accepted"
-msgstr ""
+msgstr "Web arayüzü kullanıcısı veya parolası kabul edilmedi"
 
 msgid "Users"
-msgstr ""
+msgstr "Kullanıcılar"
 
 msgid "Users online"
-msgstr ""
+msgstr "Çevrimiçi kullanıcılar"
 
 msgid "Users reloaded"
-msgstr ""
+msgstr "Kullanıcılar yeniden yüklendi"
 
 msgid "Uses the cards of this receiver before the others."
 msgstr ""
 
 msgid "Valid only"
-msgstr ""
+msgstr "Yalnızca geçerli"
 
 msgid "What the user can see with a monitor program. 0: nothing."
 msgstr ""
 
-msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
+msgid ""
+"Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, "
+"/dev/ttyUSB0 for many USB readers."
 msgstr ""
 
 msgid "Whole receiver"
-msgstr ""
+msgstr "Tüm alıcı"
 
 msgid "Write a password"
-msgstr ""
+msgstr "Parola yaz"
 
 msgid "Written"
-msgstr ""
+msgstr "Yazıldı"
 
 msgid "You cannot start it again from here"
-msgstr ""
+msgstr "Buradan yeniden başlatılamaz"
 
 msgid "active"
-msgstr ""
+msgstr "etkin"
 
 msgid "clients"
-msgstr ""
+msgstr "istemciler"
 
 msgid "dvbapi section and its local user"
-msgstr ""
+msgstr "dvbapi bölümü ve yerel kullanıcısı"
 
 msgid "expired"
-msgstr ""
+msgstr "süresi doldu"
 
 msgid "expires in %d days"
-msgstr ""
+msgstr "%d gün içinde doluyor"
 
 msgid "in use"
-msgstr ""
+msgstr "kullanımda"
 
 msgid "left"
-msgstr ""
+msgstr "sol"
 
 msgid "left / right: page"
 msgstr ""
 
 msgid "no web interface"
-msgstr ""
+msgstr "web arayüzü yok"
 
 msgid "not set"
-msgstr ""
+msgstr "ayarlanmadı"
 
 msgid "off"
-msgstr ""
+msgstr "kapalı"
 
 msgid "offline"
-msgstr ""
+msgstr "çevrimdışı"
 
 msgid "on"
-msgstr ""
+msgstr "açık"
 
 msgid "online"
-msgstr ""
+msgstr "çevrimiçi"
 
-msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
 msgstr ""
+"oscam.conf hazır ama OSCam alıcının softcam yöneticisinden yeniden "
+"başlatılmalı."
 
 msgid "oscam.conf not found: MENU, Plugin settings"
-msgstr ""
+msgstr "oscam.conf bulunamadı: MENU, Eklenti ayarları"
 
 msgid "read only"
-msgstr ""
+msgstr "salt okunur"
 
 msgid "reader"
-msgstr ""
+msgstr "okuyucu"
 
 msgid "right"
-msgstr ""
+msgstr "sağ"
 
 msgid "running"
-msgstr ""
+msgstr "çalışıyor"
 
 msgid "services"
-msgstr ""
+msgstr "servisler"
 
 msgid "stopped"
-msgstr ""
+msgstr "durdu"
 
 msgid "the idea, and the picon lookup"
 msgstr ""
 
 msgid "to release"
-msgstr ""
+msgstr "serbest kalmasına"
 
 msgid "unknown / global / shared / unique"
-msgstr ""
+msgstr "bilinmeyen / genel / paylaşılan / benzersiz"
 
 msgid "up / down: topic"
 msgstr ""
 
 msgid "user"
-msgstr ""
+msgstr "kullanıcı"
 
 msgid "valid"
-msgstr ""
+msgstr "geçerli"
 
-msgid "yes: OSCam opens the channels of this receiver. Without it the TV stays dark."
+msgid ""
+"yes: OSCam opens the channels of this receiver. Without it the TV stays "
+"dark."
 msgstr ""
 
 msgid "yes: nothing can be changed, not even with this plugin."
@@ -1469,4 +1635,4 @@ msgid "yes: the user cannot connect."
 msgstr ""
 
 msgid "yours"
-msgstr ""
+msgstr "sizin"

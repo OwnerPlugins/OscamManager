@@ -1,0 +1,1228 @@
+#
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   частина %d з %d"
+
+msgid " with \"%s\""
+msgstr " з \"%s\""
+
+msgid "%d blocked addresses"
+msgstr "Заблоковано адрес: %d"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "Знайдено байтів: %d. Який це ключ?"
+
+msgid "%d connected, %d watching"
+msgstr "підключено: %d, дивляться: %d"
+
+msgid "%d expired entries not shown"
+msgstr "приховано прострочених записів: %d"
+
+msgid "%d lines"
+msgstr "рядків: %d"
+
+msgid "%d options"
+msgstr "параметрів: %d"
+
+msgid "%d ready of %d"
+msgstr "готово %d з %d"
+
+msgid "%d users, %d online"
+msgstr "користувачів: %d, у мережі: %d"
+
+msgid "%dd %dh"
+msgstr "%dд %dг"
+
+msgid "%dd %s"
+msgstr "%dд %s"
+
+msgid "%s attempts, user %s"
+msgstr "спроб: %s, користувач %s"
+
+msgid "%s deleted"
+msgstr "%s видалено"
+
+msgid "%s disabled"
+msgstr "%s вимкнено"
+
+msgid "%s disconnected"
+msgstr "%s від'єднано"
+
+msgid "%s does not exist yet"
+msgstr "%s ще не існує"
+
+msgid "%s enabled"
+msgstr "%s увімкнено"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s завеликий для надсилання: збільште httpmaxrequestsize"
+
+msgid "%s restarted"
+msgstr "%s перезапущено"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "%s не збережено. Попередня версія в резервних копіях."
+
+msgid "%s, %d entries"
+msgstr "%s, записів: %d"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: байтів %d, OK"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: неприпустима довжина (цифр: %d), пропущено"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: довжину не прийнято OSCam (цифр: %d)"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "Дампи ATR, ECM і CW"
+
+msgid "About"
+msgstr "Про програму"
+
+msgid "Active readers"
+msgstr "Активні рідери"
+
+msgid "Add line"
+msgstr "Додати рядок"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Address unblocked"
+msgstr "Адресу розблоковано"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "Адреса, користувач і пароль не можуть містити пробілів."
+
+msgid "Advanced"
+msgstr "Додатково"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "Відповідь не розпізнано: можливо, OSCam застарий"
+
+msgid "Answered by"
+msgstr "Відповів"
+
+msgid "Apply a template"
+msgstr "Застосувати шаблон"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"Застосувати шаблон %s?\n"
+"Змінить: %s"
+
+msgid "Ask before commands"
+msgstr "Питати перед командами"
+
+msgid "Back in a few seconds"
+msgstr "Повернеться за кілька секунд"
+
+msgid "Blocked"
+msgstr "Заблоковано"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX надіслано / отримано / збіг"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Card entitlements"
+msgstr "Підписки картки"
+
+msgid "Card error"
+msgstr "Помилка картки"
+
+msgid "Card reader"
+msgstr "Картрідер"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "Картрідер приймача, перший слот"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "Картрідер приймача, другий слот"
+
+msgid "Card system"
+msgstr "Система картки"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Choose a file"
+msgstr "Виберіть файл"
+
+msgid "Clear"
+msgstr "Очистити"
+
+msgid "Clear the log?"
+msgstr "Очистити журнал?"
+
+msgid "Client ECM"
+msgstr "ECM клієнтів"
+
+msgid "Client traffic"
+msgstr "Трафік клієнтів"
+
+msgid "Close without saving the changes?"
+msgstr "Закрити без збереження змін?"
+
+msgid "Connected"
+msgstr "Підключено"
+
+msgid "Connected clients"
+msgstr "Підключені клієнти"
+
+msgid "Connected, idle"
+msgstr "Підключено, неактивний"
+
+msgid "Connection"
+msgstr "З'єднання"
+
+msgid "Connection OK: OSCam %s"
+msgstr "З'єднання OK: OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "Скопіювати їх у рідер %s?"
+
+msgid "Debug level"
+msgstr "Рівень налагодження"
+
+msgid "Default"
+msgstr "Типово"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Delete %s"
+msgstr "Видалити %s"
+
+msgid "Delete line"
+msgstr "Видалити рядок"
+
+msgid "Delete reader"
+msgstr "Видалити рідер"
+
+msgid "Delete the group %s?"
+msgstr "Видалити групу %s?"
+
+msgid "Delete the reader %s?"
+msgstr "Видалити рідер %s?"
+
+msgid "Delete the template %s?"
+msgstr "Видалити шаблон %s?"
+
+msgid "Delete the user %s?"
+msgstr "Видалити користувача %s?"
+
+msgid "Delete this server?"
+msgstr "Видалити цей сервер?"
+
+msgid "Description"
+msgstr "Опис"
+
+msgid "Detailed error messages"
+msgstr "Докладні повідомлення про помилки"
+
+msgid "Disable"
+msgstr "Вимкнути"
+
+msgid "Disable the reader %s?"
+msgstr "Вимкнути рідер %s?"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"Вимкнути користувача %s?\n"
+"Його буде від'єднано."
+
+msgid "Disabled"
+msgstr "Вимкнено"
+
+msgid "Disconnect"
+msgstr "Від'єднати"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"Від'єднати %s?\n"
+"Клієнт може знову підключитися сам."
+
+msgid "Distance from the edge"
+msgstr "Відступ від краю"
+
+msgid "ECM filtered (header / length)"
+msgstr "Відфільтровано ECM (заголовок / довжина)"
+
+msgid "ECM found"
+msgstr "ECM знайдено"
+
+msgid "ECM not found"
+msgstr "ECM не знайдено"
+
+msgid "ECM time"
+msgstr "Час ECM"
+
+msgid "ECMs per minute"
+msgstr "ECM за хвилину"
+
+msgid "Edit"
+msgstr "Змінити"
+
+msgid "Empty reader"
+msgstr "Порожній рідер"
+
+msgid "Enable"
+msgstr "Увімкнути"
+
+msgid "Enter a name first"
+msgstr "Спочатку введіть ім'я"
+
+msgid "Entitlements"
+msgstr "Підписки"
+
+msgid "Errors"
+msgstr "Помилки"
+
+msgid "Everything"
+msgstr "Усе"
+
+msgid "Expired"
+msgstr "Прострочено"
+
+msgid "Files"
+msgstr "Файли"
+
+msgid "Find"
+msgstr "Знайти"
+
+msgid "Find next \"%s\""
+msgstr "Знайти наступне \"%s\""
+
+msgid "Folders of the receiver"
+msgstr "Теки приймача"
+
+msgid "Free memory"
+msgstr "Вільна пам'ять"
+
+msgid "From a template"
+msgstr "Із шаблону"
+
+msgid "From cache"
+msgstr "З кешу"
+
+msgid "Full screen"
+msgstr "Повний екран"
+
+msgid "Guide"
+msgstr "Посібник"
+
+msgid "Idle"
+msgstr "Неактивний"
+
+msgid "Idle for"
+msgstr "Неактивний протягом"
+
+msgid "Ignored"
+msgstr "Проігноровано"
+
+msgid "Import"
+msgstr "Імпорт"
+
+msgid "Import keys from a file"
+msgstr "Імпорт ключів із файлу"
+
+msgid "Imported: %s"
+msgstr "Імпортовано: %s"
+
+msgid "Internal card slot 1"
+msgstr "Внутрішній слот картки 1"
+
+msgid "Internal card slot 2"
+msgstr "Внутрішній слот картки 2"
+
+msgid "Keys and pairing"
+msgstr "Ключі та прив'язка"
+
+msgid "Last %d ECMs"
+msgstr "Останні ECM: %d"
+
+msgid "Last ECM time"
+msgstr "Час останнього ECM"
+
+msgid "Level %d, OK switches on or off"
+msgstr "Рівень %d, OK вмикає або вимикає"
+
+msgid "Limits"
+msgstr "Обмеження"
+
+msgid "Line %d"
+msgstr "Рядок %d"
+
+msgid "List emptied"
+msgstr "Список очищено"
+
+msgid "Live log"
+msgstr "Журнал наживо"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "Навантаження 1 / 5 / 15 хв"
+
+msgid "Loadbalancer weight"
+msgstr "Вага loadbalancer"
+
+msgid "Loaded. Press blue to save it."
+msgstr "Завантажено. Натисніть синю, щоб зберегти."
+
+msgid "Log"
+msgstr "Журнал"
+
+msgid "Log cleared"
+msgstr "Журнал очищено"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: змінити, шаблон, імпорт ключів..."
+
+msgid "MENU: other commands"
+msgstr "MENU: інші команди"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: налаштування, про програму   HELP: посібник"
+
+msgid "Main settings"
+msgstr "Основні налаштування"
+
+msgid "Mouse USB reader"
+msgstr "USB-рідер Mouse"
+
+msgid "Name"
+msgstr "Ім'я"
+
+msgid "Name of the group"
+msgstr "Назва групи"
+
+msgid "Name of the template"
+msgstr "Назва шаблону"
+
+msgid "Needs init"
+msgstr "Потрібен init"
+
+msgid "Network"
+msgstr "Мережа"
+
+msgid "New"
+msgstr "Новий"
+
+msgid "New line"
+msgstr "Новий рядок"
+
+msgid "New reader"
+msgstr "Новий рідер"
+
+msgid "New user"
+msgstr "Новий користувач"
+
+msgid "Next part"
+msgstr "Наступна частина"
+
+msgid "No ECM yet"
+msgstr "ECM ще немає"
+
+msgid "No address is blocked"
+msgstr "Немає заблокованих адрес"
+
+msgid "No client is connected"
+msgstr "Немає підключених клієнтів"
+
+msgid "No debug"
+msgstr "Без налагодження"
+
+msgid "No entitlement on this card"
+msgstr "На цій картці немає підписок"
+
+msgid "No key found in this file"
+msgstr "У цьому файлі немає ключів"
+
+msgid "No reader has answered yet"
+msgstr "Жоден рідер ще не відповів"
+
+msgid "No service group"
+msgstr "Немає групи сервісів"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "Немає статистики: loadbalancer має бути активним"
+
+msgid "No template"
+msgstr "Немає шаблону"
+
+msgid "Not found"
+msgstr "Не знайдено"
+
+msgid "Nothing to save"
+msgstr "Нічого зберігати"
+
+msgid "OK selects the server in use"
+msgstr "OK вибирає сервер, що використовується"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: змінити   вліво / вправо: інше значення   HELP: пояснення"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: змінити рядок   MENU: пошук, копії"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: увесь рядок   MENU: фільтр   HELP"
+
+msgid "OSCam configuration"
+msgstr "Налаштування OSCam"
+
+msgid "OSCam does not answer"
+msgstr "OSCam не відповідає"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "OSCam не від'єднує клієнта dvbapi"
+
+msgid "OSCam folder"
+msgstr "Тека OSCam"
+
+msgid "OSCam folder (automatic)"
+msgstr "Тека OSCam (автоматично)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "Тека OSCam (вибрана вами)"
+
+msgid "OSCam is restarting"
+msgstr "OSCam перезапускається"
+
+msgid "OSCam is shutting down"
+msgstr "OSCam вимикається"
+
+msgid "OSCam memory"
+msgstr "Пам'ять OSCam"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam відхиляє цю адресу: перевірте httpallowed"
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "Online for"
+msgstr "У мережі протягом"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "Власна картка у слоті 1. Ключі не додаються"
+
+msgid "Password (httppwd)"
+msgstr "Пароль (httppwd)"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Paused"
+msgstr "Призупинено"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "Рідер Phoenix / mouse на адаптері USB-serial"
+
+msgid "Plugin settings"
+msgstr "Налаштування плагіна"
+
+msgid "Port"
+msgstr "Порт"
+
+msgid "Previous part"
+msgstr "Попередня частина"
+
+msgid "Processes"
+msgstr "Процеси"
+
+msgid "Protocol"
+msgstr "Протокол"
+
+msgid "Provider"
+msgstr "Провайдер"
+
+msgid "Put your own .template files in the folder above"
+msgstr "Покладіть свої файли .template у теку вище"
+
+msgid "Read again"
+msgstr "Перечитати"
+
+msgid "Read the card again"
+msgstr "Прочитати картку знову"
+
+msgid "Reader"
+msgstr "Рідер"
+
+msgid "Reader device, I/O layer"
+msgstr "Пристрій рідера, рівень I/O"
+
+msgid "Reader device, IFD layer"
+msgstr "Пристрій рідера, рівень IFD"
+
+msgid "Reader statistics"
+msgstr "Статистика рідерів"
+
+msgid "Reader traffic"
+msgstr "Трафік рідерів"
+
+msgid "Readers"
+msgstr "Рідери"
+
+msgid "Readers and cards"
+msgstr "Рідери та картки"
+
+msgid "Readers reloaded"
+msgstr "Рідери перезавантажено"
+
+msgid "Reading %s..."
+msgstr "Читання %s..."
+
+msgid "Reading the card again"
+msgstr "Картка читається знову"
+
+msgid "Reading..."
+msgstr "Читання..."
+
+msgid "Reads oscam.server again"
+msgstr "Перечитує oscam.server"
+
+msgid "Reads oscam.user again"
+msgstr "Перечитує oscam.user"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+msgid "Refresh every 2 s"
+msgstr "Оновлення кожні 2 с"
+
+msgid "Reload readers"
+msgstr "Перезавантажити рідери"
+
+msgid "Reload readers (oscam.server)"
+msgstr "Перезавантажити рідери (oscam.server)"
+
+msgid "Reload users"
+msgstr "Перезавантажити користувачів"
+
+msgid "Reload users (oscam.user)"
+msgstr "Перезавантажити користувачів (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"Замінити вміст %s на\n"
+"%s?"
+
+msgid "Reset stats"
+msgstr "Скинути"
+
+msgid "Reset the statistics of %s?"
+msgstr "Скинути статистику %s?"
+
+msgid "Reset the statistics of all readers"
+msgstr "Скинути статистику всіх рідерів"
+
+msgid "Reset the statistics of all readers?"
+msgstr "Скинути статистику всіх рідерів?"
+
+msgid "Reset the statistics of all users"
+msgstr "Скинути статистику всіх користувачів"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "Скинути статистику всіх користувачів і рідерів?"
+
+msgid "Reset the statistics of all users?"
+msgstr "Скинути статистику всіх користувачів?"
+
+msgid "Restart"
+msgstr "Перезапустити"
+
+msgid "Restart OSCam"
+msgstr "Перезапустити OSCam"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Перезапустити OSCam?\n"
+"Усіх клієнтів буде від'єднано."
+
+msgid "Restart and shutdown"
+msgstr "Перезапуск і вимкнення"
+
+msgid "Restart the reader %s?"
+msgstr "Перезапустити рідер %s?"
+
+msgid "Restore backup of %s"
+msgstr "Відновити копію %s"
+
+msgid "Resume"
+msgstr "Продовжити"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"Зберегти %s?\n"
+"Попередня версія залишиться як резервна копія."
+
+msgid "Save as template (without keys)"
+msgstr "Зберегти як шаблон (без ключів)"
+
+msgid "Saved"
+msgstr "Збережено"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"Збережено. Зміни наберуть чинності після перезапуску OSCam.\n"
+"Перезапустити зараз?"
+
+msgid "Saving..."
+msgstr "Збереження..."
+
+msgid "Seconds between ECMs"
+msgstr "Секунд між ECM"
+
+msgid "Section"
+msgstr "Розділ"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "USB-рідер Serial, за потреби змініть пристрій"
+
+msgid "Server profile"
+msgstr "Профіль сервера"
+
+msgid "Servers"
+msgstr "Сервери"
+
+msgid "Service group"
+msgstr "Група сервісів"
+
+msgid "Service groups"
+msgstr "Групи сервісів"
+
+msgid "Show expired"
+msgstr "Прострочені"
+
+msgid "Show in the extensions menu"
+msgstr "Показувати в меню розширень"
+
+msgid "Show only the lines with"
+msgstr "Показати лише рядки з"
+
+msgid "Show picons"
+msgstr "Показувати пікони"
+
+msgid "Shut down OSCam"
+msgstr "Вимкнути OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"Вимкнути OSCam?\n"
+"Усіх клієнтів буде від'єднано. Щоб запустити його знову, скористайтеся менеджером softcam приймача."
+
+msgid "Side of the panel"
+msgstr "Сторона панелі"
+
+msgid "Skipped"
+msgstr "Пропущено"
+
+msgid "Smaller"
+msgstr "Менше"
+
+msgid "Smargo USB reader"
+msgstr "USB-рідер Smargo"
+
+msgid "Started"
+msgstr "Запущено"
+
+msgid "Statistics by channel"
+msgstr "Статистика за каналами"
+
+msgid "Statistics reset"
+msgstr "Статистику скинуто"
+
+msgid "Status"
+msgstr "Стан"
+
+msgid "Status and control of OSCam"
+msgstr "Стан і керування OSCam"
+
+msgid "System and statistics"
+msgstr "Система та статистика"
+
+msgid "Template applied"
+msgstr "Шаблон застосовано"
+
+msgid "Template saved"
+msgstr "Шаблон збережено"
+
+msgid "Templates"
+msgstr "Шаблони"
+
+msgid "Test"
+msgstr "Перевірити"
+
+msgid "The client is no longer connected"
+msgstr "Клієнт більше не підключений"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "Запису більше немає: відкрийте список знову"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "У файлі %d шістнадцяткових цифр: OSCam не має ключа такої довжини."
+
+msgid "The name %s is already in use"
+msgstr "Ім'я %s уже використовується"
+
+msgid "The server in use cannot be deleted"
+msgstr "Сервер, що використовується, не можна видалити"
+
+msgid "The web interface answered with error %s"
+msgstr "Вебінтерфейс відповів помилкою %s"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "Вебінтерфейс лише для читання (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "У %s немає oscam.conf"
+
+msgid "There is no template in this file"
+msgstr "У цьому файлі немає шаблону"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "Цей OSCam не керує файлом %s"
+
+msgid "This folder is empty"
+msgstr "Ця тека порожня"
+
+msgid "This is not a text file that can be read"
+msgstr "Це не текстовий файл, який можна прочитати"
+
+msgid "This reader is not in oscam.server"
+msgstr "Цього рідера немає в oscam.server"
+
+msgid "This receiver"
+msgstr "Цей приймач"
+
+msgid "This receiver (DVB-API)"
+msgstr "Цей приймач (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "Цей приймач (автоматично)"
+
+msgid "This user is not in oscam.user"
+msgstr "Цього користувача немає в oscam.user"
+
+msgid "Time on channel"
+msgstr "Час на каналі"
+
+msgid "Tivusat card"
+msgstr "Картка Tivusat"
+
+msgid "Unblock"
+msgstr "Зняти"
+
+msgid "Unblock all"
+msgstr "Зняти всі"
+
+msgid "Unblock all addresses?"
+msgstr "Розблокувати всі адреси?"
+
+msgid "Unknown"
+msgstr "Невідомо"
+
+msgid "User"
+msgstr "Користувач"
+
+msgid "User (httpuser)"
+msgstr "Користувач (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "Користувача або пароль вебінтерфейсу не прийнято"
+
+msgid "Users"
+msgstr "Користувачі"
+
+msgid "Users online"
+msgstr "Користувачі в мережі"
+
+msgid "Users reloaded"
+msgstr "Користувачів перезавантажено"
+
+msgid "Valid only"
+msgstr "Лише чинні"
+
+msgid "Written"
+msgstr "Записано"
+
+msgid "You cannot start it again from here"
+msgstr "Звідси його не можна запустити знову"
+
+msgid "active"
+msgstr "активний"
+
+msgid "clients"
+msgstr "клієнти"
+
+msgid "dvbapi section and its local user"
+msgstr "розділ dvbapi та його локальний користувач"
+
+msgid "expired"
+msgstr "прострочено"
+
+msgid "expires in %d days"
+msgstr "спливає за днів: %d"
+
+msgid "in use"
+msgstr "використовується"
+
+msgid "left"
+msgstr "зліва"
+
+msgid "not set"
+msgstr "не задано"
+
+msgid "off"
+msgstr "вимк."
+
+msgid "offline"
+msgstr "не в мережі"
+
+msgid "on"
+msgstr "увімк."
+
+msgid "online"
+msgstr "у мережі"
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "oscam.conf не знайдено: MENU, Налаштування плагіна"
+
+msgid "read only"
+msgstr "лише читання"
+
+msgid "reader"
+msgstr "рідер"
+
+msgid "right"
+msgstr "справа"
+
+msgid "services"
+msgstr "сервіси"
+
+msgid "to release"
+msgstr "до розблокування"
+
+msgid "unknown / global / shared / unique"
+msgstr "невідомі / загальні / спільні / унікальні"
+
+msgid "user"
+msgstr "користувач"
+
+msgid "valid"
+msgstr "чинна"
+
+msgid "yours"
+msgstr "ваші"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"OSCam досі лише для читання: він не використовує файл\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam лише для читання і відхиляє всі зміни.\n"
+"На тому приймачі задайте httpreadonly = 0 у розділі [webif] файлу oscam.conf і перезапустіть OSCam."
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam лише для читання: httpreadonly = 1 у\n"
+"%s\n"
+"\n"
+"Дозволити зміни? Плагін запише 0 і перезапустить OSCam. Канал може зупинитися на кілька секунд."
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"OSCam працює лише для читання, але це не записано в\n"
+"%s\n"
+"\n"
+"Перезапустити OSCam, щоб він знову прочитав файл?"
+
+msgid "Changes are now allowed"
+msgstr "Зміни тепер дозволено"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr ""
+"oscam.conf готовий, але OSCam треба перезапустити в менеджері softcam "
+"приймача."
+
+msgid "Allow changes"
+msgstr "Дозволити зміни"
+
+msgid "Read only   MENU: find"
+msgstr "Лише читання   MENU: пошук"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam лише для читання: MENU, Дозволити зміни"
+
+msgid "Not loaded"
+msgstr "Не завантажено"
+
+msgid "The card does not list single packages"
+msgstr "Картка не перелічує окремі пакети"
+
+msgid "Card %s"
+msgstr "Картка %s"
+
+msgid "running"
+msgstr "працює"
+
+msgid "stopped"
+msgstr "зупинено"
+
+msgid "no web interface"
+msgstr "без вебінтерфейсу"
+
+msgid "Look for updates when it opens"
+msgstr "Шукати оновлення під час відкриття"
+
+msgid "GitHub cannot be reached."
+msgstr "GitHub недоступний."
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr ""
+"Не вдається перевірити сертифікат GitHub. Перевірте дату приймача або "
+"встановіть ca-certificates."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "Завантажений пакет неповний. Спробуйте пізніше."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "Не вдається записати файли. Перевірте вільне місце."
+
+msgid "Updates"
+msgstr "Оновлення"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s — остання версія."
+
+msgid "Looking for updates..."
+msgstr "Пошук оновлень..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "Доступний OscamManager %s, у вас %s."
+
+msgid "Update now?"
+msgstr "Оновити зараз?"
+
+msgid "Not updated: version %s stays."
+msgstr "Не оновлено: залишається версія %s."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "OscamManager %s встановлено. Перезапустити GUI зараз?"
+
+msgid "Installing the update..."
+msgstr "Встановлення оновлення..."
+
+msgid "Look for updates"
+msgstr "Шукати оновлення"
+
+msgid "Whole receiver"
+msgstr "Увесь приймач"
+
+msgid "Server"
+msgstr "Сервер"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+"Плагін не знає, як запустити цей OSCam. Запустіть його один раз у менеджері "
+"softcam приймача: потім зможе і плагін."
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr ""
+"OSCam запущено, але його вебінтерфейс не відповідає. Перевірте httpport в "
+"oscam.conf."
+
+msgid "Start it again from the main menu, red key"
+msgstr "Запустіть його знову з головного меню, червона кнопка"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Вимкнути OSCam?\n"
+"Усіх клієнтів буде від'єднано."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam не відповідає: червона запускає його"
+
+msgid "OSCam is running"
+msgstr "OSCam працює"
+
+msgid "OSCam is starting..."
+msgstr "OSCam запускається..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Імена й адреси приховано, крім форм редагування"
+
+msgid "Names and addresses are shown"
+msgstr "Імена й адреси показано"
+
+msgid "Start"
+msgstr "Запустити"
+
+msgid "Show names and addresses"
+msgstr "Показати імена й адреси"
+
+msgid "Hide names and addresses"
+msgstr "Приховати імена й адреси"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr ""
+"Працює інший OSCam. Спочатку зупиніть його: обидва використовували б ту саму"
+" картку."
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Запустити OSCam із\n"
+"%s?"
+
+msgid "How is OSCam started?"
+msgstr "Як запускається OSCam?"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"На цьому приймачі вже працює OSCam, але його вебінтерфейс не знайдено.\n"
+"Його тека і порти, які він слухає:\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Цей OSCam працює (PID %d), але вебінтерфейс не відповідає на порту %d (слухає: %s).\n"
+"Можливо, порт зайнятий іншим OSCam: зупиніть один із них або задайте різні httpport."
+
+msgid "Choose which OSCam to start"
+msgstr "Вибрати OSCam для запуску"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam працює без вебінтерфейсу: червона перезапускає"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam уже працює, але без вебінтерфейсу. Так буває, якщо порт був зайнятий під час запуску, наприклад іншим OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Перезапустити?"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "З наступного завантаження запуститься лише один OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr ""
+"Під час завантаження запускаються два OSCam і заважають один одному. Який "
+"залишити?"
+
+msgid "Softcam manager of the image: %s"
+msgstr "Менеджер softcam образу: %s"
+
+msgid "Leave both"
+msgstr "Залишити обидва"
+
+msgid "Two OSCam start at boot"
+msgstr "Під час завантаження запускаються два OSCam"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Цей OSCam зібрано без вебінтерфейсу: плагіну потрібна інша версія.\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr ""
+"Вебінтерфейс лишається закритим: в oscam.conf є лише одне з httpuser і "
+"httppwd. Що робити?"
+
+msgid "Write a password"
+msgstr "Ввести пароль"
+
+msgid "Password of the web interface"
+msgstr "Пароль вебінтерфейсу"
+
+msgid "No user and no password"
+msgstr "Без користувача і без пароля"
+
+msgid "Nothing"
+msgstr "Нічого"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"Вебінтерфейс вимкнено: немає httpport у\n"
+"%s/oscam.conf\n"
+"\n"
+"Задати порт 8888 і перезапустити OSCam?"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"

@@ -3,6 +3,6 @@ P="/usr/lib/enigma2/python/Plugins/Extensions/OscamManager"
 find "$P" -name '__pycache__' -type d -exec rm -rf {} + > /dev/null 2>&1
 find "$P" -type f -exec chmod 644 {} \; > /dev/null 2>&1
 find "$P" -type d -exec chmod 755 {} \; > /dev/null 2>&1
-echo "OscamManager 1.3 installed successfully."
+echo "OscamManager 1.3.1 installed successfully."
 echo "Please restart Enigma2 to load the plugin."
 exit 0

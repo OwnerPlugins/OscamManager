@@ -1,0 +1,1221 @@
+#
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "   part %d of %d"
+msgstr "   جزء %d من %d"
+
+msgid " with \"%s\""
+msgstr " مع \"%s\""
+
+msgid "%d blocked addresses"
+msgstr "%d عناوين محظورة"
+
+msgid "%d bytes found. Which key is it?"
+msgstr "تم العثور على %d بايت. أي مفتاح هو؟"
+
+msgid "%d connected, %d watching"
+msgstr "%d متصل، %d يشاهد"
+
+msgid "%d expired entries not shown"
+msgstr "%d إدخالات منتهية غير معروضة"
+
+msgid "%d lines"
+msgstr "%d أسطر"
+
+msgid "%d options"
+msgstr "%d خيارات"
+
+msgid "%d ready of %d"
+msgstr "%d جاهز من %d"
+
+msgid "%d users, %d online"
+msgstr "%d مستخدمين، %d متصل"
+
+msgid "%dd %dh"
+msgstr "%dي %dس"
+
+msgid "%dd %s"
+msgstr "%dي %s"
+
+msgid "%s attempts, user %s"
+msgstr "%s محاولات، المستخدم %s"
+
+msgid "%s deleted"
+msgstr "تم حذف %s"
+
+msgid "%s disabled"
+msgstr "تم تعطيل %s"
+
+msgid "%s disconnected"
+msgstr "تم فصل %s"
+
+msgid "%s does not exist yet"
+msgstr "%s غير موجود بعد"
+
+msgid "%s enabled"
+msgstr "تم تفعيل %s"
+
+msgid "%s is too large to be sent: raise httpmaxrequestsize"
+msgstr "%s كبير جدا للإرسال: ارفع قيمة httpmaxrequestsize"
+
+msgid "%s restarted"
+msgstr "تمت إعادة تشغيل %s"
+
+msgid "%s was not saved. The previous version is in the backups."
+msgstr "لم يتم حفظ %s. النسخة السابقة في النسخ الاحتياطية."
+
+msgid "%s, %d entries"
+msgstr "%s، %d إدخالات"
+
+msgid "%s: %d bytes, OK"
+msgstr "%s: %d بايت، جيد"
+
+msgid "%s: length not accepted (%d digits), skipped"
+msgstr "%s: طول غير مقبول (%d رقم)، تم تخطيه"
+
+msgid "%s: length not accepted by OSCam (%d digits)"
+msgstr "%s: طول لا يقبله OSCam (%d رقم)"
+
+msgid "ATR, ECM and CW dumps"
+msgstr "تفريغات ATR و ECM و CW"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Active readers"
+msgstr "القارئات النشطة"
+
+msgid "Add line"
+msgstr "إضافة سطر"
+
+msgid "Address"
+msgstr "العنوان"
+
+msgid "Address unblocked"
+msgstr "تم إلغاء حظر العنوان"
+
+msgid "Address, user and password cannot contain spaces."
+msgstr "لا يمكن أن يحتوي العنوان والمستخدم وكلمة المرور على مسافات."
+
+msgid "Advanced"
+msgstr "متقدم"
+
+msgid "Answer not understood: OSCam may be too old"
+msgstr "رد غير مفهوم: قد يكون OSCam قديما جدا"
+
+msgid "Answered by"
+msgstr "أجاب عنه"
+
+msgid "Apply a template"
+msgstr "تطبيق قالب"
+
+msgid ""
+"Apply the template %s?\n"
+"It changes: %s"
+msgstr ""
+"تطبيق القالب %s؟\n"
+"يغير: %s"
+
+msgid "Ask before commands"
+msgstr "السؤال قبل الأوامر"
+
+msgid "Back in a few seconds"
+msgstr "سيعود خلال ثوان"
+
+msgid "Blocked"
+msgstr "محظور"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Card entitlements"
+msgstr "اشتراكات البطاقة"
+
+msgid "Card error"
+msgstr "خطأ في البطاقة"
+
+msgid "Card reader"
+msgstr "قارئ البطاقات"
+
+msgid "Card reader of the receiver, first slot"
+msgstr "قارئ بطاقات الجهاز، الفتحة الأولى"
+
+msgid "Card reader of the receiver, second slot"
+msgstr "قارئ بطاقات الجهاز، الفتحة الثانية"
+
+msgid "Card system"
+msgstr "نظام البطاقة"
+
+msgid "Channel"
+msgstr "القناة"
+
+msgid "Choose a file"
+msgstr "اختر ملفا"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Clear the log?"
+msgstr "مسح السجل؟"
+
+msgid "Client traffic"
+msgstr "بيانات العملاء"
+
+msgid "Close without saving the changes?"
+msgstr "إغلاق دون حفظ التغييرات؟"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Connected clients"
+msgstr "العملاء المتصلون"
+
+msgid "Connected, idle"
+msgstr "متصل، خامل"
+
+msgid "Connection"
+msgstr "الاتصال"
+
+msgid "Connection OK: OSCam %s"
+msgstr "الاتصال جيد: OSCam %s"
+
+msgid "Copy them into the reader %s?"
+msgstr "نسخها إلى القارئ %s؟"
+
+msgid "Debug level"
+msgstr "مستوى التصحيح"
+
+msgid "Default"
+msgstr "افتراضي"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete %s"
+msgstr "حذف %s"
+
+msgid "Delete line"
+msgstr "حذف السطر"
+
+msgid "Delete reader"
+msgstr "حذف القارئ"
+
+msgid "Delete the group %s?"
+msgstr "حذف المجموعة %s؟"
+
+msgid "Delete the reader %s?"
+msgstr "حذف القارئ %s؟"
+
+msgid "Delete the template %s?"
+msgstr "حذف القالب %s؟"
+
+msgid "Delete the user %s?"
+msgstr "حذف المستخدم %s؟"
+
+msgid "Delete this server?"
+msgstr "حذف هذا الخادم؟"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Detailed error messages"
+msgstr "رسائل خطأ مفصلة"
+
+msgid "Disable"
+msgstr "تعطيل"
+
+msgid "Disable the reader %s?"
+msgstr "تعطيل القارئ %s؟"
+
+msgid ""
+"Disable the user %s?\n"
+"It will be disconnected."
+msgstr ""
+"تعطيل المستخدم %s؟\n"
+"سيتم فصله."
+
+msgid "Disabled"
+msgstr "معطل"
+
+msgid "Disconnect"
+msgstr "فصل"
+
+msgid ""
+"Disconnect %s?\n"
+"The client may connect again by itself."
+msgstr ""
+"فصل %s؟\n"
+"قد يتصل العميل مجددا من تلقاء نفسه."
+
+msgid "Distance from the edge"
+msgstr "المسافة من الحافة"
+
+msgid "ECM filtered (header / length)"
+msgstr "ECM المصفاة (الترويسة / الطول)"
+
+msgid "ECM found"
+msgstr "ECM الموجودة"
+
+msgid "ECM not found"
+msgstr "ECM غير الموجودة"
+
+msgid "ECM time"
+msgstr "زمن ECM"
+
+msgid "ECMs per minute"
+msgstr "عدد ECM في الدقيقة"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Empty reader"
+msgstr "قارئ فارغ"
+
+msgid "Enable"
+msgstr "تفعيل"
+
+msgid "Enter a name first"
+msgstr "أدخل اسما أولا"
+
+msgid "Entitlements"
+msgstr "الاشتراكات"
+
+msgid "Errors"
+msgstr "الأخطاء"
+
+msgid "Everything"
+msgstr "الكل"
+
+msgid "Expired"
+msgstr "منتهي"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "Find"
+msgstr "بحث"
+
+msgid "Find next \"%s\""
+msgstr "البحث عن \"%s\" التالي"
+
+msgid "Folders of the receiver"
+msgstr "مجلدات الجهاز"
+
+msgid "Free memory"
+msgstr "الذاكرة الحرة"
+
+msgid "From a template"
+msgstr "من قالب"
+
+msgid "From cache"
+msgstr "من الذاكرة المؤقتة"
+
+msgid "Full screen"
+msgstr "ملء الشاشة"
+
+msgid "Guide"
+msgstr "الدليل"
+
+msgid "Idle"
+msgstr "خامل"
+
+msgid "Idle for"
+msgstr "خامل منذ"
+
+msgid "Ignored"
+msgstr "تم تجاهله"
+
+msgid "Import"
+msgstr "استيراد"
+
+msgid "Import keys from a file"
+msgstr "استيراد المفاتيح من ملف"
+
+msgid "Imported: %s"
+msgstr "تم استيراد: %s"
+
+msgid "Internal card slot 1"
+msgstr "فتحة البطاقة الداخلية 1"
+
+msgid "Internal card slot 2"
+msgstr "فتحة البطاقة الداخلية 2"
+
+msgid "Keys and pairing"
+msgstr "المفاتيح والاقتران"
+
+msgid "Last %d ECMs"
+msgstr "آخر %d من ECM"
+
+msgid "Last ECM time"
+msgstr "زمن آخر ECM"
+
+msgid "Level %d, OK switches on or off"
+msgstr "المستوى %d، زر OK يشغل أو يوقف"
+
+msgid "Limits"
+msgstr "الحدود"
+
+msgid "Line %d"
+msgstr "السطر %d"
+
+msgid "List emptied"
+msgstr "تم تفريغ القائمة"
+
+msgid "Live log"
+msgstr "السجل المباشر"
+
+msgid "Load 1 / 5 / 15 min"
+msgstr "الحمل 1 / 5 / 15 دقيقة"
+
+msgid "Loadbalancer weight"
+msgstr "وزن loadbalancer"
+
+msgid "Loaded. Press blue to save it."
+msgstr "تم التحميل. اضغط الأزرق للحفظ."
+
+msgid "Log"
+msgstr "السجل"
+
+msgid "Log cleared"
+msgstr "تم مسح السجل"
+
+msgid "MENU: edit, template, import keys..."
+msgstr "MENU: تعديل، قالب، استيراد المفاتيح..."
+
+msgid "MENU: other commands"
+msgstr "MENU: أوامر أخرى"
+
+msgid "MENU: settings, about   HELP: guide"
+msgstr "MENU: الإعدادات، حول   HELP: الدليل"
+
+msgid "Main settings"
+msgstr "الإعدادات الرئيسية"
+
+msgid "Mouse USB reader"
+msgstr "قارئ USB من نوع Mouse"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Name of the group"
+msgstr "اسم المجموعة"
+
+msgid "Name of the template"
+msgstr "اسم القالب"
+
+msgid "Needs init"
+msgstr "يحتاج إلى init"
+
+msgid "Network"
+msgstr "الشبكة"
+
+msgid "New"
+msgstr "جديد"
+
+msgid "New line"
+msgstr "سطر جديد"
+
+msgid "New reader"
+msgstr "قارئ جديد"
+
+msgid "New user"
+msgstr "مستخدم جديد"
+
+msgid "Next part"
+msgstr "الجزء التالي"
+
+msgid "No ECM yet"
+msgstr "لا يوجد ECM بعد"
+
+msgid "No address is blocked"
+msgstr "لا توجد عناوين محظورة"
+
+msgid "No client is connected"
+msgstr "لا يوجد عميل متصل"
+
+msgid "No debug"
+msgstr "بدون تصحيح"
+
+msgid "No entitlement on this card"
+msgstr "لا توجد اشتراكات على هذه البطاقة"
+
+msgid "No key found in this file"
+msgstr "لا يوجد مفتاح في هذا الملف"
+
+msgid "No reader has answered yet"
+msgstr "لم يرد أي قارئ بعد"
+
+msgid "No service group"
+msgstr "لا توجد مجموعة خدمات"
+
+msgid "No statistics: the loadbalancer must be active"
+msgstr "لا توجد إحصاءات: يجب أن يكون loadbalancer نشطا"
+
+msgid "No template"
+msgstr "لا يوجد قالب"
+
+msgid "Not found"
+msgstr "غير موجود"
+
+msgid "Nothing to save"
+msgstr "لا شيء للحفظ"
+
+msgid "OK selects the server in use"
+msgstr "زر OK يختار الخادم المستخدم"
+
+msgid "OK: edit   left / right: change   HELP: explanation"
+msgstr "OK: تعديل   يسار / يمين: تغيير   HELP: شرح"
+
+msgid "OK: edit line   MENU: find, backups"
+msgstr "OK: تعديل السطر   MENU: بحث، نسخ احتياطية"
+
+msgid "OK: whole line   MENU: filter   HELP"
+msgstr "OK: السطر كاملا   MENU: تصفية   HELP"
+
+msgid "OSCam configuration"
+msgstr "إعداد OSCam"
+
+msgid "OSCam does not answer"
+msgstr "لا يرد OSCam"
+
+msgid "OSCam does not disconnect the dvbapi client"
+msgstr "لا يفصل OSCam عميل dvbapi"
+
+msgid "OSCam folder"
+msgstr "مجلد OSCam"
+
+msgid "OSCam folder (automatic)"
+msgstr "مجلد OSCam (تلقائي)"
+
+msgid "OSCam folder (chosen by you)"
+msgstr "مجلد OSCam (اخترته أنت)"
+
+msgid "OSCam is restarting"
+msgstr "تتم إعادة تشغيل OSCam"
+
+msgid "OSCam is shutting down"
+msgstr "يتم إيقاف OSCam"
+
+msgid "OSCam memory"
+msgstr "ذاكرة OSCam"
+
+msgid "OSCam refuses this address: check httpallowed"
+msgstr "يرفض OSCam هذا العنوان: تحقق من httpallowed"
+
+msgid "Off"
+msgstr "إيقاف"
+
+msgid "Online for"
+msgstr "متصل منذ"
+
+msgid "Own card in slot 1. Keys are not included"
+msgstr "بطاقتك في الفتحة 1. المفاتيح غير مرفقة"
+
+msgid "Password (httppwd)"
+msgstr "كلمة المرور (httppwd)"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "Paused"
+msgstr "متوقف مؤقتا"
+
+msgid "Phoenix / mouse reader on a USB serial adapter"
+msgstr "قارئ Phoenix / mouse على محول USB تسلسلي"
+
+msgid "Plugin settings"
+msgstr "إعدادات الإضافة"
+
+msgid "Port"
+msgstr "المنفذ"
+
+msgid "Previous part"
+msgstr "الجزء السابق"
+
+msgid "Processes"
+msgstr "العمليات"
+
+msgid "Protocol"
+msgstr "البروتوكول"
+
+msgid "Provider"
+msgstr "المزود"
+
+msgid "Put your own .template files in the folder above"
+msgstr "ضع ملفات .template الخاصة بك في المجلد أعلاه"
+
+msgid "Read again"
+msgstr "إعادة القراءة"
+
+msgid "Read the card again"
+msgstr "إعادة قراءة البطاقة"
+
+msgid "Reader"
+msgstr "القارئ"
+
+msgid "Reader device, I/O layer"
+msgstr "جهاز القارئ، طبقة I/O"
+
+msgid "Reader device, IFD layer"
+msgstr "جهاز القارئ، طبقة IFD"
+
+msgid "Reader statistics"
+msgstr "إحصاءات القارئات"
+
+msgid "Reader traffic"
+msgstr "بيانات القارئات"
+
+msgid "Readers"
+msgstr "القارئات"
+
+msgid "Readers and cards"
+msgstr "القارئات والبطاقات"
+
+msgid "Readers reloaded"
+msgstr "أعيد تحميل القارئات"
+
+msgid "Reading %s..."
+msgstr "قراءة %s..."
+
+msgid "Reading the card again"
+msgstr "تعاد قراءة البطاقة"
+
+msgid "Reading..."
+msgstr "قراءة..."
+
+msgid "Reads oscam.server again"
+msgstr "يعيد قراءة oscam.server"
+
+msgid "Reads oscam.user again"
+msgstr "يعيد قراءة oscam.user"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Refresh every 2 s"
+msgstr "تحديث كل ثانيتين"
+
+msgid "Reload readers"
+msgstr "إعادة تحميل القارئات"
+
+msgid "Reload readers (oscam.server)"
+msgstr "إعادة تحميل القارئات (oscam.server)"
+
+msgid "Reload users"
+msgstr "إعادة تحميل المستخدمين"
+
+msgid "Reload users (oscam.user)"
+msgstr "إعادة تحميل المستخدمين (oscam.user)"
+
+msgid ""
+"Replace the content of %s with\n"
+"%s?"
+msgstr ""
+"استبدال محتوى %s بـ\n"
+"%s؟"
+
+msgid "Reset stats"
+msgstr "تصفير"
+
+msgid "Reset the statistics of %s?"
+msgstr "تصفير إحصاءات %s؟"
+
+msgid "Reset the statistics of all readers"
+msgstr "تصفير إحصاءات جميع القارئات"
+
+msgid "Reset the statistics of all readers?"
+msgstr "تصفير إحصاءات جميع القارئات؟"
+
+msgid "Reset the statistics of all users"
+msgstr "تصفير إحصاءات جميع المستخدمين"
+
+msgid "Reset the statistics of all users and readers?"
+msgstr "تصفير إحصاءات جميع المستخدمين والقارئات؟"
+
+msgid "Reset the statistics of all users?"
+msgstr "تصفير إحصاءات جميع المستخدمين؟"
+
+msgid "Restart"
+msgstr "إعادة التشغيل"
+
+msgid "Restart OSCam"
+msgstr "إعادة تشغيل OSCam"
+
+msgid ""
+"Restart OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"إعادة تشغيل OSCam؟\n"
+"سيتم فصل جميع العملاء."
+
+msgid "Restart and shutdown"
+msgstr "إعادة التشغيل والإيقاف"
+
+msgid "Restart the reader %s?"
+msgstr "إعادة تشغيل القارئ %s؟"
+
+msgid "Restore backup of %s"
+msgstr "استعادة نسخة %s الاحتياطية"
+
+msgid "Resume"
+msgstr "استئناف"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid ""
+"Save %s?\n"
+"The previous version is kept as a backup."
+msgstr ""
+"حفظ %s؟\n"
+"تبقى النسخة السابقة كنسخة احتياطية."
+
+msgid "Save as template (without keys)"
+msgstr "حفظ كقالب (دون مفاتيح)"
+
+msgid "Saved"
+msgstr "تم الحفظ"
+
+msgid ""
+"Saved. The changes become active when OSCam restarts.\n"
+"Restart it now?"
+msgstr ""
+"تم الحفظ. تصبح التغييرات فعالة عند إعادة تشغيل OSCam.\n"
+"إعادة تشغيله الآن؟"
+
+msgid "Saving..."
+msgstr "جار الحفظ..."
+
+msgid "Seconds between ECMs"
+msgstr "الثواني بين ECM"
+
+msgid "Section"
+msgstr "القسم"
+
+msgid "Serial USB reader, change the device if needed"
+msgstr "قارئ USB تسلسلي، غير الجهاز عند الحاجة"
+
+msgid "Server profile"
+msgstr "ملف تعريف الخادم"
+
+msgid "Servers"
+msgstr "الخوادم"
+
+msgid "Service group"
+msgstr "مجموعة الخدمات"
+
+msgid "Service groups"
+msgstr "مجموعات الخدمات"
+
+msgid "Show expired"
+msgstr "المنتهية"
+
+msgid "Show in the extensions menu"
+msgstr "إظهار في قائمة الإضافات"
+
+msgid "Show only the lines with"
+msgstr "إظهار الأسطر التي تحتوي فقط على"
+
+msgid "Show picons"
+msgstr "إظهار الشعارات"
+
+msgid "Shut down OSCam"
+msgstr "إيقاف OSCam"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected. To start it again use the softcam manager of the receiver."
+msgstr ""
+"إيقاف OSCam؟\n"
+"سيتم فصل جميع العملاء. لتشغيله مجددا استخدم مدير softcam في الجهاز."
+
+msgid "Side of the panel"
+msgstr "جهة اللوحة"
+
+msgid "Skipped"
+msgstr "تم تخطيه"
+
+msgid "Smaller"
+msgstr "أصغر"
+
+msgid "Smargo USB reader"
+msgstr "قارئ USB من نوع Smargo"
+
+msgid "Started"
+msgstr "بدأ"
+
+msgid "Statistics by channel"
+msgstr "الإحصاءات حسب القناة"
+
+msgid "Statistics reset"
+msgstr "تم تصفير الإحصاءات"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Status and control of OSCam"
+msgstr "حالة OSCam والتحكم به"
+
+msgid "System and statistics"
+msgstr "النظام والإحصاءات"
+
+msgid "Template applied"
+msgstr "تم تطبيق القالب"
+
+msgid "Template saved"
+msgstr "تم حفظ القالب"
+
+msgid "Templates"
+msgstr "القوالب"
+
+msgid "Test"
+msgstr "اختبار"
+
+msgid "The client is no longer connected"
+msgstr "لم يعد العميل متصلا"
+
+msgid "The entry is no longer there: open the list again"
+msgstr "لم يعد الإدخال موجودا: افتح القائمة مجددا"
+
+msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
+msgstr "يحتوي الملف على %d رقما سداسيا عشريا: ليس لدى OSCam مفتاح بهذا الطول."
+
+msgid "The name %s is already in use"
+msgstr "الاسم %s مستخدم بالفعل"
+
+msgid "The server in use cannot be deleted"
+msgstr "لا يمكن حذف الخادم المستخدم"
+
+msgid "The web interface answered with error %s"
+msgstr "ردت واجهة الويب بالخطأ %s"
+
+msgid "The web interface is read only (httpreadonly)"
+msgstr "واجهة الويب للقراءة فقط (httpreadonly)"
+
+msgid "There is no oscam.conf in %s"
+msgstr "لا يوجد oscam.conf في %s"
+
+msgid "There is no template in this file"
+msgstr "لا يوجد قالب في هذا الملف"
+
+msgid "This OSCam does not manage the file %s"
+msgstr "لا يدير هذا OSCam الملف %s"
+
+msgid "This folder is empty"
+msgstr "هذا المجلد فارغ"
+
+msgid "This is not a text file that can be read"
+msgstr "هذا ليس ملفا نصيا قابلا للقراءة"
+
+msgid "This reader is not in oscam.server"
+msgstr "هذا القارئ ليس في oscam.server"
+
+msgid "This receiver"
+msgstr "هذا الجهاز"
+
+msgid "This receiver (DVB-API)"
+msgstr "هذا الجهاز (DVB-API)"
+
+msgid "This receiver (automatic)"
+msgstr "هذا الجهاز (تلقائي)"
+
+msgid "This user is not in oscam.user"
+msgstr "هذا المستخدم ليس في oscam.user"
+
+msgid "Time on channel"
+msgstr "الوقت على القناة"
+
+msgid "Tivusat card"
+msgstr "بطاقة Tivusat"
+
+msgid "Unblock"
+msgstr "إلغاء الحظر"
+
+msgid "Unblock all"
+msgstr "إلغاء حظر الكل"
+
+msgid "Unblock all addresses?"
+msgstr "إلغاء حظر جميع العناوين؟"
+
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgid "User"
+msgstr "المستخدم"
+
+msgid "User (httpuser)"
+msgstr "المستخدم (httpuser)"
+
+msgid "User or password of the web interface not accepted"
+msgstr "لم يقبل مستخدم واجهة الويب أو كلمة مرورها"
+
+msgid "Users"
+msgstr "المستخدمون"
+
+msgid "Users online"
+msgstr "المستخدمون المتصلون"
+
+msgid "Users reloaded"
+msgstr "أعيد تحميل المستخدمين"
+
+msgid "Valid only"
+msgstr "الصالحة فقط"
+
+msgid "Written"
+msgstr "كتب"
+
+msgid "You cannot start it again from here"
+msgstr "لا يمكن تشغيله مجددا من هنا"
+
+msgid "active"
+msgstr "نشط"
+
+msgid "clients"
+msgstr "عملاء"
+
+msgid "dvbapi section and its local user"
+msgstr "قسم dvbapi ومستخدمه المحلي"
+
+msgid "expired"
+msgstr "منتهي"
+
+msgid "expires in %d days"
+msgstr "ينتهي خلال %d أيام"
+
+msgid "in use"
+msgstr "قيد الاستخدام"
+
+msgid "left"
+msgstr "يسار"
+
+msgid "not set"
+msgstr "غير محدد"
+
+msgid "off"
+msgstr "متوقف"
+
+msgid "offline"
+msgstr "غير متصل"
+
+msgid "on"
+msgstr "يعمل"
+
+msgid "online"
+msgstr "متصل"
+
+msgid "oscam.conf not found: MENU, Plugin settings"
+msgstr "لم يتم العثور على oscam.conf: MENU، إعدادات الإضافة"
+
+msgid "read only"
+msgstr "للقراءة فقط"
+
+msgid "reader"
+msgstr "قارئ"
+
+msgid "right"
+msgstr "يمين"
+
+msgid "services"
+msgstr "خدمات"
+
+msgid "to release"
+msgstr "حتى التحرير"
+
+msgid "unknown / global / shared / unique"
+msgstr "غير معروفة / عامة / مشتركة / فريدة"
+
+msgid "user"
+msgstr "مستخدم"
+
+msgid "valid"
+msgstr "صالح"
+
+msgid "yours"
+msgstr "خاصتك"
+
+msgid ""
+"OSCam is still read only: it does not use the file\n"
+"%s"
+msgstr ""
+"لا يزال OSCam للقراءة فقط: لا يستخدم الملف\n"
+"%s"
+
+msgid ""
+"OSCam is read only and refuses every change.\n"
+"On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
+msgstr ""
+"OSCam للقراءة فقط ويرفض كل تغيير.\n"
+"في ذلك الجهاز اضبط httpreadonly = 0 في قسم [webif] من oscam.conf ثم أعد تشغيل OSCam."
+
+msgid ""
+"OSCam is read only: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
+msgstr ""
+"OSCam للقراءة فقط: httpreadonly = 1 في\n"
+"%s\n"
+"\n"
+"السماح بالتغييرات؟ تكتب الإضافة 0 وتعيد تشغيل OSCam. قد تتوقف القناة لبضع ثوان."
+
+msgid ""
+"OSCam is running read only, but this is not written in\n"
+"%s\n"
+"\n"
+"Restart OSCam, so it reads the file again?"
+msgstr ""
+"يعمل OSCam للقراءة فقط، لكن هذا غير مكتوب في\n"
+"%s\n"
+"\n"
+"إعادة تشغيل OSCam ليقرأ الملف مجددا؟"
+
+msgid "Changes are now allowed"
+msgstr "التغييرات مسموحة الآن"
+
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
+msgstr ""
+"ملف oscam.conf جاهز، لكن يجب إعادة تشغيل OSCam من مدير softcam في الجهاز."
+
+msgid "Allow changes"
+msgstr "السماح بالتغييرات"
+
+msgid "Read only   MENU: find"
+msgstr "للقراءة فقط   MENU: بحث"
+
+msgid "OSCam is read only: MENU, Allow changes"
+msgstr "OSCam للقراءة فقط: MENU، السماح بالتغييرات"
+
+msgid "Not loaded"
+msgstr "غير محمل"
+
+msgid "The card does not list single packages"
+msgstr "لا تسرد البطاقة الباقات المفردة"
+
+msgid "Card %s"
+msgstr "البطاقة %s"
+
+msgid "running"
+msgstr "يعمل"
+
+msgid "stopped"
+msgstr "متوقف"
+
+msgid "no web interface"
+msgstr "بدون واجهة ويب"
+
+msgid "Look for updates when it opens"
+msgstr "البحث عن تحديثات عند الفتح"
+
+msgid "GitHub cannot be reached."
+msgstr "لا يمكن الوصول إلى GitHub."
+
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
+msgstr ""
+"لا يمكن التحقق من شهادة GitHub. تحقق من تاريخ الجهاز أو ثبت ca-certificates."
+
+msgid "The downloaded package is not complete. Try again later."
+msgstr "الحزمة التي تم تنزيلها غير كاملة. حاول لاحقا."
+
+msgid "The files cannot be written. Look at the free space."
+msgstr "لا يمكن كتابة الملفات. تحقق من المساحة الحرة."
+
+msgid "Updates"
+msgstr "التحديثات"
+
+msgid "OscamManager %s is the latest version."
+msgstr "OscamManager %s هو أحدث إصدار."
+
+msgid "Looking for updates..."
+msgstr "جار البحث عن تحديثات..."
+
+msgid "OscamManager %s is available, you have %s."
+msgstr "يتوفر OscamManager %s، لديك %s."
+
+msgid "Update now?"
+msgstr "التحديث الآن؟"
+
+msgid "Not updated: version %s stays."
+msgstr "لم يتم التحديث: يبقى الإصدار %s."
+
+msgid "OscamManager %s is installed. Restart the GUI now?"
+msgstr "تم تثبيت OscamManager %s. إعادة تشغيل الواجهة الآن؟"
+
+msgid "Installing the update..."
+msgstr "جار تثبيت التحديث..."
+
+msgid "Look for updates"
+msgstr "البحث عن تحديثات"
+
+msgid "Whole receiver"
+msgstr "الجهاز بالكامل"
+
+msgid "Server"
+msgstr "الخادم"
+
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+"لا تعرف الإضافة كيف يتم تشغيل هذا OSCam. شغله مرة واحدة من مدير softcam في "
+"الجهاز: بعدها تستطيع الإضافة ذلك أيضا."
+
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
+msgstr ""
+"تم تشغيل OSCam لكن واجهة الويب لا ترد. تحقق من httpport في oscam.conf."
+
+msgid "Start it again from the main menu, red key"
+msgstr "شغله مجددا من القائمة الرئيسية، الزر الأحمر"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"إيقاف OSCam؟\n"
+"سيتم فصل جميع العملاء."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "لا يرد OSCam: الأحمر يشغله"
+
+msgid "OSCam is running"
+msgstr "OSCam يعمل"
+
+msgid "OSCam is starting..."
+msgstr "يتم تشغيل OSCam..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "الأسماء والعناوين مخفية، ما عدا نماذج التعديل"
+
+msgid "Names and addresses are shown"
+msgstr "الأسماء والعناوين ظاهرة"
+
+msgid "Start"
+msgstr "تشغيل"
+
+msgid "Show names and addresses"
+msgstr "إظهار الأسماء والعناوين"
+
+msgid "Hide names and addresses"
+msgstr "إخفاء الأسماء والعناوين"
+
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
+msgstr "يعمل OSCam آخر. أوقفه أولا: سيستخدم الاثنان البطاقة نفسها."
+
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"تشغيل OSCam الموجود في\n"
+"%s؟"
+
+msgid "How is OSCam started?"
+msgstr "كيف يتم تشغيل OSCam؟"
+
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"يعمل OSCam بالفعل على هذا الجهاز، لكن لم يتم العثور على واجهة الويب.\n"
+"مجلده والمنافذ التي يستمع إليها:\n"
+"%s"
+
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"يعمل هذا OSCam (PID %d) لكن واجهة الويب لا ترد على المنفذ %d (يستمع إلى: %s).\n"
+"ربما يستخدم OSCam آخر ذلك المنفذ: أوقف أحدهما أو اضبط قيم httpport مختلفة."
+
+msgid "Choose which OSCam to start"
+msgstr "اختر OSCam المراد تشغيله"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "يعمل OSCam بدون واجهة ويب: الأحمر يعيد تشغيله"
+
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"يعمل OSCam بالفعل لكن بدون واجهة ويب. يحدث هذا عندما يكون المنفذ مشغولا عند البدء، مثلا بسبب OSCam آخر.\n"
+"\n"
+"%s\n"
+"\n"
+"إعادة تشغيله؟"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "من الإقلاع القادم يبدأ OSCam واحد فقط"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "عند الإقلاع يبدأ اثنان من OSCam ويعيق كل منهما الآخر. أيهما تبقي؟"
+
+msgid "Softcam manager of the image: %s"
+msgstr "مدير softcam في الصورة: %s"
+
+msgid "Leave both"
+msgstr "إبقاء الاثنين"
+
+msgid "Two OSCam start at boot"
+msgstr "يبدأ اثنان من OSCam عند الإقلاع"
+
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"بني هذا OSCam بدون واجهة ويب: تحتاج الإضافة إلى إصدار آخر.\n"
+"%s"
+
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
+msgstr ""
+"تبقى واجهة الويب مغلقة: في oscam.conf يوجد واحد فقط من httpuser و httppwd. "
+"ماذا تفعل؟"
+
+msgid "Write a password"
+msgstr "كتابة كلمة مرور"
+
+msgid "Password of the web interface"
+msgstr "كلمة مرور واجهة الويب"
+
+msgid "No user and no password"
+msgstr "بدون مستخدم وبدون كلمة مرور"
+
+msgid "Nothing"
+msgstr "لا شيء"
+
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"واجهة الويب متوقفة: httpport مفقود في\n"
+"%s/oscam.conf\n"
+"\n"
+"ضبط المنفذ 8888 وإعادة تشغيل OSCam؟"
+
+msgid "Anti-cascading"
+msgstr "Anti-cascading"
+
+msgid "CacheEX push / got / hit"
+msgstr "CacheEX push / got / hit"
+
+msgid "Client ECM"
+msgstr "Client ECM"
+
+msgid "OSCam: %s"
+msgstr "OSCam: %s"

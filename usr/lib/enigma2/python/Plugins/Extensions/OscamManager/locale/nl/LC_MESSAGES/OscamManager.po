@@ -8,79 +8,79 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "   part %d of %d"
-msgstr ""
+msgstr "   deel %d van %d"
 
 msgid " with \"%s\""
-msgstr ""
+msgstr " met \"%s\""
 
 msgid "%d blocked addresses"
-msgstr ""
+msgstr "%d geblokkeerde adressen"
 
 msgid "%d bytes found. Which key is it?"
-msgstr ""
+msgstr "%d bytes gevonden. Welke sleutel is het?"
 
 msgid "%d connected, %d watching"
-msgstr ""
+msgstr "%d verbonden, %d kijken"
 
 msgid "%d expired entries not shown"
-msgstr ""
+msgstr "%d verlopen items niet getoond"
 
 msgid "%d lines"
-msgstr ""
+msgstr "%d regels"
 
 msgid "%d options"
-msgstr ""
+msgstr "%d opties"
 
 msgid "%d ready of %d"
-msgstr ""
+msgstr "%d van %d gereed"
 
 msgid "%d users, %d online"
-msgstr ""
+msgstr "%d gebruikers, %d online"
 
 msgid "%dd %dh"
-msgstr ""
+msgstr "%dd %du"
 
 msgid "%dd %s"
-msgstr ""
+msgstr "%dd %s"
 
 msgid "%s attempts, user %s"
-msgstr ""
+msgstr "%s pogingen, gebruiker %s"
 
 msgid "%s deleted"
-msgstr ""
+msgstr "%s verwijderd"
 
 msgid "%s disabled"
-msgstr ""
+msgstr "%s uitgeschakeld"
 
 msgid "%s disconnected"
-msgstr ""
+msgstr "%s verbroken"
 
 msgid "%s does not exist yet"
-msgstr ""
+msgstr "%s bestaat nog niet"
 
 msgid "%s enabled"
-msgstr ""
+msgstr "%s ingeschakeld"
 
 msgid "%s is too large to be sent: raise httpmaxrequestsize"
-msgstr ""
+msgstr "%s is te groot om te verzenden: verhoog httpmaxrequestsize"
 
 msgid "%s restarted"
-msgstr ""
+msgstr "%s herstart"
 
 msgid "%s was not saved. The previous version is in the backups."
-msgstr ""
+msgstr "%s is niet opgeslagen. De vorige versie staat in de back-ups."
 
 msgid "%s, %d entries"
-msgstr ""
+msgstr "%s, %d items"
 
 msgid "%s: %d bytes, OK"
-msgstr ""
+msgstr "%s: %d bytes, OK"
 
 msgid "%s: length not accepted (%d digits), skipped"
-msgstr ""
+msgstr "%s: ongeldige lengte (%d cijfers), overgeslagen"
 
 msgid "%s: length not accepted by OSCam (%d digits)"
-msgstr ""
+msgstr "%s: lengte niet geaccepteerd door OSCam (%d cijfers)"
 
 msgid "1. Readers and cards: the reader must be green, with Card OK."
 msgstr ""
@@ -88,13 +88,17 @@ msgstr ""
 msgid "2. Card entitlements: the package must be valid."
 msgstr ""
 
-msgid "3. Connected clients: with the channel on, dvbapi must be there. If it is missing, check the DVB-API section."
+msgid ""
+"3. Connected clients: with the channel on, dvbapi must be there. If it is "
+"missing, check the DVB-API section."
 msgstr ""
 
 msgid "4. Users and readers must have a group in common."
 msgstr ""
 
-msgid "5. Live log: not found means that no reader has this channel, timeout means that the reader did not answer in time."
+msgid ""
+"5. Live log: not found means that no reader has this channel, timeout means "
+"that the reader did not answer in time."
 msgstr ""
 
 msgid "A file kept elsewhere: choose Whole receiver and open its folder."
@@ -103,350 +107,391 @@ msgstr ""
 msgid "A reader is a card slot, or an USB card reader."
 msgstr ""
 
-msgid "A template is a text file with values already filled in. Yours go in /etc/enigma2/oscammanager/templates and end with .template."
+msgid ""
+"A template is a text file with values already filled in. Yours go in "
+"/etc/enigma2/oscammanager/templates and end with .template."
 msgstr ""
 
-msgid "A user is who asks OSCam for a channel: this receiver (dvbapi) or another one of the house."
+msgid ""
+"A user is who asks OSCam for a channel: this receiver (dvbapi) or another "
+"one of the house."
 msgstr ""
 
 msgid "ATR, ECM and CW dumps"
-msgstr ""
+msgstr "ATR-, ECM- en CW-dumps"
 
 msgid "About"
 msgstr "Over"
 
 msgid "Active readers"
-msgstr ""
+msgstr "Actieve lezers"
 
 msgid "Add line"
-msgstr ""
+msgstr "Regel toevoegen"
 
 msgid "Address"
-msgstr ""
+msgstr "Adres"
 
 msgid "Address unblocked"
-msgstr ""
+msgstr "Adres vrijgegeven"
 
 msgid "Address, user and password cannot contain spaces."
-msgstr ""
+msgstr "Adres, gebruiker en wachtwoord mogen geen spaties bevatten."
 
-msgid "Addresses that can open the web interface. Always keep 127.0.0.1, or this plugin stops working."
+msgid ""
+"Addresses that can open the web interface. Always keep 127.0.0.1, or this "
+"plugin stops working."
 msgstr ""
 
 msgid "Advanced"
-msgstr ""
+msgstr "Geavanceerd"
 
 msgid "After this time, in milliseconds, the fallback readers are asked too."
 msgstr ""
 
 msgid "Allow changes"
-msgstr ""
+msgstr "Wijzigingen toestaan"
 
 msgid ""
 "An OSCam is already running on this receiver, but its web interface was not found.\n"
 "Its folder and the ports on which it listens:\n"
 "%s"
 msgstr ""
+"Op deze ontvanger draait al een OSCam, maar de webinterface is niet gevonden.\n"
+"De map en de poorten waarop hij luistert:\n"
+"%s"
 
-msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgid ""
+"Another OSCam is running. Stop it first: two of them would use the same "
+"card."
 msgstr ""
+"Er draait een andere OSCam. Stop die eerst: beide zouden dezelfde kaart "
+"gebruiken."
 
 msgid "Answer not understood: OSCam may be too old"
-msgstr ""
+msgstr "Antwoord niet begrepen: OSCam is misschien te oud"
 
 msgid "Answered by"
-msgstr ""
+msgstr "Beantwoord door"
 
 msgid "Anti-cascading"
-msgstr ""
+msgstr "Anti-cascading"
 
 msgid "Apply a template"
-msgstr ""
+msgstr "Sjabloon toepassen"
 
 msgid ""
 "Apply the template %s?\n"
 "It changes: %s"
 msgstr ""
+"Sjabloon %s toepassen?\n"
+"Dit wijzigt: %s"
 
 msgid "Ask before commands"
-msgstr ""
+msgstr "Vragen voor opdrachten"
 
 msgid "Author:"
 msgstr ""
 
 msgid "Back in a few seconds"
-msgstr ""
+msgstr "Over enkele seconden terug"
 
-msgid "Before every save the old version goes to /etc/enigma2/oscammanager/backup. The last 5 are kept."
+msgid ""
+"Before every save the old version goes to /etc/enigma2/oscammanager/backup. "
+"The last 5 are kept."
 msgstr ""
 
 msgid "Blocked"
-msgstr ""
+msgstr "Geblokkeerd"
 
 msgid "CacheEX push / got / hit"
-msgstr ""
+msgstr "CacheEX push / got / hit"
 
 msgid "Cancel"
 msgstr "Annuleren"
 
 msgid "Card %s"
-msgstr ""
+msgstr "Kaart %s"
 
 msgid "Card entitlements"
-msgstr ""
+msgstr "Rechten van de kaart"
 
 msgid "Card error"
-msgstr ""
+msgstr "Kaartfout"
 
 msgid "Card reader"
-msgstr ""
+msgstr "Kaartlezer"
 
 msgid "Card reader of the receiver, first slot"
-msgstr ""
+msgstr "Kaartlezer van de ontvanger, eerste sleuf"
 
 msgid "Card reader of the receiver, second slot"
-msgstr ""
+msgstr "Kaartlezer van de ontvanger, tweede sleuf"
 
 msgid "Card system"
-msgstr ""
+msgstr "Kaartsysteem"
 
 msgid "Changes are now allowed"
-msgstr ""
+msgstr "Wijzigingen zijn nu toegestaan"
 
 msgid "Channel"
-msgstr ""
+msgstr "Zender"
 
 msgid "Choose a file"
-msgstr ""
+msgstr "Kies een bestand"
 
 msgid "Choose which OSCam to start"
-msgstr ""
+msgstr "Kies welke OSCam te starten"
 
 msgid "Clear"
-msgstr ""
+msgstr "Wissen"
 
-msgid "Clear empties the screen and the log file, if there is one. The lines that come later appear again."
+msgid ""
+"Clear empties the screen and the log file, if there is one. The lines that "
+"come later appear again."
 msgstr ""
 
 msgid "Clear the log?"
-msgstr ""
+msgstr "Logboek wissen?"
 
 msgid "Client ECM"
-msgstr ""
+msgstr "Client ECM"
 
 msgid "Client traffic"
-msgstr ""
+msgstr "Clientverkeer"
 
 msgid "Close"
 msgstr "Sluiten"
 
 msgid "Close without saving the changes?"
-msgstr ""
+msgstr "Sluiten zonder de wijzigingen op te slaan?"
 
 msgid "Comments and options that the plugin does not know stay in the file."
 msgstr ""
 
 msgid "Connected"
-msgstr ""
+msgstr "Verbonden"
 
 msgid "Connected clients"
-msgstr ""
+msgstr "Verbonden clients"
 
 msgid "Connected, idle"
-msgstr ""
+msgstr "Verbonden, inactief"
 
 msgid "Connection"
-msgstr ""
+msgstr "Verbinding"
 
 msgid "Connection OK: OSCam %s"
-msgstr ""
+msgstr "Verbinding OK: OSCam %s"
 
-msgid "Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB stick."
+msgid ""
+"Copy the file to /etc/enigma2/oscammanager/import, to /tmp or to an USB "
+"stick."
 msgstr ""
 
 msgid "Copy them into the reader %s?"
-msgstr ""
+msgstr "Kopiëren naar lezer %s?"
 
 msgid "Credits"
 msgstr ""
 
 msgid "Debug level"
-msgstr ""
+msgstr "Debugniveau"
 
-msgid "Debug: leave it at 0. Raise it only to look for a problem, then put it back to 0."
+msgid ""
+"Debug: leave it at 0. Raise it only to look for a problem, then put it back "
+"to 0."
 msgstr ""
 
 msgid "Default"
-msgstr ""
+msgstr "Standaard"
 
 msgid "Delete"
 msgstr "Verwijderen"
 
 msgid "Delete %s"
-msgstr ""
+msgstr "%s verwijderen"
 
 msgid "Delete line"
-msgstr ""
+msgstr "Regel verwijderen"
 
 msgid "Delete reader"
-msgstr ""
+msgstr "Lezer verwijderen"
 
 msgid "Delete the group %s?"
-msgstr ""
+msgstr "Groep %s verwijderen?"
 
 msgid "Delete the reader %s?"
-msgstr ""
+msgstr "Lezer %s verwijderen?"
 
 msgid "Delete the template %s?"
-msgstr ""
+msgstr "Sjabloon %s verwijderen?"
 
 msgid "Delete the user %s?"
-msgstr ""
+msgstr "Gebruiker %s verwijderen?"
 
 msgid "Delete this server?"
-msgstr ""
+msgstr "Deze server verwijderen?"
 
 msgid "Description"
-msgstr ""
+msgstr "Beschrijving"
 
 msgid "Detailed error messages"
-msgstr ""
+msgstr "Uitgebreide foutmeldingen"
 
 msgid "Disable"
-msgstr ""
+msgstr "Uitschakelen"
 
 msgid "Disable the reader %s?"
-msgstr ""
+msgstr "Lezer %s uitschakelen?"
 
 msgid ""
 "Disable the user %s?\n"
 "It will be disconnected."
 msgstr ""
+"Gebruiker %s uitschakelen?\n"
+"De verbinding wordt verbroken."
 
 msgid "Disabled"
-msgstr ""
+msgstr "Uitgeschakeld"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Verbreken"
 
 msgid ""
 "Disconnect %s?\n"
 "The client may connect again by itself."
 msgstr ""
+"%s verbreken?\n"
+"De client kan zelf weer verbinden."
 
 msgid "Distance from the edge"
-msgstr ""
+msgstr "Afstand tot de rand"
 
 msgid "ECM filtered (header / length)"
-msgstr ""
+msgstr "ECM gefilterd (header / lengte)"
 
 msgid "ECM found"
-msgstr ""
+msgstr "ECM gevonden"
 
 msgid "ECM not found"
-msgstr ""
+msgstr "ECM niet gevonden"
 
 msgid "ECM time"
-msgstr ""
+msgstr "ECM-tijd"
 
 msgid "ECMs per minute"
-msgstr ""
+msgstr "ECM's per minuut"
 
 msgid "Edit"
 msgstr "Bewerken"
 
 msgid "Empty reader"
-msgstr ""
+msgstr "Lege lezer"
 
 msgid "Enable"
-msgstr ""
+msgstr "Inschakelen"
 
-msgid "Encryption systems the reader answers for. Empty: OSCam reads it from the card."
+msgid ""
+"Encryption systems the reader answers for. Empty: OSCam reads it from the "
+"card."
 msgstr ""
 
 msgid "Enter a name first"
-msgstr ""
+msgstr "Voer eerst een naam in"
 
 msgid "Entitlements"
-msgstr ""
+msgstr "Rechten"
 
 msgid "Errors"
-msgstr ""
+msgstr "Fouten"
 
-msgid "Every section of oscam.conf has its own form. HELP explains the selected option."
+msgid ""
+"Every section of oscam.conf has its own form. HELP explains the selected "
+"option."
 msgstr ""
 
 msgid "Everything"
-msgstr ""
+msgstr "Alles"
 
 msgid "Example:"
 msgstr ""
 
 msgid "Expired"
-msgstr ""
+msgstr "Verlopen"
 
 msgid "File in which the log is written. Empty: no file."
 msgstr ""
 
 msgid "Files"
-msgstr ""
+msgstr "Bestanden"
 
 msgid "Files and backups"
 msgstr ""
 
-msgid "Files shows them line by line. OK changes the line, red deletes it, green adds one, yellow loads a whole file, blue saves."
+msgid ""
+"Files shows them line by line. OK changes the line, red deletes it, green "
+"adds one, yellow loads a whole file, blue saves."
 msgstr ""
 
 msgid "Find"
-msgstr ""
+msgstr "Zoeken"
 
 msgid "Find next \"%s\""
-msgstr ""
+msgstr "Volgende \"%s\" zoeken"
 
 msgid "First steps"
 msgstr ""
 
 msgid "Folders of the receiver"
-msgstr ""
+msgstr "Mappen van de ontvanger"
 
-msgid "For this receiver the user must be the same written in the DVB-API section, option user."
+msgid ""
+"For this receiver the user must be the same written in the DVB-API section, "
+"option user."
 msgstr ""
 
 msgid "Free memory"
-msgstr ""
+msgstr "Vrij geheugen"
 
 msgid "Free software, GNU GPL license. No warranty."
 msgstr ""
 
-msgid "From a reader, MENU, Save as template: makes one from a reader that works, without keys and passwords."
+msgid ""
+"From a reader, MENU, Save as template: makes one from a reader that works, "
+"without keys and passwords."
 msgstr ""
 
 msgid "From a template"
-msgstr ""
+msgstr "Van een sjabloon"
 
 msgid "From cache"
-msgstr ""
+msgstr "Uit cache"
 
 msgid "From the OSCam manual:"
 msgstr ""
 
 msgid "From the next boot only one OSCam starts"
-msgstr ""
+msgstr "Vanaf de volgende start begint er maar één OSCam"
 
 msgid "Full screen"
-msgstr ""
+msgstr "Volledig scherm"
 
 msgid "GitHub cannot be reached."
+msgstr "GitHub is niet bereikbaar."
+
+msgid ""
+"Green bar and Card OK: the card works. Needs init: the card is not read. "
+"Check that it is the right way round, then device, detect and mhz."
 msgstr ""
 
-msgid "Green bar and Card OK: the card works. Needs init: the card is not read. Check that it is the right way round, then device, detect and mhz."
-msgstr ""
-
-msgid "Green: answered. Red: not found or timeout. OK shows the whole line, MENU filters by text."
+msgid ""
+"Green: answered. Red: not found or timeout. OK shows the whole line, MENU "
+"filters by text."
 msgstr ""
 
 msgid "Guide"
-msgstr ""
+msgstr "Handleiding"
 
 msgid "HELP explains the screen. In a form it explains the selected option."
 msgstr ""
@@ -455,16 +500,18 @@ msgid "HELP opens the right page from every screen"
 msgstr ""
 
 msgid "Hide names and addresses"
-msgstr ""
+msgstr "Namen en adressen verbergen"
 
 msgid "Highest number of connections of this user."
 msgstr ""
 
-msgid "How OSCam learns the channel from the receiver. 0 is right for almost all images."
+msgid ""
+"How OSCam learns the channel from the receiver. 0 is right for almost all "
+"images."
 msgstr ""
 
 msgid "How is OSCam started?"
-msgstr ""
+msgstr "Hoe wordt OSCam gestart?"
 
 msgid "How long OSCam looks for an answer, in milliseconds."
 msgstr ""
@@ -473,154 +520,175 @@ msgid "How the updates of the card are written. Common value: 1,3,2,0."
 msgstr ""
 
 msgid "Idle"
-msgstr ""
+msgstr "Inactief"
 
 msgid "Idle for"
-msgstr ""
+msgstr "Inactief sinds"
 
 msgid "If a channel does not open"
 msgstr ""
 
-msgid "If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."
+msgid ""
+"If you read \"offline\": check that OSCam is running and that [webif] in "
+"oscam.conf has httpport and 127.0.0.1 in httpallowed."
 msgstr ""
 
 msgid "Ignored"
-msgstr ""
+msgstr "Genegeerd"
 
 msgid "Import"
-msgstr ""
+msgstr "Importeren"
 
 msgid "Import keys from a file"
-msgstr ""
+msgstr "Sleutels uit een bestand importeren"
 
 msgid "Imported: %s"
-msgstr ""
+msgstr "Geïmporteerd: %s"
 
-msgid "In a form: left and right change a value, OK opens the keyboard or the list of values, green saves, red cancels, blue puts the default value back."
+msgid ""
+"In a form: left and right change a value, OK opens the keyboard or the list "
+"of values, green saves, red cancels, blue puts the default value back."
 msgstr ""
 
 msgid "Installing the update..."
-msgstr ""
+msgstr "Update wordt geïnstalleerd..."
 
 msgid "Internal card slot 1"
-msgstr ""
+msgstr "Interne kaartsleuf 1"
 
 msgid "Internal card slot 2"
+msgstr "Interne kaartsleuf 2"
+
+msgid ""
+"Internal slots: protocol internal, device /dev/sci0 for the first and "
+"/dev/sci1 for the second."
 msgstr ""
 
-msgid "Internal slots: protocol internal, device /dev/sci0 for the first and /dev/sci1 for the second."
+msgid ""
+"It may contain [reader], [account] or the sections of oscam.conf. An empty "
+"value changes nothing."
 msgstr ""
 
-msgid "It may contain [reader], [account] or the sections of oscam.conf. An empty value changes nothing."
+msgid ""
+"Key for some cards: 128 or 240 digits. Use Import keys from a file in the "
+"menu of the reader."
 msgstr ""
 
-msgid "Key for some cards: 128 or 240 digits. Use Import keys from a file in the menu of the reader."
-msgstr ""
-
-msgid "Key that ties the card to its receiver. Use Import keys from a file in the menu of the reader."
+msgid ""
+"Key that ties the card to its receiver. Use Import keys from a file in the "
+"menu of the reader."
 msgstr ""
 
 msgid "Keys and pairing"
-msgstr ""
+msgstr "Sleutels en koppeling"
 
 msgid "Last %d ECMs"
-msgstr ""
+msgstr "Laatste %d ECM's"
 
 msgid "Last ECM time"
-msgstr ""
+msgstr "Laatste ECM-tijd"
 
 msgid "Last day on which the user is valid, as YYYY-MM-DD. Empty: no end."
 msgstr ""
 
 msgid "Leave both"
-msgstr ""
+msgstr "Beide laten"
 
-msgid "Lets the card be updated through this user. 1: automatic. Or the label of one reader."
+msgid ""
+"Lets the card be updated through this user. 1: automatic. Or the label of "
+"one reader."
 msgstr ""
 
 msgid "Level %d, OK switches on or off"
-msgstr ""
+msgstr "Niveau %d, OK schakelt in of uit"
 
 msgid "Limits"
-msgstr ""
+msgstr "Limieten"
 
-msgid "Limits the same user connected more than once. 0: no limit. 1: one connection only."
+msgid ""
+"Limits the same user connected more than once. 0: no limit. 1: one "
+"connection only."
 msgstr ""
 
 msgid "Line %d"
-msgstr ""
+msgstr "Regel %d"
 
 msgid "Lines kept in memory for the live log. 0: the live log stays empty."
 msgstr ""
 
 msgid "List emptied"
-msgstr ""
+msgstr "Lijst geleegd"
 
 msgid "Live log"
-msgstr ""
+msgstr "Live logboek"
 
 msgid "Load 1 / 5 / 15 min"
-msgstr ""
+msgstr "Belasting 1 / 5 / 15 min"
 
 msgid "Loadbalancer weight"
-msgstr ""
+msgstr "Loadbalancer-gewicht"
 
 msgid "Loaded. Press blue to save it."
-msgstr ""
+msgstr "Geladen. Druk op blauw om op te slaan."
 
 msgid "Log"
 msgstr "Logboek"
 
 msgid "Log cleared"
-msgstr ""
+msgstr "Logboek gewist"
 
-msgid "Long keys do not have to be typed. Write them in a text file, for example:"
+msgid ""
+"Long keys do not have to be typed. Write them in a text file, for example:"
 msgstr ""
 
 msgid "Look for updates"
-msgstr ""
+msgstr "Updates zoeken"
 
 msgid "Look for updates when it opens"
-msgstr ""
+msgstr "Bij openen naar updates zoeken"
 
 msgid "Looking for updates..."
-msgstr ""
+msgstr "Updates zoeken..."
 
 msgid "MENU: edit, template, import keys..."
-msgstr ""
+msgstr "MENU: bewerken, sjabloon, sleutels importeren..."
 
 msgid "MENU: other commands"
-msgstr ""
+msgstr "MENU: andere opdrachten"
 
 msgid "MENU: settings, about   HELP: guide"
-msgstr ""
+msgstr "MENU: instellingen, over   HELP: handleiding"
 
 msgid "Main settings"
-msgstr ""
+msgstr "Hoofdinstellingen"
 
 msgid "Manages OSCam from the TV"
 msgstr ""
 
-msgid "Minimum for this receiver: section DVB-API with enabled = yes, boxtype and user. The template This receiver (DVB-API) fills them in."
+msgid ""
+"Minimum for this receiver: section DVB-API with enabled = yes, boxtype and "
+"user. The template This receiver (DVB-API) fills them in."
 msgstr ""
 
-msgid "More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."
+msgid ""
+"More than one OSCam on this receiver: the plugin follows the one that "
+"answers. Servers shows them all."
 msgstr ""
 
 msgid "Mouse USB reader"
-msgstr ""
+msgstr "Mouse USB-lezer"
 
 msgid "Name"
-msgstr ""
+msgstr "Naam"
 
 msgid "Name of the group"
-msgstr ""
+msgstr "Naam van de groep"
 
 msgid "Name of the reader. It must be unique."
 msgstr ""
 
 msgid "Name of the template"
-msgstr ""
+msgstr "Naam van het sjabloon"
 
 msgid "Name of the user in oscam.user that this receiver uses."
 msgstr ""
@@ -629,90 +697,95 @@ msgid "Name of the user. It must be unique."
 msgstr ""
 
 msgid "Names and addresses are hidden, not in the forms to edit"
-msgstr ""
+msgstr "Namen en adressen zijn verborgen, behalve in de formulieren"
 
 msgid "Names and addresses are shown"
-msgstr ""
+msgstr "Namen en adressen worden getoond"
 
 msgid "Needs init"
-msgstr ""
+msgstr "Init nodig"
 
 msgid "Network"
-msgstr ""
+msgstr "Netwerk"
 
 msgid "New"
-msgstr ""
+msgstr "Nieuw"
 
 msgid "New line"
-msgstr ""
+msgstr "Nieuwe regel"
 
 msgid "New reader"
-msgstr ""
+msgstr "Nieuwe lezer"
 
-msgid "New reader: Readers and cards, blue key, From a template. The template already has protocol, device and speed: usually it is enough to save."
+msgid ""
+"New reader: Readers and cards, blue key, From a template. The template "
+"already has protocol, device and speed: usually it is enough to save."
 msgstr ""
 
 msgid "New user"
-msgstr ""
+msgstr "Nieuwe gebruiker"
 
-msgid "New user: Users, blue key. Enter User and Password, then a Group: the user sees only the readers that have at least one group in common."
+msgid ""
+"New user: Users, blue key. Enter User and Password, then a Group: the user "
+"sees only the readers that have at least one group in common."
 msgstr ""
 
 msgid "Next part"
-msgstr ""
+msgstr "Volgend deel"
 
 msgid "No ECM yet"
-msgstr ""
+msgstr "Nog geen ECM"
 
 msgid "No address is blocked"
-msgstr ""
+msgstr "Geen adres geblokkeerd"
 
 msgid "No client is connected"
-msgstr ""
+msgstr "Geen client verbonden"
 
 msgid "No debug"
-msgstr ""
+msgstr "Geen debug"
 
 msgid "No entitlement on this card"
-msgstr ""
+msgstr "Geen rechten op deze kaart"
 
 msgid "No key found in this file"
-msgstr ""
+msgstr "Geen sleutel in dit bestand gevonden"
 
 msgid "No reader has answered yet"
-msgstr ""
+msgstr "Nog geen lezer heeft geantwoord"
 
 msgid "No service group"
-msgstr ""
+msgstr "Geen servicegroep"
 
 msgid "No statistics: the loadbalancer must be active"
-msgstr ""
+msgstr "Geen statistieken: de loadbalancer moet actief zijn"
 
 msgid "No template"
-msgstr ""
+msgstr "Geen sjabloon"
 
 msgid "No user and no password"
-msgstr ""
+msgstr "Geen gebruiker en geen wachtwoord"
 
 msgid "Normal speed of the card. Almost always 357."
 msgstr ""
 
 msgid "Not found"
-msgstr ""
+msgstr "Niet gevonden"
 
 msgid "Not loaded"
-msgstr ""
+msgstr "Niet geladen"
 
 msgid "Not updated: version %s stays."
-msgstr ""
+msgstr "Niet bijgewerkt: versie %s blijft."
 
 msgid "Nothing"
-msgstr ""
+msgstr "Niets"
 
 msgid "Nothing to save"
-msgstr ""
+msgstr "Niets op te slaan"
 
-msgid "Numbers from 1 to 64. The user can use the readers with the same group."
+msgid ""
+"Numbers from 1 to 64. The user can use the readers with the same group."
 msgstr ""
 
 msgid "Numbers from 1 to 64. Users with the same group can use this reader."
@@ -722,37 +795,37 @@ msgid "OK opens the details. MENU shows the other commands of the screen."
 msgstr ""
 
 msgid "OK selects the server in use"
-msgstr ""
+msgstr "OK kiest de gebruikte server"
 
 msgid "OK: edit   left / right: change   HELP: explanation"
-msgstr ""
+msgstr "OK: bewerken   links / rechts: wijzigen   HELP: uitleg"
 
 msgid "OK: edit line   MENU: find, backups"
-msgstr ""
+msgstr "OK: regel bewerken   MENU: zoeken, back-ups"
 
 msgid "OK: whole line   MENU: filter   HELP"
-msgstr ""
+msgstr "OK: hele regel   MENU: filter   HELP"
 
 msgid "OSCam configuration"
-msgstr ""
+msgstr "OSCam-configuratie"
 
 msgid "OSCam does not answer"
-msgstr ""
+msgstr "OSCam antwoordt niet"
 
 msgid "OSCam does not answer: red starts it"
-msgstr ""
+msgstr "OSCam antwoordt niet: rood start het"
 
 msgid "OSCam does not disconnect the dvbapi client"
-msgstr ""
+msgstr "OSCam verbreekt de dvbapi-client niet"
 
 msgid "OSCam folder"
-msgstr ""
+msgstr "OSCam-map"
 
 msgid "OSCam folder (automatic)"
-msgstr ""
+msgstr "OSCam-map (automatisch)"
 
 msgid "OSCam folder (chosen by you)"
-msgstr ""
+msgstr "OSCam-map (door jou gekozen)"
 
 msgid ""
 "OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
@@ -761,14 +834,21 @@ msgid ""
 "\n"
 "Start it again?"
 msgstr ""
+"OSCam draait al, maar zonder webinterface. Dat gebeurt als de poort bij het starten bezet was, bijvoorbeeld door een andere OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Herstarten?"
 
 msgid ""
 "OSCam is read only and refuses every change.\n"
 "On that receiver set httpreadonly = 0 in the [webif] section of oscam.conf, then restart OSCam."
 msgstr ""
+"OSCam is alleen-lezen en weigert elke wijziging.\n"
+"Zet op die ontvanger httpreadonly = 0 in de sectie [webif] van oscam.conf en herstart OSCam."
 
 msgid "OSCam is read only: MENU, Allow changes"
-msgstr ""
+msgstr "OSCam is alleen-lezen: MENU, Wijzigingen toestaan"
 
 msgid ""
 "OSCam is read only: httpreadonly = 1 in\n"
@@ -776,12 +856,16 @@ msgid ""
 "\n"
 "Allow changes? The plugin writes 0 and restarts OSCam. The channel may stop for some seconds."
 msgstr ""
+"OSCam is alleen-lezen: httpreadonly = 1 in\n"
+"%s\n"
+"\n"
+"Wijzigingen toestaan? De plugin schrijft 0 en herstart OSCam. De zender kan enkele seconden stoppen."
 
 msgid "OSCam is restarting"
-msgstr ""
+msgstr "OSCam herstart"
 
 msgid "OSCam is running"
-msgstr ""
+msgstr "OSCam draait"
 
 msgid ""
 "OSCam is running read only, but this is not written in\n"
@@ -789,194 +873,219 @@ msgid ""
 "\n"
 "Restart OSCam, so it reads the file again?"
 msgstr ""
+"OSCam draait alleen-lezen, maar dit staat niet in\n"
+"%s\n"
+"\n"
+"OSCam herstarten zodat het het bestand opnieuw leest?"
 
 msgid "OSCam is running without web interface: red starts it again"
-msgstr ""
+msgstr "OSCam draait zonder webinterface: rood herstart het"
 
 msgid "OSCam is shutting down"
-msgstr ""
+msgstr "OSCam wordt afgesloten"
 
 msgid "OSCam is starting..."
-msgstr ""
+msgstr "OSCam start..."
 
 msgid ""
 "OSCam is still read only: it does not use the file\n"
 "%s"
 msgstr ""
+"OSCam is nog steeds alleen-lezen: het gebruikt niet het bestand\n"
+"%s"
 
 msgid "OSCam memory"
+msgstr "OSCam-geheugen"
+
+msgid ""
+"OSCam on another receiver: menu Servers, green key, enter address, port, "
+"user and password of its web interface, then OK to use it."
 msgstr ""
 
-msgid "OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."
-msgstr ""
-
-msgid "OSCam reads oscam.conf only when it starts: after saving, the plugin asks if it has to restart it."
+msgid ""
+"OSCam reads oscam.conf only when it starts: after saving, the plugin asks if"
+" it has to restart it."
 msgstr ""
 
 msgid "OSCam refuses this address: check httpallowed"
+msgstr "OSCam weigert dit adres: controleer httpallowed"
+
+msgid ""
+"OSCam rewrites oscam.server and oscam.user when readers or users are "
+"switched on or off: options it does not know are lost."
 msgstr ""
 
-msgid "OSCam rewrites oscam.server and oscam.user when readers or users are switched on or off: options it does not know are lost."
+msgid ""
+"OSCam stopped: the red key of the main menu starts it, in the same way as "
+"the last time. If the plugin never saw it running, it shows the scripts and "
+"programs it finds and you choose."
 msgstr ""
 
-msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgid ""
+"OSCam was started, but its web interface does not answer. Look at httpport "
+"in oscam.conf."
 msgstr ""
-
-msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
-msgstr ""
+"OSCam is gestart, maar de webinterface antwoordt niet. Controleer httpport "
+"in oscam.conf."
 
 msgid "OSCam, and the manual shown by the HELP key"
 msgstr ""
 
 msgid "OSCam: %s"
-msgstr ""
+msgstr "OSCam: %s"
 
 msgid "Off"
-msgstr ""
+msgstr "Uit"
 
 msgid "Online for"
-msgstr ""
+msgstr "Online sinds"
 
 msgid "Only one active reader for each slot."
 msgstr ""
 
-msgid "Open the reader, MENU, Import keys from a file. The length is checked before saving: OSCam drops without a message the keys of the wrong length."
+msgid ""
+"Open the reader, MENU, Import keys from a file. The length is checked before"
+" saving: OSCam drops without a message the keys of the wrong length."
 msgstr ""
 
 msgid "OscamManager %s is available, you have %s."
-msgstr ""
+msgstr "OscamManager %s is beschikbaar, jij hebt %s."
 
 msgid "OscamManager %s is installed. Restart the GUI now?"
-msgstr ""
+msgstr "OscamManager %s is geïnstalleerd. GUI nu herstarten?"
 
 msgid "OscamManager %s is the latest version."
-msgstr ""
+msgstr "OscamManager %s is de nieuwste versie."
 
 msgid "OscamStatus, from which the server list format comes"
 msgstr ""
 
 msgid "Own card in slot 1. Keys are not included"
-msgstr ""
+msgstr "Eigen kaart in sleuf 1. Sleutels zijn niet inbegrepen"
 
 msgid "Password (httppwd)"
-msgstr ""
+msgstr "Wachtwoord (httppwd)"
 
 msgid "Password of the user."
 msgstr ""
 
 msgid "Password of the web interface"
-msgstr ""
+msgstr "Wachtwoord van de webinterface"
 
 msgid "Password of the web interface."
 msgstr ""
 
 msgid "Pause"
-msgstr ""
+msgstr "Pauze"
 
 msgid "Paused"
-msgstr ""
+msgstr "Gepauzeerd"
 
 msgid "Phoenix / mouse reader on a USB serial adapter"
-msgstr ""
+msgstr "Phoenix-/mouse-lezer op een USB-seriële adapter"
 
-msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
+msgid ""
+"Pictures for a forum: MENU, Hide names and addresses. The forms to edit "
+"still show the real data."
 msgstr ""
 
 msgid "Plugin settings"
-msgstr ""
+msgstr "Plugin-instellingen"
 
 msgid "Port"
-msgstr ""
+msgstr "Poort"
 
-msgid "Port of the web interface. With + in front it uses SSL. If you change it, change it in the server profile too."
+msgid ""
+"Port of the web interface. With + in front it uses SSL. If you change it, "
+"change it in the server profile too."
 msgstr ""
 
 msgid "Previous part"
-msgstr ""
+msgstr "Vorig deel"
 
 msgid "Processes"
-msgstr ""
+msgstr "Processen"
 
 msgid "Protocol"
-msgstr ""
+msgstr "Protocol"
 
 msgid "Provider"
-msgstr ""
+msgstr "Provider"
 
 msgid "Providers the reader answers for, written as CAID:provider."
 msgstr ""
 
 msgid "Put your own .template files in the folder above"
-msgstr ""
+msgstr "Zet je eigen .template-bestanden in de map hierboven"
 
 msgid "Read again"
-msgstr ""
+msgstr "Opnieuw lezen"
 
 msgid "Read only   MENU: find"
-msgstr ""
+msgstr "Alleen-lezen   MENU: zoeken"
 
 msgid "Read the card again"
-msgstr ""
+msgstr "Kaart opnieuw lezen"
 
 msgid "Reader"
-msgstr ""
+msgstr "Lezer"
 
 msgid "Reader device, I/O layer"
-msgstr ""
+msgstr "Lezerapparaat, I/O-laag"
 
 msgid "Reader device, IFD layer"
-msgstr ""
+msgstr "Lezerapparaat, IFD-laag"
 
 msgid "Reader statistics"
-msgstr ""
+msgstr "Lezerstatistieken"
 
 msgid "Reader traffic"
-msgstr ""
+msgstr "Lezerverkeer"
 
 msgid "Readers"
-msgstr ""
+msgstr "Lezers"
 
 msgid "Readers and cards"
-msgstr ""
+msgstr "Lezers en kaarten"
 
 msgid "Readers reloaded"
-msgstr ""
+msgstr "Lezers herladen"
 
 msgid "Reading %s..."
-msgstr ""
+msgstr "%s lezen..."
 
 msgid "Reading the card again"
-msgstr ""
+msgstr "Kaart wordt opnieuw gelezen"
 
 msgid "Reading..."
-msgstr ""
+msgstr "Lezen..."
 
 msgid "Reads oscam.server again"
-msgstr ""
+msgstr "Leest oscam.server opnieuw"
 
 msgid "Reads oscam.user again"
-msgstr ""
+msgstr "Leest oscam.user opnieuw"
 
 msgid "Red disables the user without deleting it. MENU deletes it."
 msgstr ""
 
 msgid "Refresh"
-msgstr ""
+msgstr "Vernieuwen"
 
 msgid "Refresh every 2 s"
-msgstr ""
+msgstr "Elke 2 s vernieuwen"
 
 msgid "Reload readers"
-msgstr ""
+msgstr "Lezers herladen"
 
 msgid "Reload readers (oscam.server)"
-msgstr ""
+msgstr "Lezers herladen (oscam.server)"
 
 msgid "Reload users"
-msgstr ""
+msgstr "Gebruikers herladen"
 
 msgid "Reload users (oscam.user)"
-msgstr ""
+msgstr "Gebruikers herladen (oscam.user)"
 
 msgid "Remote control"
 msgstr ""
@@ -985,50 +1094,54 @@ msgid ""
 "Replace the content of %s with\n"
 "%s?"
 msgstr ""
+"Inhoud van %s vervangen door\n"
+"%s?"
 
 msgid "Reset stats"
-msgstr ""
+msgstr "Wissen"
 
 msgid "Reset the statistics of %s?"
-msgstr ""
+msgstr "Statistieken van %s wissen?"
 
 msgid "Reset the statistics of all readers"
-msgstr ""
+msgstr "Statistieken van alle lezers wissen"
 
 msgid "Reset the statistics of all readers?"
-msgstr ""
+msgstr "Statistieken van alle lezers wissen?"
 
 msgid "Reset the statistics of all users"
-msgstr ""
+msgstr "Statistieken van alle gebruikers wissen"
 
 msgid "Reset the statistics of all users and readers?"
-msgstr ""
+msgstr "Statistieken van alle gebruikers en lezers wissen?"
 
 msgid "Reset the statistics of all users?"
-msgstr ""
+msgstr "Statistieken van alle gebruikers wissen?"
 
 msgid "Restart"
 msgstr "Herstarten"
 
 msgid "Restart OSCam"
-msgstr ""
+msgstr "OSCam herstarten"
 
 msgid ""
 "Restart OSCam?\n"
 "All clients will be disconnected."
 msgstr ""
+"OSCam herstarten?\n"
+"Alle clients worden verbroken."
 
 msgid "Restart and shutdown"
-msgstr ""
+msgstr "Herstarten en afsluiten"
 
 msgid "Restart the reader %s?"
-msgstr ""
+msgstr "Lezer %s herstarten?"
 
 msgid "Restore backup of %s"
-msgstr ""
+msgstr "Back-up van %s terugzetten"
 
 msgid "Resume"
-msgstr ""
+msgstr "Hervatten"
 
 msgid "Save"
 msgstr "Opslaan"
@@ -1037,44 +1150,48 @@ msgid ""
 "Save %s?\n"
 "The previous version is kept as a backup."
 msgstr ""
+"%s opslaan?\n"
+"De vorige versie blijft als back-up bewaard."
 
 msgid "Save as template (without keys)"
-msgstr ""
+msgstr "Opslaan als sjabloon (zonder sleutels)"
 
 msgid "Saved"
-msgstr ""
+msgstr "Opgeslagen"
 
 msgid ""
 "Saved. The changes become active when OSCam restarts.\n"
 "Restart it now?"
 msgstr ""
+"Opgeslagen. De wijzigingen worden actief als OSCam herstart.\n"
+"Nu herstarten?"
 
 msgid "Saving..."
-msgstr ""
+msgstr "Opslaan..."
 
 msgid "Seconds between ECMs"
-msgstr ""
+msgstr "Seconden tussen ECM's"
 
 msgid "Section"
-msgstr ""
+msgstr "Sectie"
 
 msgid "Serial USB reader, change the device if needed"
-msgstr ""
+msgstr "Seriële USB-lezer, wijzig zo nodig het apparaat"
 
 msgid "Server"
-msgstr ""
+msgstr "Server"
 
 msgid "Server profile"
-msgstr ""
+msgstr "Serverprofiel"
 
 msgid "Servers"
-msgstr ""
+msgstr "Servers"
 
 msgid "Service group"
-msgstr ""
+msgstr "Servicegroep"
 
 msgid "Service groups"
-msgstr ""
+msgstr "Servicegroepen"
 
 msgid "Service groups allowed on this reader. With ! in front: forbidden."
 msgstr ""
@@ -1083,35 +1200,39 @@ msgid "Service groups allowed to this user. With ! in front: forbidden."
 msgstr ""
 
 msgid "Show expired"
-msgstr ""
+msgstr "Verlopen tonen"
 
 msgid "Show in the extensions menu"
-msgstr ""
+msgstr "In het extensiemenu tonen"
 
 msgid "Show names and addresses"
-msgstr ""
+msgstr "Namen en adressen tonen"
 
 msgid "Show only the lines with"
-msgstr ""
+msgstr "Alleen regels tonen met"
 
 msgid "Show picons"
-msgstr ""
+msgstr "Picons tonen"
 
 msgid "Shut down OSCam"
-msgstr ""
+msgstr "OSCam afsluiten"
 
 msgid ""
 "Shut down OSCam?\n"
 "All clients will be disconnected."
 msgstr ""
+"OSCam afsluiten?\n"
+"Alle clients worden verbroken."
 
 msgid ""
 "Shut down OSCam?\n"
 "All clients will be disconnected. To start it again use the softcam manager of the receiver."
 msgstr ""
+"OSCam afsluiten?\n"
+"Alle clients worden verbroken. Gebruik de softcam-manager van de ontvanger om het weer te starten."
 
 msgid "Side of the panel"
-msgstr ""
+msgstr "Zijde van het paneel"
 
 msgid "Signal that tells if the card is inserted. For internal slots: cd."
 msgstr ""
@@ -1120,108 +1241,131 @@ msgid "Size in KB at which the log file starts again."
 msgstr ""
 
 msgid "Skipped"
-msgstr ""
+msgstr "Overgeslagen"
 
 msgid "Smaller"
-msgstr ""
+msgstr "Kleiner"
 
 msgid "Smargo USB reader"
-msgstr ""
+msgstr "Smargo USB-lezer"
 
 msgid "Softcam manager of the image: %s"
-msgstr ""
+msgstr "Softcam-manager van de image: %s"
 
-msgid "Speed of the reader. 357 is the normal value. Too high: the card answers badly."
+msgid ""
+"Speed of the reader. 357 is the normal value. Too high: the card answers "
+"badly."
 msgstr ""
 
 msgid "Start"
-msgstr ""
+msgstr "Starten"
 
 msgid "Start it again from the main menu, red key"
-msgstr ""
+msgstr "Start het weer vanuit het hoofdmenu, rode toets"
 
 msgid ""
 "Start the OSCam of\n"
 "%s?"
 msgstr ""
+"De OSCam starten van\n"
+"%s?"
 
 msgid "Started"
-msgstr ""
+msgstr "Gestart"
 
 msgid "Statistics by channel"
-msgstr ""
+msgstr "Statistieken per zender"
 
 msgid "Statistics reset"
-msgstr ""
+msgstr "Statistieken gewist"
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "Status and control of OSCam"
-msgstr ""
+msgstr "Status en bediening van OSCam"
 
 msgid "System and statistics"
-msgstr ""
+msgstr "Systeem en statistieken"
 
 msgid "Template applied"
-msgstr ""
+msgstr "Sjabloon toegepast"
 
 msgid "Template saved"
-msgstr ""
+msgstr "Sjabloon opgeslagen"
 
 msgid "Templates"
-msgstr ""
+msgstr "Sjablonen"
 
 msgid "Test"
-msgstr ""
+msgstr "Testen"
 
 msgid "The OSCam manual says nothing about this option."
 msgstr ""
 
 msgid "The card does not list single packages"
-msgstr ""
+msgstr "De kaart toont geen afzonderlijke pakketten"
 
-msgid "The certificate of GitHub cannot be checked. Look at the date of the receiver, or install ca-certificates."
+msgid ""
+"The certificate of GitHub cannot be checked. Look at the date of the "
+"receiver, or install ca-certificates."
 msgstr ""
+"Het certificaat van GitHub kan niet worden gecontroleerd. Controleer de "
+"datum van de ontvanger of installeer ca-certificates."
 
 msgid "The client is no longer connected"
-msgstr ""
+msgstr "De client is niet meer verbonden"
 
-msgid "The colour keys act on the selected row. What they do is written at the bottom."
+msgid ""
+"The colour keys act on the selected row. What they do is written at the "
+"bottom."
 msgstr ""
 
 msgid "The downloaded package is not complete. Try again later."
-msgstr ""
+msgstr "Het gedownloade pakket is niet volledig. Probeer het later opnieuw."
 
 msgid "The entry is no longer there: open the list again"
-msgstr ""
+msgstr "Het item bestaat niet meer: open de lijst opnieuw"
 
 msgid "The file has %d hexadecimal digits: OSCam has no key of this length."
 msgstr ""
+"Het bestand heeft %d hexadecimale cijfers: OSCam heeft geen sleutel van deze"
+" lengte."
 
-msgid "The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."
+msgid ""
+"The files are always the ones OSCam is using: there is nothing to import. "
+"Their folder is written under OSCam configuration and Files. If the plugin "
+"does not find it, set it with MENU, Plugin settings."
 msgstr ""
 
 msgid "The files cannot be written. Look at the free space."
 msgstr ""
+"De bestanden kunnen niet worden geschreven. Controleer de vrije ruimte."
 
 msgid "The name %s is already in use"
-msgstr ""
+msgstr "De naam %s is al in gebruik"
 
 msgid "The plugin contains no keys."
 msgstr ""
 
-msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
+msgid ""
+"The plugin does not know how to start this OSCam. Start it once from the "
+"softcam manager of the receiver: then the plugin can do it too."
 msgstr ""
+"De plugin weet niet hoe deze OSCam gestart wordt. Start hem één keer via de "
+"softcam-manager van de ontvanger: daarna kan de plugin het ook."
 
-msgid "The plugin talks to OSCam through its web interface. On this receiver the address, the port and the password are read from oscam.conf: there is nothing to set."
+msgid ""
+"The plugin talks to OSCam through its web interface. On this receiver the "
+"address, the port and the password are read from oscam.conf: there is "
+"nothing to set."
 msgstr ""
 
 msgid "The server in use cannot be deleted"
-msgstr ""
+msgstr "De gebruikte server kan niet worden verwijderd"
 
 msgid "The web interface answered with error %s"
-msgstr ""
+msgstr "De webinterface antwoordde met fout %s"
 
 msgid ""
 "The web interface is off: httpport is missing in\n"
@@ -1229,231 +1373,258 @@ msgid ""
 "\n"
 "Set port 8888 and start OSCam again?"
 msgstr ""
+"De webinterface is uit: httpport ontbreekt in\n"
+"%s/oscam.conf\n"
+"\n"
+"Poort 8888 instellen en OSCam herstarten?"
 
 msgid "The web interface is read only (httpreadonly)"
-msgstr ""
+msgstr "De webinterface is alleen-lezen (httpreadonly)"
 
-msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
+msgid ""
+"The web interface stays closed: in oscam.conf there is only one of httpuser "
+"and httppwd. What do you do?"
 msgstr ""
+"De webinterface blijft dicht: in oscam.conf staat maar één van httpuser en "
+"httppwd. Wat doe je?"
 
 msgid "There is no oscam.conf in %s"
-msgstr ""
+msgstr "Er is geen oscam.conf in %s"
 
 msgid "There is no template in this file"
-msgstr ""
+msgstr "Er staat geen sjabloon in dit bestand"
 
 msgid "This OSCam does not manage the file %s"
-msgstr ""
+msgstr "Deze OSCam beheert het bestand %s niet"
 
 msgid ""
 "This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
 "Another OSCam may already use that port: stop one of the two, or give them different httpport values."
 msgstr ""
+"Deze OSCam draait (PID %d) maar de webinterface antwoordt niet op poort %d (luistert op: %s).\n"
+"Misschien gebruikt een andere OSCam die poort: stop een van de twee of geef ze verschillende httpport-waarden."
 
 msgid ""
 "This OSCam was built without web interface: the plugin needs another version of it.\n"
 "%s"
 msgstr ""
+"Deze OSCam is zonder webinterface gebouwd: de plugin heeft een andere versie nodig.\n"
+"%s"
 
 msgid "This folder is empty"
-msgstr ""
+msgstr "Deze map is leeg"
 
 msgid "This is not a text file that can be read"
-msgstr ""
+msgstr "Dit is geen leesbaar tekstbestand"
 
 msgid "This reader is not in oscam.server"
-msgstr ""
+msgstr "Deze lezer staat niet in oscam.server"
 
 msgid "This receiver"
-msgstr ""
+msgstr "Deze ontvanger"
 
 msgid "This receiver (DVB-API)"
-msgstr ""
+msgstr "Deze ontvanger (DVB-API)"
 
 msgid "This receiver (automatic)"
-msgstr ""
+msgstr "Deze ontvanger (automatisch)"
 
 msgid "This user is not in oscam.user"
-msgstr ""
+msgstr "Deze gebruiker staat niet in oscam.user"
 
 msgid "Time on channel"
-msgstr ""
+msgstr "Tijd op zender"
 
 msgid "Tivusat card"
-msgstr ""
+msgstr "Tivusat-kaart"
 
-msgid "To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."
+msgid ""
+"To change something the web interface must not be read only: httpreadonly = "
+"0. If it is, the plugin offers to change it."
 msgstr ""
 
 msgid "To go back: open the file, MENU, Restore backup, then blue to save."
 msgstr ""
 
 msgid "Two OSCam start at boot"
-msgstr ""
+msgstr "Twee OSCams bij het opstarten"
 
 msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
 msgstr ""
+"Bij het opstarten beginnen twee OSCams en ze storen elkaar. Welke houd je?"
 
-msgid "Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: USB readers."
+msgid ""
+"Type of reader. internal: slot of the receiver. smargo, smartreader, mouse: "
+"USB readers."
 msgstr ""
 
 msgid "Type of receiver. For Enigma2: dreambox."
 msgstr ""
 
 msgid "Unblock"
-msgstr ""
+msgstr "Vrijgeven"
 
 msgid "Unblock all"
-msgstr ""
+msgstr "Alles vrijgeven"
 
 msgid "Unblock all addresses?"
-msgstr ""
+msgstr "Alle adressen vrijgeven?"
 
 msgid "Unknown"
-msgstr ""
+msgstr "Onbekend"
 
 msgid "Update now?"
-msgstr ""
+msgstr "Nu bijwerken?"
 
 msgid "Updates"
-msgstr ""
+msgstr "Updates"
 
 msgid "Updates of the card while watching. 1: yes."
 msgstr ""
 
-msgid "Updates: the plugin looks for them on GitHub once a day and asks before installing. By hand: MENU, Look for updates."
+msgid ""
+"Updates: the plugin looks for them on GitHub once a day and asks before "
+"installing. By hand: MENU, Look for updates."
 msgstr ""
 
 msgid "User"
-msgstr ""
+msgstr "Gebruiker"
 
 msgid "User (httpuser)"
-msgstr ""
+msgstr "Gebruiker (httpuser)"
 
 msgid "User of the web interface."
 msgstr ""
 
 msgid "User or password of the web interface not accepted"
-msgstr ""
+msgstr "Gebruiker of wachtwoord van de webinterface niet geaccepteerd"
 
 msgid "Users"
-msgstr ""
+msgstr "Gebruikers"
 
 msgid "Users online"
-msgstr ""
+msgstr "Gebruikers online"
 
 msgid "Users reloaded"
-msgstr ""
+msgstr "Gebruikers herladen"
 
 msgid "Uses the cards of this receiver before the others."
 msgstr ""
 
 msgid "Valid only"
-msgstr ""
+msgstr "Alleen geldige"
 
 msgid "What the user can see with a monitor program. 0: nothing."
 msgstr ""
 
-msgid "Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, /dev/ttyUSB0 for many USB readers."
+msgid ""
+"Where the reader is: /dev/sci0 and /dev/sci1 for the internal slots, "
+"/dev/ttyUSB0 for many USB readers."
 msgstr ""
 
 msgid "Whole receiver"
-msgstr ""
+msgstr "Hele ontvanger"
 
 msgid "Write a password"
-msgstr ""
+msgstr "Wachtwoord invoeren"
 
 msgid "Written"
-msgstr ""
+msgstr "Geschreven"
 
 msgid "You cannot start it again from here"
-msgstr ""
+msgstr "Je kunt het hier niet weer starten"
 
 msgid "active"
-msgstr ""
+msgstr "actief"
 
 msgid "clients"
-msgstr ""
+msgstr "clients"
 
 msgid "dvbapi section and its local user"
-msgstr ""
+msgstr "dvbapi-sectie en zijn lokale gebruiker"
 
 msgid "expired"
-msgstr ""
+msgstr "verlopen"
 
 msgid "expires in %d days"
-msgstr ""
+msgstr "verloopt over %d dagen"
 
 msgid "in use"
-msgstr ""
+msgstr "in gebruik"
 
 msgid "left"
-msgstr ""
+msgstr "links"
 
 msgid "left / right: page"
 msgstr ""
 
 msgid "no web interface"
-msgstr ""
+msgstr "geen webinterface"
 
 msgid "not set"
-msgstr ""
+msgstr "niet ingesteld"
 
 msgid "off"
-msgstr ""
+msgstr "uit"
 
 msgid "offline"
-msgstr ""
+msgstr "offline"
 
 msgid "on"
-msgstr ""
+msgstr "aan"
 
 msgid "online"
-msgstr ""
+msgstr "online"
 
-msgid "oscam.conf is ready, but OSCam must be restarted from the softcam manager of the receiver."
+msgid ""
+"oscam.conf is ready, but OSCam must be restarted from the softcam manager of"
+" the receiver."
 msgstr ""
+"oscam.conf is klaar, maar OSCam moet via de softcam-manager van de ontvanger"
+" worden herstart."
 
 msgid "oscam.conf not found: MENU, Plugin settings"
-msgstr ""
+msgstr "oscam.conf niet gevonden: MENU, Plugin-instellingen"
 
 msgid "read only"
-msgstr ""
+msgstr "alleen-lezen"
 
 msgid "reader"
-msgstr ""
+msgstr "lezer"
 
 msgid "right"
-msgstr ""
+msgstr "rechts"
 
 msgid "running"
-msgstr ""
+msgstr "actief"
 
 msgid "services"
-msgstr ""
+msgstr "diensten"
 
 msgid "stopped"
-msgstr ""
+msgstr "gestopt"
 
 msgid "the idea, and the picon lookup"
 msgstr ""
 
 msgid "to release"
-msgstr ""
+msgstr "tot vrijgave"
 
 msgid "unknown / global / shared / unique"
-msgstr ""
+msgstr "onbekend / globaal / gedeeld / uniek"
 
 msgid "up / down: topic"
 msgstr ""
 
 msgid "user"
-msgstr ""
+msgstr "gebruiker"
 
 msgid "valid"
-msgstr ""
+msgstr "geldig"
 
-msgid "yes: OSCam opens the channels of this receiver. Without it the TV stays dark."
+msgid ""
+"yes: OSCam opens the channels of this receiver. Without it the TV stays "
+"dark."
 msgstr ""
 
 msgid "yes: nothing can be changed, not even with this plugin."
@@ -1469,4 +1640,4 @@ msgid "yes: the user cannot connect."
 msgstr ""
 
 msgid "yours"
-msgstr ""
+msgstr "van jou"
