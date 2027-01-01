@@ -2,6 +2,9 @@ name: Update Translations
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   update-translations:
     runs-on: ubuntu-latest
