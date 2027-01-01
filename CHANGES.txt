@@ -1,6 +1,9 @@
 1.3 - Start OSCam, hide names
 OSCam stopped: the red key of the main menu starts it, the list Servers starts the one you choose
 If it was never seen running, the plugin shows the scripts and programs it finds and you choose
+Also the scripts of /usr/camscript; the softcam manager of the image shows the OSCam started from here
+The web interface is found by the port that is really open, whoever started OSCam
+OSCam running without web interface: red says why, corrects oscam.conf and starts it again. It warns when two OSCam start at boot
 Hide names and addresses, for pictures to publish: MENU, or the settings
 
 1.2 - Files from any folder

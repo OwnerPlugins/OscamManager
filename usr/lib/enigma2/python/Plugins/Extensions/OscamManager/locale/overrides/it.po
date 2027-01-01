@@ -1464,3 +1464,92 @@ msgstr "Come si avvia OSCam?"
 
 msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
 msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Se il plugin non l'ha mai visto acceso, mostra gli script e i programmi che trova e scegli tu."
+
+#, python-format
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+"Su questo decoder è già acceso un OSCam, ma non trovo la sua webif.\n"
+"La sua cartella e le porte su cui ascolta:\n"
+"%s"
+
+#, python-format
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+"Questo OSCam è acceso (PID %d) ma la sua webif non risponde sulla porta %d (ascolta su: %s).\n"
+"Forse quella porta la usa già un altro OSCam: fermane uno dei due, oppure dai due valori httpport diversi."
+
+msgid "Choose which OSCam to start"
+msgstr "Scegli quale OSCam avviare"
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr "OSCam acceso ma senza webif: il rosso lo riavvia"
+
+#, python-format
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+"OSCam è già acceso, ma senza webif. Succede quando la sua porta era occupata mentre partiva, per esempio da un altro OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Lo riavvio?"
+
+msgid "From the next boot only one OSCam starts"
+msgstr "Dal prossimo avvio parte un solo OSCam"
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr "All'accensione partono due OSCam e si disturbano. Quale tieni?"
+
+#, python-format
+msgid "Softcam manager of the image: %s"
+msgstr "Gestore softcam dell'immagine: %s"
+
+msgid "Leave both"
+msgstr "Lascia tutti e due"
+
+msgid "Two OSCam start at boot"
+msgstr "All'accensione partono due OSCam"
+
+#, python-format
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+"Questo OSCam è stato compilato senza webif: al plugin serve un'altra versione.\n"
+"%s"
+
+msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
+msgstr "La webif resta chiusa: in oscam.conf c'è solo uno tra httpuser e httppwd. Cosa fai?"
+
+msgid "Write a password"
+msgstr "Scrivi una password"
+
+msgid "Password of the web interface"
+msgstr "Password della webif"
+
+msgid "No user and no password"
+msgstr "Nessun utente e nessuna password"
+
+msgid "Nothing"
+msgstr "Niente"
+
+#, python-format
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
+"La webif è spenta: manca httpport in\n"
+"%s/oscam.conf\n"
+"\n"
+"Imposto la porta 8888 e riavvio OSCam?"

@@ -36,6 +36,7 @@
 - **Guide** in the plugin; the HELP key explains the screen or the selected option
 - More servers: also the OSCam of another receiver, and all the ones installed on this one
 - **Start** OSCam when it is stopped, in the same way as the last time
+- **Web interface closed**: says why, corrects `oscam.conf` and starts OSCam again
 - **Hide names and addresses** on the screen, for pictures to publish
 - **Updates**: once a day the plugin looks for a new version and asks before installing it
 

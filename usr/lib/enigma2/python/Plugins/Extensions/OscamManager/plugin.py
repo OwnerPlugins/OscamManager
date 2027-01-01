@@ -21,9 +21,9 @@ from Screens.Standby import TryQuitMainloop
 
 from .__init__ import _
 from .settings import AUTODETECTED, EXTMENU, HIDENAMES, UPDATES, activeServer, hideNames, sameServer, serverTitle
-from .editors import ConfigMenu, Servers, Settings
+from .editors import ConfigMenu, Servers, Settings, reviveOscam
 from .guide import Guide, openTopic
-from .oscamapi import OscamClient, OscamError, configDir, num, plain, rememberCommands, startCommand, ways
+from .oscamapi import OscamClient, OscamError, bootConflict, configDir, num, plain, onlyAtBoot, rememberCommands, silent, startCommand, ways
 from .status import Clients, Entitlements, Failban, Power, Readers, System, Users, openLog, share, shortSpan
 from .ui import Panel, errorText
 
@@ -49,6 +49,8 @@ class OscamManager(Panel):
     KIND = "home"
     ITEM = 64
     AUTO = True
+
+    silent = None  # the OSCam that runs without web interface
 
     def __init__(self, session):
         Panel.__init__(
@@ -206,19 +208,27 @@ class OscamManager(Panel):
                 OscamError("offline")) and self.client.isLocal() and not configDir():
             text = _("oscam.conf not found: MENU, Plugin settings")
         elif text == errorText(OscamError("offline")) and self.client.isLocal():
-            text = _("OSCam does not answer: red starts it")
+            text = _("OSCam is running without web interface: red starts it again") if self.silent else _(
+                "OSCam does not answer: red starts it")
         Panel.setHint(self, text)
 
     def stateChanged(self, online):
-        before = self.online
+        before = self.online, self.silent
         Panel.stateChanged(self, online)
-        if before != online:
+        self.silent = silent() if not online and self.client.isLocal() else None
+        if before != (self.online, self.silent):
             self.updateKeys()
 
-    def startOscam(self):
+    def startOscam(self, other=False):
+        self.silent = silent()  # it may have been started in the meantime
+        if self.silent:
+            self.reviveOscam()
+            return
+
         def done(unused):
             self.toast(_("OSCam is running"))
             self.refresh()
+            self.checkBoot()
 
         def go(command):
             self.toastTimer.stop()
@@ -226,11 +236,38 @@ class OscamManager(Panel):
             self.background(lambda: self.client.start(command=command), done)
         folder = getattr(self.client.server, "folder", None) or configDir()
         command = startCommand(folder)
-        found = [] if command else ways(folder)
+        found = [] if command and not other else ways(folder)
+        if command and other:
+            found.insert(0, ("OSCam   %s" % folder, command))
         if found:
             self.choose(_("How is OSCam started?"), [(text, lambda x=x: go(x)) for text, x in found])
         else:
             go(command)
+
+    def reviveOscam(self):
+        def done(unused):
+            self.toast(_("OSCam is running"))
+            self.refresh()
+            self.checkBoot()
+
+        reviveOscam(self, lambda: self.client, self.silent, done)
+
+    def checkBoot(self):
+        found = bootConflict()
+        if not found:
+            return
+
+        def keep(image):
+            try:
+                onlyAtBoot(image)
+            except (IOError, OSError) as err:
+                self.message(str(err), MessageBox.TYPE_ERROR)
+                return
+            self.toast(_("From the next boot only one OSCam starts"))
+        self.choose(_("Two OSCam start at boot and disturb each other. Which one do you keep?"), [
+            (_("Softcam manager of the image: %s") % found[0], lambda: keep(True)),
+            ("tvManager: %s" % found[1], lambda: keep(False)),
+            (_("Leave both"), None)])
 
     def switchNames(self):
         hideNames(not HIDENAMES.value)
@@ -240,6 +277,7 @@ class OscamManager(Panel):
 
     def updateKeys(self):
         self.setKeys(
+            (_("Restart"), self.startOscam) if self.silent else
             (_("Start"), self.startOscam) if self.online is False and self.client.isLocal() else
             (_("Restart"), lambda: self.session.open(
                 Power, self.client)), (_("Log"), lambda: openLog(
@@ -258,7 +296,10 @@ class OscamManager(Panel):
             if saved:  # position and side are read when the screen is built
                 self.close(True)
         self.choose(
-            "OscamManager", ([(_("Allow changes"), self.unlock)] if self.client.readonly else []) + [
+            "OscamManager", ([(_("Allow changes"), self.unlock)] if self.client.readonly else []) + (
+                [(_("Choose which OSCam to start"), lambda: self.startOscam(True))]
+                if self.online is False and self.client.isLocal() and not self.silent else []) + (
+                [(_("Two OSCam start at boot"), self.checkBoot)] if bootConflict() else []) + [
                 (_("Plugin settings"), lambda: self.session.openWithCallback(
                     closed, Settings)), (_("Guide"), lambda: self.session.open(
                         Guide, self.client)), (_("Show names and addresses") if HIDENAMES.value else _(

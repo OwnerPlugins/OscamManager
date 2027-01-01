@@ -1434,3 +1434,76 @@ msgstr ""
 
 msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
 msgstr ""
+
+#, python-format
+msgid ""
+"An OSCam is already running on this receiver, but its web interface was not found.\n"
+"Its folder and the ports on which it listens:\n"
+"%s"
+msgstr ""
+
+#, python-format
+msgid ""
+"This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\n"
+"Another OSCam may already use that port: stop one of the two, or give them different httpport values."
+msgstr ""
+
+msgid "Choose which OSCam to start"
+msgstr ""
+
+msgid "OSCam is running without web interface: red starts it again"
+msgstr ""
+
+#, python-format
+msgid ""
+"OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n"
+"\n"
+"%s\n"
+"\n"
+"Start it again?"
+msgstr ""
+
+msgid "From the next boot only one OSCam starts"
+msgstr ""
+
+msgid "Two OSCam start at boot and disturb each other. Which one do you keep?"
+msgstr ""
+
+#, python-format
+msgid "Softcam manager of the image: %s"
+msgstr ""
+
+msgid "Leave both"
+msgstr ""
+
+msgid "Two OSCam start at boot"
+msgstr ""
+
+#, python-format
+msgid ""
+"This OSCam was built without web interface: the plugin needs another version of it.\n"
+"%s"
+msgstr ""
+
+msgid "The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"
+msgstr ""
+
+msgid "Write a password"
+msgstr ""
+
+msgid "Password of the web interface"
+msgstr ""
+
+msgid "No user and no password"
+msgstr ""
+
+msgid "Nothing"
+msgstr ""
+
+#, python-format
+msgid ""
+"The web interface is off: httpport is missing in\n"
+"%s/oscam.conf\n"
+"\n"
+"Set port 8888 and start OSCam again?"
+msgstr ""
