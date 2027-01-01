@@ -336,9 +336,9 @@ def errorText(err):
             err.detail,
             "http": _("The web interface answered with error %s") %
             err.detail,
-            "running": _("An OSCam is already running on this receiver, but its web interface does not answer here. Look at Servers, or stop it from the softcam manager."),
+            "running": _("An OSCam is already running on this receiver, but its web interface was not found.\nIts folder and the ports on which it listens:\n%s") % err.detail,
             "nocommand": _("The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."),
-            "notstarted": _("OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."),
+            "notstarted": _("OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf.") + (err.detail or ""),
             "changed": _("The entry is no longer there: open the list again"),
             "exists": _("The name %s is already in use") %
             err.detail,

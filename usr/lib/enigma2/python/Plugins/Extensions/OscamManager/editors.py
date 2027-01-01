@@ -10,7 +10,7 @@ from Screens.MessageBox import MessageBox
 from .__init__ import _
 from . import importer, privacy
 from .settings import AUTODETECTED, serverTitle, CONFIRM, EXTMENU, FOLDER, LASTSERVER, REFRESH, SIDE, HIDENAMES, UPDATES, USEPICONS, XOFFSET, oscamServer, readCFG, writeCFG
-from .oscamapi import FILES, FORCED, foundDir, instances, OscamClient, OscamError, startCommand, usualDirs, ways
+from .oscamapi import FILES, FORCED, foundDir, instances, OscamClient, OscamError, silent, startCommand, usualDirs, ways, webifProblem
 from .oscamconf import ConfFile
 from .schema import ACCOUNT, CONF, READER
 from .ui import DESIGNW, MUTED, OK, PLUGINPATH, ROWLINE, S, SELECTED, TEXT, WARN, WHITE, Base, Form, Panel, RowList, bandSkin, element, elementValue, errorText
@@ -85,6 +85,35 @@ def restartNeeded(screen, done):
         _("Saved. The changes become active when OSCam restarts.\nRestart it now?"),
         MessageBox.TYPE_YESNO,
         default=False)
+
+
+def reviveOscam(screen, client, entry, done):
+    """an OSCam that runs without web interface: says why, corrects, starts it again"""
+    folder, pid = entry["folder"], entry["pid"]
+    problem = webifProblem(folder)
+
+    def go(password=None):
+        screen.toastTimer.stop()
+        screen.setHint(_("OSCam is starting..."))
+        screen.background(lambda: client().revive(pid, folder, password), done)
+
+    def typed(text):
+        if text.strip():
+            go(text.strip())
+
+    if problem == "build":
+        screen.session.open(MessageBox, _(
+            "This OSCam was built without web interface: the plugin needs another version of it.\n%s") % folder, MessageBox.TYPE_INFO)
+    elif problem == "login":
+        screen.choose(_("The web interface stays closed: in oscam.conf there is only one of httpuser and httppwd. What do you do?"), [
+            (_("Write a password"), lambda: screen.keyboard(_("Password of the web interface"), "", typed)),
+            (_("No user and no password"), go),
+            (_("Nothing"), None)])
+    elif problem == "port":
+        screen.ask(_("The web interface is off: httpport is missing in\n%s/oscam.conf\n\nSet port 8888 and start OSCam again?") % folder, go, always=True)
+    else:
+        screen.ask(_("OSCam is already running, but without web interface. It happens when its port was taken while it was starting, for example by another OSCam.\n\n%s\n\nStart it again?") % (
+            "%s (PID %d): %s" % (folder, pid, ", ".join(str(x) for x in entry["ports"]) or "-")), go, always=True)
 
 
 class FieldsForm(Form):
@@ -1078,17 +1107,27 @@ class Servers(Panel):
         return rows
 
     def useFolder(self, folder, on, entry):
+        if entry and not on and silent():
+            def done(unused):
+                self.keepFolder(folder)
+                self.useAutomatic()
+
+            reviveOscam(self, lambda: OscamClient(readCFG()[-1]), entry, done)
+            return
         if entry and not on:
             self.session.open(
                 MessageBox,
-                _("This OSCam is running (PID %d) but its web interface does not answer on port %d.\nAnother OSCam may already use that port: stop one of the two, or give them different httpport values.") %
-                (entry["pid"], entry["port"]),
+                _("This OSCam is running (PID %d) but its web interface does not answer on port %d (it listens on: %s).\nAnother OSCam may already use that port: stop one of the two, or give them different httpport values.") %
+                (entry["pid"], entry["port"], ", ".join(str(x) for x in entry["ports"]) or "-"),
                 MessageBox.TYPE_INFO)
             return
         if not on:
             self.startFolder(folder)
             return
         self.keepFolder(folder)
+        self.useAutomatic()
+
+    def useAutomatic(self):
         LASTSERVER.value = len(self.servers) - 1
         LASTSERVER.save()
         self.close(readCFG()[-1])

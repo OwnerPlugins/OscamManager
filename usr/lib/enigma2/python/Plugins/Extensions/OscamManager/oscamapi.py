@@ -7,6 +7,7 @@ import io
 import json
 import os
 import re
+import socket
 import ssl
 import time
 import xml.dom.minidom
@@ -35,11 +36,17 @@ BACKUPS = 5
 # (default 102400)
 MAXPOST = 95000
 VERSIONFILES = ("/tmp/.oscam/oscam.version", "/tmp/oscam.version")
+STARTCAM = "/etc/startcam.sh"  # tvManager: the cam it starts at boot
+CLIST = "/etc/clist.list"  # tvManager: its active cam
 SOFTCAM = "/etc/init.d/softcam"  # the softcam chosen in the image
 # where the images and the softcam managers keep the scripts and the programs
 SCRIPTDIRS = ("/etc/init.d", "/usr/camscript", "/usr/script", "/etc/cam.d", "/usr/emuscript")
 PROGRAMDIRS = ("/usr/bin", "/usr/softcams", "/usr/local/bin", "/var/bin", "/usr/emu", "/var/emu", "/usr/bin/cam")
 VERSIONGLOB = "/tmp/*/oscam.version"
+DECLAREDPORTS = {}  # pid -> port written in oscam.version
+NOWEBIF = set()  # folders whose OSCam was built without web interface
+LIVEPORTS = {}  # folder -> port on which its OSCam really answers
+PROBED = {}  # (pid, port) -> "yes" for a web interface of OSCam, or the attempts
 FORCED = [""]  # folder chosen in the settings of the plugin, empty = automatic
 CONFDIRS = (
     "/etc/tuxbox/config",
@@ -117,7 +124,7 @@ def configDir():
 
 def versionFiles():
     """(folder, pid) of every oscam.version, the newest first"""
-    names = list(VERSIONFILES) + glob.glob(VERSIONGLOB)
+    names = list(VERSIONFILES) + glob.glob(VERSIONGLOB) + glob.glob(VERSIONGLOB.replace("*", ".*"))
     for args in process.running().values():
         folder = process.option(args, "-t", "--temp-dir")
         if folder:
@@ -132,8 +139,15 @@ def versionFiles():
             continue
         folder = declaredDir(text)
         pid = re.search(r"^PID:[ \t]*(\d+)", text, re.M)
-        if folder and os.path.isfile(os.path.join(folder, "oscam.conf")):
-            found.append((when, folder, int(pid.group(1)) if pid else 0))
+        pid = int(pid.group(1)) if pid else 0
+        port = re.search(r"^WebifPort:[ \t]*(\d+)", text, re.M)
+        if pid and port:
+            DECLAREDPORTS[pid] = int(port.group(1))
+        built = re.search(r"^Web interface support:[ \t]*(\w+)", text, re.M)
+        (NOWEBIF.add if built and built.group(1) == "no" else NOWEBIF.discard)(folder)
+        if folder and (os.path.isfile(os.path.join(folder, "oscam.conf")) or
+                       pid and os.path.isdir(folder) and process.parent(pid)):
+            found.append((when, folder, pid))
     return [x[1:] for x in sorted(found, reverse=True)]
 
 
@@ -155,8 +169,48 @@ def webPort(folder):
         with io.open(os.path.join(folder, "oscam.conf"), "rb") as f:
             section = ConfFile(decode(f.read())[0]).section("webif")
     except (IOError, OSError):
-        return 0
+        return 8888  # what OSCam uses when it finds no oscam.conf
     return int(num((section.get("httpport") if section else "") or 0))
+
+
+def isWebif(port):
+    """does OSCam answer on this port? Without login it refuses, with its own words"""
+    try:
+        s = socket.create_connection(("127.0.0.1", port), 2)
+        try:
+            s.settimeout(2)
+            s.sendall(b"GET /oscamapi.json?part=status HTTP/1.1\r\nHost: 127.0.0.1\r\nConnection: close\r\n\r\n")
+            answer = b""
+            while len(answer) < 2000:
+                part = s.recv(2000)
+                if not part:
+                    break
+                answer += part
+        finally:
+            s.close()
+    except (IOError, OSError):
+        return False
+    answer = answer.lower()
+    return answer.startswith(b"http/") and (b"oscam" in answer or b"forbidden" in answer)
+
+
+def livePort(folder, group, used):
+    """the port of the web interface: the one of oscam.conf if the process really
+    listens there, then the one of oscam.version, then the one that answers"""
+    port = webPort(folder)
+    if used is None or port in used:
+        return port, True
+    for pid in group:
+        if DECLAREDPORTS.get(pid) in used:
+            return DECLAREDPORTS[pid], True
+    # few times only: the other ports belong to its protocols, which do not like it
+    for other in sorted(used, key=lambda x: (x not in (8888, 8081, 8080, 83, 88), x))[:8]:
+        key = (group[0], other)
+        if PROBED.get(key, 0) in (0, 1):
+            PROBED[key] = "yes" if isWebif(other) else PROBED.get(key, 0) + 1
+        if PROBED[key] == "yes":
+            return other, True
+    return port, False
 
 
 def instances():
@@ -169,9 +223,12 @@ def instances():
     unknown = []
 
     def add(folder, pid, used):
-        port = webPort(folder)
-        result.append({"folder": folder.rstrip("/") or "/", "pid": pid,
-                       "port": port, "web": used is None or port in used})
+        folder = folder.rstrip("/") or "/"
+        port, web = livePort(folder, process.family(pid, found), used)
+        if web and port:
+            LIVEPORTS[folder] = port
+        result.append({"folder": folder, "pid": pid, "port": port, "web": web,
+                       "ports": sorted(used or [])})
 
     for pid in process.roots(found):
         group = process.family(pid, found)
@@ -179,7 +236,7 @@ def instances():
         folder = process.option(found[pid], "-c", "--config-dir")
         if not folder:
             folder = next((d for d, p in declared if p in group), None)
-        if folder and os.path.isfile(os.path.join(folder, "oscam.conf")):
+        if folder and os.path.isdir(folder):
             add(folder, pid, used)
         else:
             unknown.append((pid, used))
@@ -262,6 +319,9 @@ def startCommand(folder, image=True):
     known = commands().get(folder) or {}
     path, args = known.get("path", ""), known.get("args", [])
     if os.path.basename(path).lower().startswith(process.NAMES) and os.access(path, os.X_OK) and isinstance(args, list):
+        script = imageScript(folder, path)
+        if script:
+            return script, ["start"]
         return path, [u"%s" % x for x in args]
     if image and os.path.islink(SOFTCAM) and os.access(SOFTCAM, os.X_OK):
         name = os.path.basename(os.readlink(SOFTCAM)).lower().replace("softcam.", "")
@@ -271,20 +331,124 @@ def startCommand(folder, image=True):
 
 
 def startScript(path):
-    """text of a script that can start OSCam, empty when it is something else"""
+    """(text, word that starts it) of a script of OSCam, two empty strings when
+    it is something else"""
     try:
         if os.path.getsize(path) > 65536:
-            return ""
+            return "", ""
         with io.open(path, encoding="utf-8", errors="ignore") as f:
             text = f.read()
     except (IOError, OSError):
-        return ""
-    if not text.startswith("#!") or not re.search(r"\bstart[\"']?\s*(\|[^)\n]*)?\)", text):
-        return ""
+        return "", ""
+    # cam_up: the scripts of /usr/camscript, for tvManager and similar
+    word = next((x for x in ("cam_up", "cam_startup", "start") if re.search(
+        r"(?<![\w-])%s[\"']?\s*(\|[^)\n]*)?\)|=\s*[\"']?%s[\"']?\s*(\]|;|&&|$)" % (x, x), text, re.M)), "")
+    if not text.startswith("#!") or not word:
+        return "", ""
     # the scripts of the other softcams name OSCam too, but only to stop it
     lines = [x for x in text.split("\n") if "oscam" in x.lower() and not re.search(
         r"^\s*(#|echo|rm\b)|kill|pidof|\bps\b", x)]
-    return text if lines else ""
+    return (text, word) if lines else ("", "")
+
+
+def imageScript(folder, path=""):
+    """the script of the softcam manager of the image that starts this OSCam"""
+    names = [x for x in sorted(glob.glob(SOFTCAM + ".*")) if os.path.isfile(x) and os.access(x, os.X_OK)]
+    texts = [(x, startScript(x)[0]) for x in names]
+    for wanted in (folder, path):
+        if wanted:
+            # the same program with another folder is another OSCam
+            found = [x for x, text in texts if re.search(re.escape(wanted) + r"/?(?![\w./-])", text) and (
+                wanted == folder or not re.search(r"(\s-b?c\s*|--config-dir[ =]|/tuxbox/)", text))]
+            if len(found) == 1:
+                return found[0]
+    return None
+
+
+def selectScript(path):
+    """the image shows, and starts at boot, the script to which this link points"""
+    if not path.startswith(SOFTCAM + ".") or os.path.exists(SOFTCAM) and not os.path.islink(SOFTCAM):
+        return
+    try:
+        if os.path.islink(SOFTCAM):
+            if os.path.realpath(SOFTCAM) == os.path.realpath(path):
+                return
+            os.remove(SOFTCAM)
+        os.symlink(path, SOFTCAM)
+    except OSError as err:
+        print("[OscamManager] softcam of the image not changed:", err)
+
+
+def bootConflict():
+    """(script of the image, cam of tvManager) when both start an OSCam at boot:
+    the second one finds the port taken and stays without web interface"""
+    if not os.path.islink(SOFTCAM) or not startScript(os.path.realpath(SOFTCAM))[0]:
+        return None
+    try:
+        with io.open(STARTCAM, encoding="utf-8", errors="ignore") as f:
+            m = re.search(r"^\s*[^#\s].*?([^/\s]*)\.sh\s+cam_(?:up|startup)", f.read(), re.M)
+    except (IOError, OSError):
+        return None
+    if not m or "oscam" not in m.group(1).lower():
+        return None
+    return os.path.basename(os.path.realpath(SOFTCAM)), m.group(1)
+
+
+def onlyAtBoot(image):
+    """leaves one of the two at boot. image: the one of the softcam manager"""
+    if image:  # what tvManager does when its cam is stopped
+        os.remove(STARTCAM)
+        if os.path.isfile(CLIST):
+            io.open(CLIST, "w").close()
+    else:
+        none = SOFTCAM + ".None"
+        os.remove(SOFTCAM)
+        if os.path.exists(none):
+            os.symlink(none, SOFTCAM)
+
+
+def webifProblem(folder):
+    """why the OSCam of this folder does not open its web interface: "build",
+    "port", "login", or empty when the configuration is right"""
+    if folder in NOWEBIF:
+        return "build"
+    try:
+        with io.open(os.path.join(folder, "oscam.conf"), "rb") as f:
+            section = ConfFile(decode(f.read())[0]).section("webif")
+    except (IOError, OSError):
+        return ""
+    if not section or not webPort(folder):
+        return "port"
+    # the recent ones refuse a user without password, and a password without user
+    if bool(section.get("httpuser")) != bool(section.get("httppwd")):
+        return "login"
+    return ""
+
+
+def webifReason(folder):
+    """what OSCam wrote in its log file about its web interface, empty if nothing"""
+    try:
+        with io.open(os.path.join(folder, "oscam.conf"), "rb") as f:
+            section = ConfFile(decode(f.read())[0]).section("global")
+        names = ((section.get("logfile") if section else "") or "").split(";")
+        for name in names:
+            name = name.strip()
+            if not name.startswith("/") or not os.path.isfile(name):
+                continue
+            with io.open(name, "rb") as f:
+                f.seek(max(0, os.path.getsize(name) - 200000))
+                lines = [x for x in decode(f.read())[0].split("\n") if "HTTP Server" in x]
+            if lines:
+                return lines[-1].strip()
+    except (IOError, OSError):
+        pass
+    return ""
+
+
+def silent():
+    """the OSCam that is running without web interface, when it is the only one"""
+    found = instances()
+    return found[0] if len(found) == 1 and not found[0]["web"] else None
 
 
 def ways(folder, only=False):
@@ -302,9 +466,9 @@ def ways(folder, only=False):
             if real in seen or not os.path.isfile(real):
                 continue
             seen.add(real)
-            text = startScript(real)
+            text, word = startScript(real)
             if text and (not only or re.search(re.escape(folder) + r"/?(?![\w./-])", text)):
-                command = (path, ["start"]) if os.access(path, os.X_OK) else ("/bin/sh", [path, "start"])
+                command = (path, [word]) if os.access(path, os.X_OK) else ("/bin/sh", [path, word])
                 result.append((path, command))
     for base in PROGRAMDIRS if folder else ():
         for path in sorted(glob.glob(os.path.join(base, "*"))):
@@ -610,11 +774,41 @@ class OscamClient(object):
     def start(self, folder=None, command=None):
         """starts the OSCam of this receiver and waits for its web interface"""
         if process.roots(process.running()):
-            raise OscamError("running")
+            raise OscamError("running", "\n".join("%s (PID %d): %s" % (
+                x["folder"], x["pid"], ", ".join(str(p) for p in x["ports"]) or "-") for x in instances()))
         command = command or startCommand(folder or getattr(self.server, "folder", None) or configDir(), not folder)
         if not command:
             raise OscamError("nocommand")
+        selectScript(command[0])
         process.launch(*command)
+        self.waitWebif(folder)
+
+    def revive(self, pid, folder=None, password=None):
+        """starts again an OSCam that has no web interface: it does not try again
+        by itself when the port was taken while it was starting. First corrects
+        what webifProblem found; password: empty to open it without login"""
+        problem = webifProblem(folder) if folder else ""
+        if problem in ("port", "login"):
+            path = os.path.join(folder, "oscam.conf")
+            with io.open(path, "rb") as f:
+                text, encoding = decode(f.read())
+            self.backup("oscam.conf", text)
+            conf = ConfFile(text)
+            section = conf.section("webif") or conf.add("webif")
+            if problem == "port":
+                section.set("httpport", "8888")
+            if password:
+                section.set("httpuser", section.get("httpuser") or "root")
+                section.set("httppwd", password)
+            elif bool(section.get("httpuser")) != bool(section.get("httppwd")):
+                section.remove("httpuser")
+                section.remove("httppwd")
+            self.writeLocal(path, conf.dump().encode(encoding, "replace"))
+        if not process.restart(pid):
+            raise OscamError("notstarted")
+        self.waitWebif(None)
+
+    def waitWebif(self, folder):
         for unused in range(25):
             time.sleep(1)
             try:
@@ -625,7 +819,8 @@ class OscamClient(object):
                     return
             if not folder and any(x["web"] for x in instances()):
                 return  # with another folder, so on another port
-        raise OscamError("notstarted")
+        active = [x["folder"] for x in instances()]
+        raise OscamError("notstarted", ("\n" + webifReason(active[0])).rstrip() if active else "")
 
     def shutdown(self, action):
         if self.isLocal():

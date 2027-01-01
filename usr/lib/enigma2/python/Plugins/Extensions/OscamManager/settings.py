@@ -15,7 +15,7 @@ from Components.config import ConfigInteger, ConfigSelection, ConfigSubsection, 
 
 from .__init__ import _
 from . import privacy
-from .oscamapi import FORCED, configDir, decode
+from .oscamapi import FORCED, LIVEPORTS, configDir, decode
 from .oscamconf import ConfFile
 
 config.plugins.OscamManager = ConfigSubsection()
@@ -80,8 +80,11 @@ def autodetect():
         except (IOError, OSError) as err:
             print("[OscamManager] error reading oscam.conf:", err)
             webif = None
+            server.serverPort = str(LIVEPORTS.get(folder, server.serverPort))
         if webif:
             port = webif.get("httpport") or server.serverPort
+            if folder in LIVEPORTS and str(LIVEPORTS[folder]) != port.lstrip("+"):
+                port = str(LIVEPORTS[folder])  # oscam.conf says something else
             server.useSSL = port.startswith("+")
             server.serverPort = port.lstrip("+") or server.serverPort
             server.username = str(webif.get("httpuser") or "")
