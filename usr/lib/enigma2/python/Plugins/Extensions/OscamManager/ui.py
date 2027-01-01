@@ -24,6 +24,7 @@ from Tools.LoadPixmap import LoadPixmap
 from .__init__ import _
 from .settings import CONFIRM, REFRESH, SIDE, XOFFSET
 from .oscamapi import OscamError
+from .privacy import mask, maskRow
 
 PLUGINPATH = resolveFilename(SCOPE_PLUGINS, "Extensions/OscamManager/")
 
@@ -305,6 +306,18 @@ def buildRow(r, scroll, height, width):
     return out
 
 
+class PrivateText(StaticText):
+    """a text that hides names and addresses when the user wants it"""
+
+    def __init__(self, text=""):
+        StaticText.__init__(self, mask(text))
+
+    def setText(self, text):
+        StaticText.setText(self, mask(text))
+
+    text = property(StaticText.getText, setText)
+
+
 def errorText(err):
     if isinstance(err, OscamError):
         text = {
@@ -323,6 +336,9 @@ def errorText(err):
             err.detail,
             "http": _("The web interface answered with error %s") %
             err.detail,
+            "running": _("An OSCam is already running on this receiver, but its web interface does not answer here. Look at Servers, or stop it from the softcam manager."),
+            "nocommand": _("The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."),
+            "notstarted": _("OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."),
             "changed": _("The entry is no longer there: open the list again"),
             "exists": _("The name %s is already in use") %
             err.detail,
@@ -342,12 +358,13 @@ class Base(Screen):
         self.alive = True
         self.busy = 0
         self.unlockTried = False
+        self.online = None
         self.keyFuncs = {}
         self.hint = ""
-        self["title"] = StaticText(title)
-        self["sub"] = StaticText(sub)
+        self["title"] = PrivateText(title)
+        self["sub"] = PrivateText(sub)
         self["state"] = StaticText("")
-        self["hint"] = StaticText("")
+        self["hint"] = PrivateText("")
         for name, unused in KEYCOLORS:
             self["key_" + name] = StaticText("")
             self["bar_" + name] = Label("")
@@ -414,7 +431,7 @@ class Base(Screen):
             if answer and answer[1]:
                 answer[1]()
         self.session.openWithCallback(
-            chosen, ChoiceBox, title=title, list=entries)
+            chosen, ChoiceBox, title=mask(title), list=[(mask(x[0]),) + tuple(x[1:]) for x in entries])
 
     # --- messages ---
 
@@ -436,7 +453,7 @@ class Base(Screen):
             return
         self.session.open(
             MessageBox,
-            errorText(err),
+            mask(errorText(err)),
             MessageBox.TYPE_ERROR,
             timeout=10)
 
@@ -487,7 +504,7 @@ class Base(Screen):
         self.session.openWithCallback(
             lambda answer: answer and func(),
             MessageBox,
-            text,
+            mask(text),
             MessageBox.TYPE_YESNO,
             default=False)
 
@@ -507,7 +524,7 @@ class Base(Screen):
         def finished(result):
             self.busy -= 1
             if self.alive:
-                self["state"].text = _("online")
+                self.stateChanged(True)
                 if done:
                     done(result)
 
@@ -517,8 +534,8 @@ class Base(Screen):
             if not isinstance(err, OscamError):
                 failure.printTraceback()
             if self.alive:
-                if isinstance(err, OscamError) and err.code == "offline":
-                    self["state"].text = _("offline")
+                if isinstance(err, OscamError) and err.code in ("offline", "notstarted"):
+                    self.stateChanged(False)
                 if quiet:
                     self.setHint(errorText(err))
                 else:
@@ -534,6 +551,10 @@ class Base(Screen):
 
         threads.deferToThread(func).addCallbacks(
             finished, failed).addErrback(broken)
+
+    def stateChanged(self, online):
+        self.online = online
+        self["state"].text = _("online") if online else _("offline")
 
     def refresh(self):
         pass
@@ -605,7 +626,7 @@ class Panel(Base):
 
     def setRows(self, rows):
         self["list"].setRows(
-            rows, lambda r, scroll: buildRow(
+            [maskRow(r) for r in rows], lambda r, scroll: buildRow(
                 r, scroll, self.ITEM, 680))
 
     def current(self):

@@ -1,6 +1,6 @@
 <h1 align="center">📡 OscamManager for Enigma2
 
-![Version](https://img.shields.io/badge/version-1.2-blue)
+![Version](https://img.shields.io/badge/version-1.3-blue)
 [![Enigma2](https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg)](https://www.enigma2.net)
 ![Python](https://img.shields.io/badge/Python3-only-orange.svg)
 ![Skin](https://img.shields.io/badge/skin-HD%20%7C%20FHD-9cf)
@@ -35,6 +35,8 @@
 - **Templates**, also loaded from any folder of the receiver
 - **Guide** in the plugin; the HELP key explains the screen or the selected option
 - More servers: also the OSCam of another receiver, and all the ones installed on this one
+- **Start** OSCam when it is stopped, in the same way as the last time
+- **Hide names and addresses** on the screen, for pictures to publish
 - **Updates**: once a day the plugin looks for a new version and asks before installing it
 
 ## 🛠️ Installation

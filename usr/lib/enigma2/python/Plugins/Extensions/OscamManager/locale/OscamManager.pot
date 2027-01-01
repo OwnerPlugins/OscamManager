@@ -1369,3 +1369,68 @@ msgstr ""
 
 msgid "A file kept elsewhere: choose Whole receiver and open its folder."
 msgstr ""
+
+msgid "Server"
+msgstr ""
+
+msgid "An OSCam is already running on this receiver, but its web interface does not answer here. Look at Servers, or stop it from the softcam manager."
+msgstr ""
+
+msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
+msgstr ""
+
+msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
+msgstr ""
+
+msgid "Start it again from the main menu, red key"
+msgstr ""
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+
+msgid "OSCam does not answer: red starts it"
+msgstr ""
+
+msgid "OSCam is running"
+msgstr ""
+
+msgid "OSCam is starting..."
+msgstr ""
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr ""
+
+msgid "Names and addresses are shown"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Show names and addresses"
+msgstr ""
+
+msgid "Hide names and addresses"
+msgstr ""
+
+msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgstr ""
+
+#, python-format
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+
+msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. The plugin must have seen it running once."
+msgstr ""
+
+msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
+msgstr ""
+
+msgid "How is OSCam started?"
+msgstr ""
+
+msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgstr ""

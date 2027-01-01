@@ -23,6 +23,8 @@ def topics():
             _("The files are always the ones OSCam is using: there is nothing to import. Their folder is written under OSCam configuration and Files. If the plugin does not find it, set it with MENU, Plugin settings."),
             _("If you read \"offline\": check that OSCam is running and that [webif] in oscam.conf has httpport and 127.0.0.1 in httpallowed."),
             _("To change something the web interface must not be read only: httpreadonly = 0. If it is, the plugin offers to change it."),
+            _("OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."),
+            _("Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."),
             _("More than one OSCam on this receiver: the plugin follows the one that answers. Servers shows them all."),
             _("OSCam on another receiver: menu Servers, green key, enter address, port, user and password of its web interface, then OK to use it."),
         ]),

@@ -13,8 +13,9 @@ from Screens.MessageBox import MessageBox
 from .__init__ import _
 from .settings import USEPICONS, serverTitle
 from .importer import readerTemplate, saveTemplate
-from .oscamapi import OscamError, num, plain
+from .oscamapi import OscamError, configDir, num, plain, rememberCommands, startCommand
 from .oscamconf import ConfFile
+from .privacy import mask, maskRow
 from .picons import picon
 from .ui import BAR, DESIGNW, ERR, MUTED, OFF, OK, ROWLINE, S, SELECTED, TEXT, VALUE, WARN, WHITE, Base, Panel, RowList, bandSkin
 
@@ -1041,7 +1042,11 @@ class LogScreen(Base):
         self.refreshTimer.start(2000, True)
         if self.busy:
             return
-        self.background(self.client.log, self.display, quiet=True)
+
+        def work():
+            self.client.learnNames()
+            return self.client.log()
+        self.background(work, self.display, quiet=True)
 
     def display(self, lines):
         self.lines = lines
@@ -1049,14 +1054,14 @@ class LogScreen(Base):
         shown = [
             x for x in sinceCleared(
                 self.client.base,
-                lines) if wanted in x.lower()]
+                lines) if wanted in mask(x).lower()]
         atEnd = self["list"].rows is None or self["list"].getSelectionIndex() >= len(
             self["list"].list) - 1
         rows = []
         for text in shown:
             stamp, module, message, c = parseLog(text)
-            rows.append({"time": stamp, "module": module,
-                        "t": message, "c": c, "full": text})
+            rows.append(maskRow({"time": stamp, "module": module,
+                                 "t": message, "c": c, "full": text}))
         self["list"].setRows(rows, self.build)
         if atEnd and rows:
             self["list"].moveToIndex(len(rows) - 1)
@@ -1297,7 +1302,13 @@ class Power(Panel):
             serverTitle(client))
 
     def load(self):
+        if self.client.isLocal():
+            rememberCommands()
         return True
+
+    def canStart(self):
+        return self.client.isLocal() and startCommand(
+            getattr(self.client.server, "folder", None) or configDir()) is not None
 
     def display(self, unused):
         self.setRows(
@@ -1305,8 +1316,8 @@ class Power(Panel):
                 {
                     "t": _("Restart OSCam"), "s": _("Back in a few seconds"), "ok": lambda: self.go(
                         "restart", _("Restart OSCam?\nAll clients will be disconnected."), _("OSCam is restarting"))}, {
-                    "t": _("Shut down OSCam"), "s": _("You cannot start it again from here"), "ok": lambda: self.go(
-                        "shutdown", _("Shut down OSCam?\nAll clients will be disconnected. To start it again use the softcam manager of the receiver."), _("OSCam is shutting down"))}, {
+                    "t": _("Shut down OSCam"), "s": _("Start it again from the main menu, red key") if self.canStart() else _("You cannot start it again from here"), "ok": lambda: self.go(
+                        "shutdown", _("Shut down OSCam?\nAll clients will be disconnected.") if self.canStart() else _("Shut down OSCam?\nAll clients will be disconnected. To start it again use the softcam manager of the receiver."), _("OSCam is shutting down"))}, {
                             "t": _("Reload readers"), "s": _("Reads oscam.server again"), "ok": lambda: self.command(
                                 lambda: self.client.command(
                                     "readerlist", [

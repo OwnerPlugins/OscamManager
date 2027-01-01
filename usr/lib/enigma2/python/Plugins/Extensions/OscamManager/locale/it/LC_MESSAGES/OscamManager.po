@@ -1398,3 +1398,72 @@ msgstr "Tutto il decoder"
 
 msgid "A file kept elsewhere: choose Whole receiver and open its folder."
 msgstr "Un file che sta altrove: scegli Tutto il decoder e apri la sua cartella."
+
+msgid "Server"
+msgstr "Server"
+
+msgid "An OSCam is already running on this receiver, but its web interface does not answer here. Look at Servers, or stop it from the softcam manager."
+msgstr "Su questo decoder è già acceso un OSCam, ma la sua webif non risponde qui. Guarda in Server, oppure fermalo dal gestore softcam."
+
+msgid "The plugin does not know how to start this OSCam. Start it once from the softcam manager of the receiver: then the plugin can do it too."
+msgstr "Il plugin non sa come avviare questo OSCam. Avvialo una volta dal gestore softcam del decoder: poi potrà farlo anche il plugin."
+
+msgid "OSCam was started, but its web interface does not answer. Look at httpport in oscam.conf."
+msgstr "OSCam è stato avviato, ma la sua webif non risponde. Controlla httpport in oscam.conf."
+
+msgid "Start it again from the main menu, red key"
+msgstr "Si riavvia dal menu principale, tasto rosso"
+
+msgid ""
+"Shut down OSCam?\n"
+"All clients will be disconnected."
+msgstr ""
+"Spegnere OSCam?\n"
+"Tutti i client verranno disconnessi."
+
+msgid "OSCam does not answer: red starts it"
+msgstr "OSCam non risponde: il rosso lo avvia"
+
+msgid "OSCam is running"
+msgstr "OSCam è acceso"
+
+msgid "OSCam is starting..."
+msgstr "OSCam si sta avviando..."
+
+msgid "Names and addresses are hidden, not in the forms to edit"
+msgstr "Nomi e indirizzi nascosti, ma non nei moduli di modifica"
+
+msgid "Names and addresses are shown"
+msgstr "Nomi e indirizzi visibili"
+
+msgid "Start"
+msgstr "Avvia"
+
+msgid "Show names and addresses"
+msgstr "Mostra nomi e indirizzi"
+
+msgid "Hide names and addresses"
+msgstr "Nascondi nomi e indirizzi"
+
+msgid "Another OSCam is running. Stop it first: two of them would use the same card."
+msgstr "Un altro OSCam è acceso. Prima fermalo: in due userebbero la stessa card."
+
+#, python-format
+msgid ""
+"Start the OSCam of\n"
+"%s?"
+msgstr ""
+"Avviare l'OSCam di\n"
+"%s?"
+
+msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. The plugin must have seen it running once."
+msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Il plugin deve averlo visto acceso almeno una volta."
+
+msgid "Pictures for a forum: MENU, Hide names and addresses. The forms to edit still show the real data."
+msgstr "Foto per un forum: MENU, Nascondi nomi e indirizzi. I moduli di modifica mostrano comunque i dati veri."
+
+msgid "How is OSCam started?"
+msgstr "Come si avvia OSCam?"
+
+msgid "OSCam stopped: the red key of the main menu starts it, in the same way as the last time. If the plugin never saw it running, it shows the scripts and programs it finds and you choose."
+msgstr "OSCam fermo: il tasto rosso del menu principale lo avvia, nello stesso modo dell'ultima volta. Se il plugin non l'ha mai visto acceso, mostra gli script e i programmi che trova e scegli tu."

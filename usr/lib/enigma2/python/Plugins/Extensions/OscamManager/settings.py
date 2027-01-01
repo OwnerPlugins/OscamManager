@@ -14,6 +14,7 @@ import os
 from Components.config import ConfigInteger, ConfigSelection, ConfigSubsection, ConfigText, ConfigYesNo, config
 
 from .__init__ import _
+from . import privacy
 from .oscamapi import FORCED, configDir, decode
 from .oscamconf import ConfFile
 
@@ -32,6 +33,7 @@ config.plugins.OscamManager.refresh = ConfigSelection(
             "2", "5", "10", "30")])
 config.plugins.OscamManager.confirm = ConfigYesNo(default=True)
 config.plugins.OscamManager.updates = ConfigYesNo(default=True)
+config.plugins.OscamManager.hideNames = ConfigYesNo(default=False)
 config.plugins.OscamManager.usePicons = ConfigYesNo(default=False)
 config.plugins.OscamManager.folder = ConfigText(
     default="", fixed_size=False, visible_width=30)
@@ -43,6 +45,9 @@ SIDE = config.plugins.OscamManager.side
 REFRESH = config.plugins.OscamManager.refresh
 CONFIRM = config.plugins.OscamManager.confirm
 USEPICONS = config.plugins.OscamManager.usePicons
+HIDENAMES = config.plugins.OscamManager.hideNames
+privacy.ON[0] = HIDENAMES.value
+privacy.LABELS.update(user=_("User"), reader=_("Reader"), server=_("Server"))
 UPDATES = config.plugins.OscamManager.updates
 FOLDER = config.plugins.OscamManager.folder
 FORCED[0] = FOLDER.value.strip().rstrip("/")
@@ -101,8 +106,16 @@ def readCFG():
                         servers.append(s)
         except Exception as err:
             print("[OscamManager] error reading config file:", err)
+    for s in servers:
+        privacy.learn("server", s.serverName)
+        privacy.learn("host", s.serverIP)
     servers.append(autodetect())
     return servers
+
+
+def hideNames(on):
+    HIDENAMES.value = privacy.ON[0] = on
+    HIDENAMES.save()
 
 
 def writeCFG(servers):

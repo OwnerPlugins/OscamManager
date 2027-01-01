@@ -12,7 +12,7 @@ import time
 import xml.dom.minidom
 from threading import RLock
 
-from . import process
+from . import privacy, process
 from .oscamconf import ConfFile
 
 try:
@@ -35,6 +35,10 @@ BACKUPS = 5
 # (default 102400)
 MAXPOST = 95000
 VERSIONFILES = ("/tmp/.oscam/oscam.version", "/tmp/oscam.version")
+SOFTCAM = "/etc/init.d/softcam"  # the softcam chosen in the image
+# where the images and the softcam managers keep the scripts and the programs
+SCRIPTDIRS = ("/etc/init.d", "/usr/camscript", "/usr/script", "/etc/cam.d", "/usr/emuscript")
+PROGRAMDIRS = ("/usr/bin", "/usr/softcams", "/usr/local/bin", "/var/bin", "/usr/emu", "/var/emu", "/usr/bin/cam")
 VERSIONGLOB = "/tmp/*/oscam.version"
 FORCED = [""]  # folder chosen in the settings of the plugin, empty = automatic
 CONFDIRS = (
@@ -203,6 +207,10 @@ def foundDir():
     active = instances()
     if active:
         return active[0]["folder"]
+    # OSCam deletes oscam.version when it stops
+    last = commands().get("last") or ""
+    if os.path.isfile(os.path.join(last, "oscam.conf")):
+        return last
     for folder, unused in versionFiles():
         return folder
     return next(iter(usualDirs()), None)
@@ -211,6 +219,108 @@ def foundDir():
 def declaredDir(text):
     m = re.search(r"^ConfigDir:[ \t]*(\S.*?)[ \t]*$", text, re.M)
     return (m.group(1).rstrip("/") or "/") if m else None
+
+
+def commands():
+    """folder -> how the OSCam of that folder was started the last time"""
+    try:
+        with io.open(os.path.join(DATADIR, "commands.json"), encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except (IOError, OSError, ValueError):
+        return {}
+
+
+def rememberCommands():
+    """called while OSCam runs, so that it can be started again the same way"""
+    found = process.running()
+    old = commands()
+    new = dict(old)
+    active = None
+    for x in instances():
+        args = found.get(x["pid"])
+        path = process.program(x["pid"], args) if args else ""
+        if x["web"] and path.startswith("/") and os.path.isfile(path):
+            new[x["folder"]] = {"path": path, "args": args[1:]}
+            if active is None:
+                active = new["last"] = x["folder"]
+    if new != old:
+        try:
+            if not os.path.isdir(DATADIR):
+                os.makedirs(DATADIR)
+            name = os.path.join(DATADIR, "commands.json")
+            with io.open(name, "w", encoding="utf-8") as f:
+                f.write(u"%s" % json.dumps(new, indent=1, sort_keys=True))
+            os.chmod(name, 0o600)
+        except (IOError, OSError) as err:
+            print("[OscamManager] commands not saved:", err)
+
+
+def startCommand(folder, image=True):
+    """program and arguments that start the OSCam of this folder, None if unknown.
+    image: also the softcam chosen in the image, whose folder is not known"""
+    known = commands().get(folder) or {}
+    path, args = known.get("path", ""), known.get("args", [])
+    if os.path.basename(path).lower().startswith(process.NAMES) and os.access(path, os.X_OK) and isinstance(args, list):
+        return path, [u"%s" % x for x in args]
+    if image and os.path.islink(SOFTCAM) and os.access(SOFTCAM, os.X_OK):
+        name = os.path.basename(os.readlink(SOFTCAM)).lower().replace("softcam.", "")
+        if name.startswith(process.NAMES):
+            return SOFTCAM, ["start"]
+    return None
+
+
+def startScript(path):
+    """text of a script that can start OSCam, empty when it is something else"""
+    try:
+        if os.path.getsize(path) > 65536:
+            return ""
+        with io.open(path, encoding="utf-8", errors="ignore") as f:
+            text = f.read()
+    except (IOError, OSError):
+        return ""
+    if not text.startswith("#!") or not re.search(r"\bstart[\"']?\s*(\|[^)\n]*)?\)", text):
+        return ""
+    # the scripts of the other softcams name OSCam too, but only to stop it
+    lines = [x for x in text.split("\n") if "oscam" in x.lower() and not re.search(
+        r"^\s*(#|echo|rm\b)|kill|pidof|\bps\b", x)]
+    return text if lines else ""
+
+
+def ways(folder, only=False):
+    """(text, command) of everything found here that could start OSCam, for the
+    user to choose. only: just what certainly uses this folder"""
+    result = []
+    if not only:
+        for other in sorted(commands()):
+            if other.startswith("/") and other != folder and startCommand(other, False):
+                result.append(("OSCam   " + other, startCommand(other, False)))
+    seen = set()
+    for base in SCRIPTDIRS:
+        for path in sorted(glob.glob(os.path.join(base, "*"))):
+            real = os.path.realpath(path)
+            if real in seen or not os.path.isfile(real):
+                continue
+            seen.add(real)
+            text = startScript(real)
+            if text and (not only or re.search(re.escape(folder) + r"/?(?![\w./-])", text)):
+                command = (path, ["start"]) if os.access(path, os.X_OK) else ("/bin/sh", [path, "start"])
+                result.append((path, command))
+    for base in PROGRAMDIRS if folder else ():
+        for path in sorted(glob.glob(os.path.join(base, "*"))):
+            real = os.path.realpath(path)
+            if real in seen or not os.path.basename(path).lower().startswith("oscam") or not (
+                    os.path.isfile(real) and os.access(path, os.X_OK)):
+                continue
+            seen.add(real)
+            try:
+                with io.open(real, "rb") as f:
+                    if f.read(4) != b"\x7fELF":
+                        continue
+            except (IOError, OSError):
+                continue
+            result.append(("%s -c %s" % (path, folder), (path, ["-b", "-c", folder])))
+    return result
 
 
 class OscamClient(object):
@@ -325,6 +435,9 @@ class OscamClient(object):
             reader = c.get("type") in ("r", "p")
             c["name"] = unquote_plus(str(c.get(
                 "rname_enc" if reader else "name_enc", ""))) or unquote_plus(str(c.get("name_enc", "")))
+            if reader or c.get("type") in ("c", "m"):
+                privacy.learn("reader" if reader else "user", c["name"])
+                privacy.learn("host", c.get("connection", {}).get("ip"))
         return data, clients
 
     def users(self):
@@ -336,6 +449,7 @@ class OscamClient(object):
                     "stats") or [node])[0].childNodes:
                 if child.nodeType == child.ELEMENT_NODE:
                     stats[child.tagName] = xmlText(child)
+            privacy.learn("user", node.getAttribute("name"))
             result.append({"name": node.getAttribute("name"),
                            "status": node.getAttribute("status"),
                            "ip": node.getAttribute("ip"),
@@ -350,6 +464,8 @@ class OscamClient(object):
         result = self.json("readerlist", params).get("readers", [])
         for r in result:
             r["name"] = unquote_plus(str(r.get("label", "")))
+            privacy.learn("reader", r["name"])
+            privacy.learn("host", plain(r.get("ip")))
             r["on"] = str(r.get("enabled", "1")) == "1"
             r["status"] = plain(r.get("status"))
         return result
@@ -446,6 +562,7 @@ class OscamClient(object):
         params = [("action", "delete"), ("intip", address)] if address else []
         result = []
         for e in self.xml("failban", params).getElementsByTagName("ip"):
+            privacy.learn("user", e.getAttribute("user"))
             result.append({"id": e.getAttribute("ipinteger"),
                            "user": e.getAttribute("user"),
                            "count": e.getAttribute("count"),
@@ -475,7 +592,44 @@ class OscamClient(object):
             raise OscamError("readonly")
         self.fetch(page, params)
 
+    def learnNames(self):
+        """the names that are only in the files, once for every server"""
+        if not privacy.ON[0] or getattr(self, "learned", False):
+            return
+        for name, section, option, kind in (("oscam.user", "account", "user", "user"),
+                                            ("oscam.server", "reader", "label", "reader")):
+            try:
+                sections = ConfFile(self.readFile(name)[0]).all(section)
+            except OscamError:
+                continue
+            for s in sections:
+                privacy.learn(kind, s.get(option))
+                privacy.learn("host", (s.get("device") or s.get("hostname") or "").split(",")[0])
+        self.learned = True
+
+    def start(self, folder=None, command=None):
+        """starts the OSCam of this receiver and waits for its web interface"""
+        if process.roots(process.running()):
+            raise OscamError("running")
+        command = command or startCommand(folder or getattr(self.server, "folder", None) or configDir(), not folder)
+        if not command:
+            raise OscamError("nocommand")
+        process.launch(*command)
+        for unused in range(25):
+            time.sleep(1)
+            try:
+                self.json("status")
+                return
+            except OscamError as err:
+                if err.code != "offline":  # it answers: started
+                    return
+            if not folder and any(x["web"] for x in instances()):
+                return  # with another folder, so on another port
+        raise OscamError("notstarted")
+
     def shutdown(self, action):
+        if self.isLocal():
+            rememberCommands()
         self.json("status")
         if self.readonly:
             raise OscamError("readonly")

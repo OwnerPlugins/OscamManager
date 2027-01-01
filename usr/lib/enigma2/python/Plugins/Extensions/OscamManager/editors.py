@@ -8,9 +8,9 @@ from Components.config import ConfigInteger, ConfigPassword, ConfigText, ConfigY
 from Screens.MessageBox import MessageBox
 
 from .__init__ import _
-from . import importer
-from .settings import AUTODETECTED, serverTitle, CONFIRM, EXTMENU, FOLDER, LASTSERVER, REFRESH, SIDE, UPDATES, USEPICONS, XOFFSET, oscamServer, readCFG, writeCFG
-from .oscamapi import FILES, FORCED, foundDir, instances, OscamClient, OscamError, usualDirs
+from . import importer, privacy
+from .settings import AUTODETECTED, serverTitle, CONFIRM, EXTMENU, FOLDER, LASTSERVER, REFRESH, SIDE, HIDENAMES, UPDATES, USEPICONS, XOFFSET, oscamServer, readCFG, writeCFG
+from .oscamapi import FILES, FORCED, foundDir, instances, OscamClient, OscamError, startCommand, usualDirs, ways
 from .oscamconf import ConfFile
 from .schema import ACCOUNT, CONF, READER
 from .ui import DESIGNW, MUTED, OK, PLUGINPATH, ROWLINE, S, SELECTED, TEXT, WARN, WHITE, Base, Form, Panel, RowList, bandSkin, element, elementValue, errorText
@@ -569,7 +569,7 @@ class FileView(Base):
             c = MUTED if stripped[:1] in (
                 "#", ";") else OK if stripped.startswith("[") else TEXT
             rows.append(
-                {"n": first + i, "t": text.replace("\t", "    "), "c": c})
+                {"n": first + i, "t": privacy.maskLine(text.replace("\t", "    "), importer.isSecret), "c": c})
         self["list"].setRows(rows, self.build)
         if select is not None and rows:
             self["list"].moveToIndex(
@@ -604,7 +604,8 @@ class FileView(Base):
         if i < 0:
             return
         if not self.writable:
-            self.session.open(MessageBox, self.lines[i], MessageBox.TYPE_INFO)
+            self.session.open(MessageBox, privacy.maskLine(
+                self.lines[i], importer.isSecret), MessageBox.TYPE_INFO)
             return
 
         def typed(text):
@@ -1085,13 +1086,50 @@ class Servers(Panel):
                 MessageBox.TYPE_INFO)
             return
         if not on:
-            self.toast(
-                _("Not running: start it from the softcam manager of the receiver"))
+            self.startFolder(folder)
             return
         self.keepFolder(folder)
         LASTSERVER.value = len(self.servers) - 1
         LASTSERVER.save()
         self.close(readCFG()[-1])
+
+    def startFolder(self, folder):
+        known = startCommand(folder, False)
+        found = [] if known else ways(folder, True)
+        if not known and not found:
+            self.error(OscamError("nocommand"))
+            return
+        if any(True for x in instances()):
+            self.session.open(
+                MessageBox,
+                _("Another OSCam is running. Stop it first: two of them would use the same card."),
+                MessageBox.TYPE_INFO)
+            return
+        before = FOLDER.value
+
+        def work(command):
+            FORCED[0] = folder
+            server = readCFG()[-1]
+            try:
+                OscamClient(server).start(folder, command)
+            except Exception:
+                FORCED[0] = before
+                raise
+            return server
+
+        def done(server):
+            self.keepFolder(folder)
+            LASTSERVER.value = len(self.servers) - 1
+            LASTSERVER.save()
+            self.close(server)
+
+        def go(command=known):
+            self.setHint(_("OSCam is starting..."))
+            self.background(lambda: work(command), done)
+        if found:
+            self.choose(_("How is OSCam started?"), [(text, lambda x=x: go(x)) for text, x in found])
+            return
+        self.ask(_("Start the OSCam of\n%s?") % folder, go, always=True)
 
     def keepFolder(self, folder):
         FOLDER.value = FORCED[0] = folder
@@ -1224,6 +1262,7 @@ class Settings(Form):
             (_("Ask before commands"), CONFIRM),
             (_("Show picons"), USEPICONS),
             (_("Look for updates when it opens"), UPDATES),
+            (_("Hide names and addresses"), HIDENAMES),
             (_("OSCam folder (chosen by you)") if FOLDER.value else _("OSCam folder (automatic)"), self.folder),
         ])
 
@@ -1239,6 +1278,7 @@ class Settings(Form):
         FOLDER.value = FORCED[0] = folder
         for x in self["config"].list:
             x[1].save()
+        privacy.ON[0] = HIDENAMES.value
         FOLDER.save()
         configfile.save()
         self.close(True)
